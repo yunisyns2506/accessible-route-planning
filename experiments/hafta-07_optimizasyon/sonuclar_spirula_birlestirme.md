@@ -109,3 +109,18 @@ Sabri'nin isteği: sınıfa ait her şey (K3 hariç) sınıf modelinden; koridor
 ## Mip ve kürsü kontrolü (18.11.2026, eğitimsiz, `scripts/hafta07/mip_floater.py`, gsplat)
 - **Mip:** PLY'nin standart 3DGS çizimi (gsplat, Unity eklentisiyle aynı model) Spirula'nın kendi test çizimiyle B1 (3dgs) için 24,09 dB, B2 (mip) için 24,11 dB uyuştu (46 test karesi). Uyum aynı: mip modeli standart çizimde B1 kadar doğru, Unity'deki görüntü eğitimdekiyle aynı model. (24 dB'lik genel fark ikisinde de var; büyük olasılıkla mercek bozulması ve kare başına bükme, gsplat çiziminde yok.) `mip_karsilastirma.png`.
 - **Kürsü:** Kürsünün 2,5 m çevresinde (27 bin Gaussian) açıya bağlı rengi yüksek, soluk ve yüzeyden kopuk Gaussian'lar üç düzeyde silindi (658 / 2.686 / 3.404). Rapordaki üç bakıştan görüntüde **bozulmalar değişmedi**; kürsüyü gören 11 test karesinde PSNR biraz düştü (kürsü çevresi 23,86 → 23,83 / 23,66 / 23,59). Yani bozulmalar soluk "havada asılı" Gaussian'lar değil; kameranın yaklaşmadığı, az görülmüş zemin ve kürsü önü için öğrenilmiş büyük, yayvan Gaussian'lar. Silme uygulanmadı. Çözüm: o bölgenin yakından çekimi ya da üretici doldurma (Difix3D+). `kursu_duzeyler.png`.
+
+## B3: kürsü çevresindeki bozulmanın nedeni (22.11.2026, `scripts/hafta07/hat_b3.py`, `birlestir_b3.py`, `kursu_karsilastir.py`)
+- **Hipotez:** Spirula'nın kendi kare seçimi ve SfM'i (1449 kare çıkarıldı, 1380 kayıtlı) kürsü önünü az görüyor; eski hat (1500/1500) temizdi.
+- **Tanı (kameralar Unity çerçevesinde):** kürsünün 3 m çevresinde eski SfM 158, Spirula 128 kamera (−%19; genelde −%8). Kürsüye 1–3 m'den bakan: 46 ve 35 (−%24). İki modelde kamera yüksekliği ortancası aynı (1,28 m), dönüşümler tutarlı.
+- **B3:** B2 ile aynı Spirula ayarları ve bütçe (800 bin), ama eski hattın 1500 karesi (`derslik4_cekim2/frames_1080`) ve eski COLMAP kamera konumları. Colab L4: geometri ~10 dk, eğitim ~85 dk, hat toplamı 108 dk.
+
+| Sınıf (800 bin) | Test kare | PSNR | SSIM | LPIPS | PSNR cc | PSNR hizalı + cc |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| B2 (Spirula kareleri + SfM) | 138 | 23,27 | 0,844 | 0,318 | 25,23 | 28,44 |
+| **B3 (eski kareler + eski SfM)** | 150 | **24,07** | **0,856** | **0,309** | **26,25** | **29,24** |
+| İlk Spirula (3 M) | 138 | 23,61 | 0,846 | 0,298 | 25,60 | 28,88 |
+
+- **Görsel (`kursu_karsilastirma_b1_b2_b3.png`, Unity raporu pozları, gsplat çizimi):** B1 ve B2'de kürsü önündeki yayvan, kahverengi bozulmalar B3'te **tamamen yok**; kürsü, masa ve zemin keskin. Neden doğrulandı: Spirula'nın kendi kare seçimi/SfM'i. Eğitim yöntemi değil.
+- Birleştirme: sınıf eski metrik çerçeveye doğrudan zincirle oturdu (ICP gerekmedi), eski modele medyan **2,13 cm**. Koridor B2'den. Sonuç `spirula_birlesik/birlesik_spirula_b3k_unity.ply`: **910.909 Gaussian, 225,9 MB** (sınıf 756.158 + koridor 154.751). Kontrol `kontrol_birlestir_b3k.png`.
+- Öneri: Spirula eğitimi + eski hattın kareleri ve COLMAP SfM'i. Unity'de henüz bakılmadı.
