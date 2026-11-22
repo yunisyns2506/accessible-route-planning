@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Hafta 7 Raporu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root { --ink:#1b2638; --muted:#5a6578; --line:#d5dbe3; --accent:#b35614; --navy:#14213d; --alt:#f8f9fb; --vurgu:#fbefe6; --kart:#f3f5f8; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "Inter", "Segoe UI", Arial, sans-serif; color: var(--ink); font-size: 9.6pt; line-height: 1.6; margin: 0; }
+@page { size: A4; margin: 48pt 47pt 52pt 48pt;
+  @bottom-left { content: "Hafta 7 Raporu · Engelli Bireyler İçin Akıllı Erişilebilir Rota Planlama"; font-family: "Inter", Arial, sans-serif; font-size: 7.5pt; color: #5a6578; vertical-align: top; padding-top: 20pt; }
+}
+@page s1 { @bottom-right { content: "1 / 14"; font-family: "Inter", Arial, sans-serif; font-size: 7.5pt; color: #b35614; vertical-align: top; padding-top: 20pt; } }
+@page s4 { @bottom-right { content: "4 / 14"; font-family: "Inter", Arial, sans-serif; font-size: 7.5pt; color: #b35614; vertical-align: top; padding-top: 20pt; } }
+@page s5 { @bottom-right { content: "5 / 14"; font-family: "Inter", Arial, sans-serif; font-size: 7.5pt; color: #b35614; vertical-align: top; padding-top: 20pt; } }
+@page s6 { @bottom-right { content: "6 / 14"; font-family: "Inter", Arial, sans-serif; font-size: 7.5pt; color: #b35614; vertical-align: top; padding-top: 20pt; } }
+@page s8 { @bottom-right { content: "8 / 14"; font-family: "Inter", Arial, sans-serif; font-size: 7.5pt; color: #b35614; vertical-align: top; padding-top: 20pt; } }
+@page s13 { @bottom-right { content: "13 / 14"; font-family: "Inter", Arial, sans-serif; font-size: 7.5pt; color: #b35614; vertical-align: top; padding-top: 20pt; } }
+@page s14 { @bottom-right { content: "14 / 14"; font-family: "Inter", Arial, sans-serif; font-size: 7.5pt; color: #b35614; vertical-align: top; padding-top: 20pt; } }
+.s1 { page: s1; } .s4 { page: s4; } .s5 { page: s5; } .s6 { page: s6; } .s8 { page: s8; } .s13 { page: s13; } .s14 { page: s14; }
+.sayfa { break-before: page; } .sayfa:first-child { break-before: auto; }
+
+h2 { font-size: 17pt; font-weight: 700; color: var(--navy); margin: 8pt 0 10pt; display: flex; align-items: center; letter-spacing: -0.2pt; }
+h2 .no { color: var(--accent); font-size: 12.5pt; width: 30pt; font-weight: 700; }
+.kim { display: inline-block; background: #eceff4; color: var(--navy); font-size: 6.8pt; font-weight: 600; padding: 1.5pt 4.5pt; border-radius: 3pt; margin-left: 12pt; }
+h3 { font-size: 11pt; font-weight: 700; color: var(--navy); margin: 14pt 0 6pt; }
+p { margin: 0 0 6pt; }
+.lead { font-size: 10.4pt; border-left: 3pt solid var(--accent); padding: 0 0 0 11pt; margin: 4pt 0 12pt; line-height: 1.55; }
+b { font-weight: 700; }
+code { font-family: "DejaVu Sans Mono", Consolas, monospace; font-size: 7.9pt; color: #2b3a55; background: var(--kart); padding: 0 2pt; border-radius: 2pt; }
+
+table { border-collapse: collapse; width: 100%; font-size: 8.6pt; line-height: 1.45; margin: 4pt 0 4pt; }
+th { background: var(--navy); color: #fff; font-weight: 600; text-align: left; padding: 5pt 6pt; }
+td { padding: 4.6pt 6pt; vertical-align: top; }
+tbody tr:nth-child(even) td { background: var(--alt); border-top: 0.8pt solid var(--line); }
+tr.v td { background: var(--vurgu) !important; font-weight: 700; }
+td.n, th.n { text-align: right; white-space: nowrap; }
+.cap { font-size: 8pt; color: var(--muted); margin: 4pt 0 12pt; line-height: 1.45; }
+.cap b { color: var(--navy); }
+.iki { display: grid; grid-template-columns: 1fr 1fr; gap: 13pt; align-items: start; }
+
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9pt; margin: 4pt 0 14pt; }
+.kpi { background: var(--kart); border-top: 2.2pt solid var(--accent); border-radius: 5pt; padding: 8pt 10pt 9pt; }
+.kpi .d { font-size: 16pt; font-weight: 700; color: var(--navy); line-height: 1.2; }
+.kpi .t { font-size: 7.8pt; color: var(--muted); line-height: 1.4; margin-top: 2pt; }
+
+.kutu { background: var(--vurgu); border-radius: 5pt; padding: 9pt 11pt; margin: 8pt 0 10pt; font-size: 9pt; line-height: 1.55; }
+.kutu .bas { color: var(--accent); font-weight: 700; margin-bottom: 2pt; }
+.kutu.gri { background: var(--kart); }
+.kutu.gri .bas { color: var(--navy); }
+
+ul.m { list-style: none; padding: 0; margin: 6pt 0; }
+ul.m li { position: relative; padding-left: 16pt; margin: 0 0 5pt; }
+ul.m li::before { content: ""; position: absolute; left: 2pt; top: 5.2pt; width: 3pt; height: 3pt; background: var(--accent); border-radius: 50%; }
+
+figure { margin: 6pt 0 4pt; break-inside: avoid; }
+figure img { display: block; width: 100%; border-radius: 4pt; }
+figcaption { font-size: 8pt; color: var(--muted); margin: 5pt 0 10pt; line-height: 1.45; }
+figcaption b { color: var(--navy); }
+.etiket { display: grid; grid-template-columns: 1fr 1fr 1fr; text-align: center; font-size: 7.8pt; font-weight: 700; color: var(--navy); margin: 3pt 0 6pt; }
+.satir img { border-radius: 4pt; }
+</style>
+</head>
+<body>
+
+<!-- ===================== 1 / 14 : ÖZET ===================== -->
+<div class="sayfa s1">
+<h2><span class="no">1</span>Özet</h2>
+<p class="lead">Bu hafta üç iş birlikte ilerledi. <b>Model:</b> netlik sorunu eski hatta (COLMAP + splatfacto) çözülemedi; Spirula Studio'ya geçildi, toplam süre ~6 saatten ~2,6 saate indi ve modeller Unity'de belirgin şekilde daha net. Kürsü çevresinde kalan bozulmanın nedeni Spirula'nın kendi kare seçimi ve SfM'i çıktı; eğitim eski hattın kareleri ve kamera konumlarıyla yapılınca <b>(b3k) bozulma tamamen giderildi</b>. <b>Hız:</b> FPS'i belirleyen tek etkenin Gaussian sayısı olduğu iki ayrı bilgisayarda gösterildi; baştan sınırlı Gaussian sayısıyla eğitilen modeller (b1k, b2k, b3k) 3 M'lik modele yakın kaliteyi ~5 kat daha hızlı veriyor. <b>Erişilebilirlik:</b> Hafta 6'da eğitilen algılama modeli videonun bütün karelerinde kapı, asansör ve basamakları buldu; K3 kapısının genişliği mezurayla <b>1,3 cm</b> farkla ölçüldü ve Unity'de tekerlekli sandalye rotası bu ölçüye göre otomatik olarak açılıp kapandı.</p>
+
+<div class="kpis">
+  <div class="kpi"><div class="d">2,6 sa</div><div class="t">Spirula ile sınıf modeli (eski hat ~6 sa; SfM 278 → 9,6 dk)</div></div>
+  <div class="kpi"><div class="d">~84 FPS</div><div class="t">b1k, RTX 2060, 1080p (tam model ~25 FPS)</div></div>
+  <div class="kpi"><div class="d">153,8 cm</div><div class="t">K3 kapısı videodan; mezura 152,5 cm</div></div>
+  <div class="kpi"><div class="d">35,5 m</div><div class="t">Sınıftan asansöre sandalye rotası; kapı 77 cm'de rota yok</div></div>
+</div>
+
+<table>
+<thead><tr><th style="width:23%">Konu</th><th>Sonuç</th><th style="width:16%">Kim</th></tr></thead>
+<tbody>
+<tr><td>Netlik deneyleri (E1, E4)</td><td>Kare seçimi ve MCMC sorunu çözmedi; darboğaz eğitimde</td><td>Sabri</td></tr>
+<tr><td>Spirula Studio</td><td>Sınıf ve koridor yeniden eğitildi; süre ve bellek büyük ölçüde düştü, Unity'de daha net</td><td>Sabri</td></tr>
+<tr><td>Birleştirme</td><td>Spirula modelleri eski metrik çerçeveye 2,1–3,8 cm hatayla oturtuldu; çarpışma kutuları geçerli kaldı</td><td>Sabri</td></tr>
+<tr><td>FPS optimizasyonu</td><td>Dört yöntem; en iyisi baştan sınırlı Gaussian sayısıyla eğitim (B1, B2, B3)</td><td>Sabri</td></tr>
+<tr><td>Kürsü bozulması</td><td>Nedeni Spirula'nın kare seçimi ve SfM'i (kürsü çevresinde %19 daha az kamera); eski kareler ve COLMAP kamera konumlarıyla eğitimde (b3k) giderildi</td><td>Sabri</td></tr>
+<tr><td>FPS ölçümü</td><td>MacBook M2 (3 tur) ve RTX 2060 (5 model); iki bilgisayarda da Gaussian sayısı belirleyici</td><td>Sabri · Yunis</td></tr>
+<tr><td>Kapı ölçümü</td><td>1922 karede algılama, 3B'ye taşıma, genişlik; K3 kapısı 153,8 ± 3,9 cm</td><td>Yunis</td></tr>
+<tr><td>Erişilebilir rota</td><td>Unity NavMesh, TS 9111 sandalye profili, algılanan kapılar ve basamaklar, engel sebebi</td><td>Yunis</td></tr>
+</tbody>
+</table>
+<div class="cap"><b>Tablo 1.</b> Haftanın işleri.</div>
+</div>
+
+<!-- ===================== 4 / 14 : BİRLEŞTİRME (devam) ===================== -->
+<div class="sayfa s4">
+<ul class="m">
+<li><b>Koridor:</b> sınıf + koridor ortak SfM'i (1544 kare, 0,75 px) ile taşındı, kapının 10 m çevresinde ICP ile ince ayar: <b>3,6–4,0 cm</b>. K3 kapısı koridor modelinden açık hâliyle alındı.</li>
+<li><b>Kırpma (16.11):</b> sınıfa ait her şey sınıf modelinden; koridordan yalnız asansör önünden K3'e uzanan yolun iki yanındaki 2 m'lik şerit. Uzaktan görülen bulanık kısımlar atıldı.</li>
+<li><b>Sınıf, b3k (22.11):</b> sınıf modeli eski hattın COLMAP kamera konumlarıyla eğitildiği için zaten metrik çerçevede; ICP gerekmeden doğrudan dönüşüm zinciriyle oturdu, eski modele medyan uzaklık <b>2,1 cm</b>. Koridor ve kırpma b2k ile aynı.</li>
+</ul>
+<figure><img src="gorseller/p5_0.jpeg" alt=""><figcaption><b>Şekil 2.</b> Birleştirme kontrolü (b2k). Solda eski model (mavi) ile Spirula (turuncu) üstten; ortada birleşik model ve koridor kamera yolu; sağda K3 kapısı sınıftan, kırmızı kutu koridor modelinden alınan bölge.</figcaption></figure>
+</div>
+
+<!-- ===================== 5 / 14 : FPS OPTİMİZASYONU ===================== -->
+<div class="sayfa s5">
+<h2><span class="no">5</span>FPS optimizasyonu<span class="kim">Sabri</span></h2>
+<p>3 M Gaussian'lık Spirula modelleri MacBook Air M2'de ~16 FPS verdi. Ölçümler kare süresinin <b>~10 ms sabit + milyon Gaussian başına ~11 ms</b> olduğunu gösterdi; çözünürlüğü yarıya indirmek yalnız 1,17 kat kazandırdı. Bu yüzden hedef Gaussian sayısını azaltmak oldu. 2025–2026 yöntemleri tarandı (Confidence-Aware Densification, Natural Selection, NanoGS, GHAP, UnityGaussianSplatting 2.0, VR çatalları); projeye uyanlar uygulandı.</p>
+<table>
+<thead><tr><th style="width:22%">Yöntem</th><th style="width:44%">Ne yapıldı</th><th>Sonuç</th></tr></thead>
+<tbody>
+<tr><td>Görünürlük budaması (BUD)</td><td>Her Gaussian'ın 10.107 bakıştaki (SfM kameraları + 16 VR bakışı) en büyük katkısı; 4 pikselin altı atıldı</td><td>4,46 → 2,69 M, tam modelle 42,2 dB, fark yok</td></tr>
+<tr><td>SH düşürme</td><td>Renk ayrıntısı SH3 → SH1/SH0</td><td>Kürsüde leke, FPS kazancı yok. Kullanılmadı</td></tr>
+<tr><td>Y1: budama + ince ayar</td><td>LightGaussian önem skoru: sınıf 800 bin, koridor 600 bin; 10.000 adım ince ayar</td><td>Hızlı, ama tahta yazısı ve ince ayrıntı kayıp (LPIPS +0,05)</td></tr>
+<tr class="v"><td>B1: baştan sabit bütçe</td><td>Aynı veri ve ayar, yalnız <code>--cap-max</code>: sınıf 800 bin, koridor 400 bin</td><td>Y1'in kaybettiği ayrıntının ~%70'i geri geldi; 3 M'den 0,18 dB geride</td></tr>
+<tr class="v"><td>B2: B1 + netlik ayarları</td><td>Yapay zekâ derinlik/normal denetimi (MoGe), mip çizim, daha güçlü havada Gaussian bastırma</td><td>Test karelerinde B1'e yakın; Unity'de tahta lekeleri gitti</td></tr>
+<tr class="v"><td>B3: B2 + eski kareler ve SfM</td><td>B2 ile aynı ayar ve bütçe; Spirula'nın kareleri ve SfM'i yerine eski hattın 1500 karesi ve COLMAP kamera konumları</td><td>Kürsü bozulması tamamen gitti; ölçülerde B2'den iyi (5.1)</td></tr>
+</tbody>
+</table>
+<div class="cap"><b>Tablo 6.</b> Uygulanan yöntemler.</div>
+
+<div class="iki">
+<div>
+<table>
+<thead><tr><th>Sınıf modeli</th><th class="n">Gaussian</th><th class="n">PSNR**</th><th class="n">LPIPS</th></tr></thead>
+<tbody>
+<tr><td>Spirula ultra</td><td class="n">3,0 M</td><td class="n">28,88</td><td class="n">0,298</td></tr>
+<tr><td>Y1 (budama)</td><td class="n">0,8 M</td><td class="n">26,90</td><td class="n">0,352</td></tr>
+<tr><td>B1 (baştan)</td><td class="n">0,8 M</td><td class="n">28,70</td><td class="n">0,313</td></tr>
+<tr><td>B2</td><td class="n">0,8 M</td><td class="n">28,44</td><td class="n">0,318</td></tr>
+<tr class="v"><td>B3 (eski kareler + SfM)</td><td class="n">0,8 M</td><td class="n">29,24</td><td class="n">0,309</td></tr>
+</tbody>
+</table>
+<div class="cap"><b>Tablo 7.</b> Sınıf, 138 test karesi (B3: eski hattın 150 test karesi, karşılaştırma yaklaşık). **Hizalı + renk düzeltmeli.</div>
+</div>
+<div>
+<table>
+<thead><tr><th>Birleşik model</th><th class="n">Gaussian</th><th class="n">MB</th></tr></thead>
+<tbody>
+<tr><td>Tam</td><td class="n">4.455.645</td><td class="n">1105</td></tr>
+<tr><td>Budanmış SH3</td><td class="n">2.685.518</td><td class="n">666</td></tr>
+<tr><td>Y1</td><td class="n">869.402</td><td class="n">216</td></tr>
+<tr><td>b1k (B1, yeni kırpma)</td><td class="n">856.700</td><td class="n">212</td></tr>
+<tr><td>b2k (B2, yeni kırpma)</td><td class="n">908.791</td><td class="n">225</td></tr>
+<tr class="v"><td>b3k (B3, yeni kırpma)</td><td class="n">910.909</td><td class="n">226</td></tr>
+</tbody>
+</table>
+<div class="cap"><b>Tablo 8.</b> Unity'ye hazır modeller (metre, zemin y = 0). Önerilen: b3k.</div>
+</div>
+</div>
+</div>
+
+<!-- ===================== 6 / 14 : ŞEKİL 3 + 5.1 KÜRSÜ ===================== -->
+<div class="sayfa s6">
+<figure><img src="gorseller/p7_0.jpeg" alt="" style="width:72%;margin:0 auto"><figcaption><b>Şekil 3.</b> Budama ve SH kontrolü, üç bakış. Üstten alta: tam model, budanmış (SH3), SH1, SH0. İlk iki satır ayırt edilemiyor; SH düşürülünce kürsüde ve zeminde leke çıkıyor.</figcaption></figure>
+
+<h3>5.1 Kürsü bozulması: neden ve çözüm (B3, 22.11)</h3>
+<p><b>Sorun.</b> Spirula ile eğitilen bütün modellerde (3 M, Y1, B1, B2) kürsünün önünde ve zeminde yayvan, bakış açısına göre renk değiştiren bozulma vardı; aynı video eski hatta eğitildiğinde bu bölge temizdi. Şüpheli Gaussian'ları silmek işe yaramadı (bölüm 6).</p>
+<p><b>Tanı.</b> Spirula 1449 kare çıkarıp 1380'ini yerleştirebildi; eski hat 1500 karenin hepsini yerleştirmişti. İki veri setinin kameraları aynı Unity çerçevesine taşınıp kürsü çevresi sayıldı: kürsü yakınındaki kayıp genel kaybın 2–3 katı.</p>
+<div class="iki">
+<div>
+<table>
+<thead><tr><th></th><th class="n">Eski SfM</th><th class="n">Spirula</th><th class="n">Fark</th></tr></thead>
+<tbody>
+<tr><td>Toplam kamera</td><td class="n">1500</td><td class="n">1380</td><td class="n">−%8</td></tr>
+<tr class="v"><td>Kürsünün 3 m çevresi</td><td class="n">158</td><td class="n">128</td><td class="n">−%19</td></tr>
+<tr class="v"><td>Kürsüye 1–3 m'den bakan</td><td class="n">46</td><td class="n">35</td><td class="n">−%24</td></tr>
+<tr><td>Kürsüye 1–6 m'den bakan</td><td class="n">105</td><td class="n">93</td><td class="n">−%11</td></tr>
+</tbody>
+</table>
+<div class="cap"><b>Tablo 8a.</b> Kürsü çevresini gören kameralar.</div>
+</div>
+<div>
+<p style="font-size:9pt"><b>Çözüm.</b> B3: B2 ile aynı Spirula ayarları ve bütçe (sınıf 800 bin), yalnız veri değişti: eski hattın 1500 karesi ve COLMAP (LoMa) kamera konumları. Colab L4'te 108 dk. Koridor b2k'den alındı.</p>
+<p style="font-size:9pt"><b>Sonuç.</b> Kürsü önündeki bozulma tamamen gitti (Şekil 5a). Sınıfta hizalı + renk düzeltmeli PSNR 28,44 → <b>29,24 dB</b>, SSIM 0,844 → 0,856, LPIPS 0,318 → 0,309. Hız değişmedi: M2'de 79,1 FPS (aynı oturumda b2k 80,2).</p>
+</div>
+</div>
+<div class="kutu">
+<div class="bas">Çıkarım</div>
+Bozulmanın nedeni Spirula'nın eğitim yöntemi değil, kare seçimi ve SfM adımıydı: bölge az görüldüğü için Gaussian'lar orada yanlış yerleşmişti. En iyi sonuç iki aracı birleştirerek alındı: <b>kareler ve kamera konumları eski hattan (COLMAP + LoMa), eğitim Spirula ile.</b> Bu yolda SfM süresi yine eski hattınki (~4,6 sa); kalite öncelikli olduğu için kabul edildi. Aynı karelerle eski eğitime göre renk düzeltmeli PSNR 26,10 / 25,84 dB (taban / H2), B3'te 26,25 dB.
+</div>
+</div>
+
+<!-- ===================== 8 / 14 : UNITY GÖRSEL (devam) ===================== -->
+<div class="sayfa s8">
+<div class="satir"><img src="gorseller/p9_0.jpeg" alt="" style="width:100%"></div>
+<div class="etiket"><span>Tam · 23,6 FPS</span><span>Budanmış · 32,8 FPS</span><span>Y1 · 64,6 FPS</span></div>
+<div class="satir"><img src="gorseller/p9_1.jpeg" alt="" style="width:100%"></div>
+<div class="etiket"><span>Tam · 21,8 FPS</span><span>Budanmış · 30,6 FPS</span><span>Y1 · 55,4 FPS</span></div>
+<div class="satir"><img src="gorseller/p9_2.jpeg" alt="" style="width:100%"></div>
+<div class="etiket"><span>b1k · 68,2 FPS</span><span>b1k · 85,5 FPS</span><span>b1k · 98,3 FPS</span></div>
+<div class="cap" style="margin-top:2pt"><b>Şekil 5.</b> RTX 2060'ta aynı yerler, dört model (sağ üstte Unity Stats). Tam ile budanmış ayırt edilmiyor; Y1'de kutulardaki işaretler ve portre yumuşuyor; b1k Y1 ile aynı boyutta ama portre, pencereler ve kutulardaki işaretler net.</div>
+<ul class="m">
+<li><b>Görsel (Sabri, M2):</b> b1k'de tahtada koyu lekeler var, b2k'de tamamen gitmiş. Kürsü b1k/b2k'de Y1'den keskin, logo okunuyor. Kürsü önünde ve zeminde bozulma üç modelde de var; kameranın yaklaşmadığı, az görülmüş bölge.</li>
+<li><b>Kürsü kontrolü (18.11):</b> kürsünün 2,5 m çevresinde şüpheli Gaussian'lar üç sertlikte silindi; görüntü değişmedi, test karelerinde PSNR düştü. Bozulma havada asılı Gaussian'dan değil, az görülmüş yüzeyde öğrenilen yayvan Gaussian'lardan geliyor; silme uygulanmadı.</li>
+<li><b>Kürsü çözümü (22.11):</b> sınıf eski hattın kareleri ve kamera konumlarıyla yeniden eğitildi (b3k, bölüm 5.1); bozulma tamamen gitti (Şekil 5a).</li>
+<li><b>VR için:</b> 72 Hz'e en yakın modeller b1k, b2k ve b3k (normal ekranda RTX 2060'ta b1k ~84 FPS, M2'de b3k 79,1 FPS; gözlükte tahminen 40–45). Hafta 6'da 1,39 M'lik eski model Quest 2'de 17–39 FPS vermişti.</li>
+</ul>
+<div style="width:80%;margin:4pt auto 0"><img src="gorseller/kursu_satir1.jpg" alt="" style="width:100%;display:block;border-radius:4pt"><img src="gorseller/kursu_satir2.jpg" alt="" style="width:100%;display:block;border-radius:4pt;margin-top:4pt"><div class="etiket"><span>B1 (b1k)</span><span>B2 (b2k)</span><span>B3 (b3k)</span></div></div>
+<div class="cap" style="margin-top:2pt"><b>Şekil 5a.</b> Kürsüye 1,5 m'den soldan (üst) ve karşıdan (alt) bakış, aynı pozlar, standart 3DGS çizimi. B1 ve B2'de kürsü önündeki yayvan lekeler B3'te yok; kürsü, masa ve zemin keskin.</div>
+</div>
+
+<!-- ===================== 13 / 14 : SORUNLAR ===================== -->
+<div class="sayfa s13">
+<h2><span class="no">9</span>Karşılaşılan sorunlar ve çözümler</h2>
+<table>
+<thead><tr><th style="width:31%">Sorun</th><th>Çözüm</th><th style="width:12%">Durum</th></tr></thead>
+<tbody>
+<tr><td>E4: MCMC + kenar yumuşatmada GPU belleği yetmedi</td><td>Deney bırakıldı; Spirula'ya geçildi</td><td>Bırakıldı</td></tr>
+<tr><td>nerfstudio 1.1.5'te MCMC yok; yeni Pillow kare okumayı bozuyor</td><td>Ana dal + <code>pillow==10.4.0</code></td><td>Çözüldü</td></tr>
+<tr><td>Colab'da Vulkan aygıtı görünmedi</td><td>Sürücü dosyası <code>libEGL_nvidia.so.0</code>'a yönlendirildi</td><td>Çözüldü</td></tr>
+<tr><td>Spirula eğitimi bitince süreç kapanmıyor</td><td><code>metrics.json</code> oluşunca betik süreci durduruyor</td><td>Çözüldü</td></tr>
+<tr><td>Birleştirmede ilk kestirimle ICP 25–29 cm'de kaldı</td><td>Kamera yolu eşleştirmesi: 2,3 cm</td><td>Çözüldü</td></tr>
+<tr><td>Koridor SfM'i SIFT ile 3 parçaya bölündü</td><td>LoMa özellikleriyle tek model (247/247 kare)</td><td>Çözüldü</td></tr>
+<tr><td>Colab oturumu boşta sayılıp B1 eğitimi %85'te kapandı</td><td>70.000. adım kaydından <code>--resume</code>; başlatma hücresi iş bitene kadar bekliyor</td><td>Çözüldü</td></tr>
+<tr><td>Drive'a aynı adla yüklenen dosyayı Colab eski sürümüyle okudu</td><td>Yeni adla yükleme ve içerik işaretiyle doğrulama</td><td>Çözüldü</td></tr>
+<tr><td>Rota: yürünebilir alan havada da çizildi (719 m²)</td><td>Zeminden 25 cm yukarıdaki yüzeyler (kutu tepeleri) çıkarıldı: 219 m²</td><td>Çözüldü</td></tr>
+<tr><td>Rota: mavi alanın dışında yürünebiliyordu</td><td>Sandalye profilinde oyuncu 90 cm genişlik ve 2 cm basamakla sınırlandı</td><td>Çözüldü</td></tr>
+<tr><td>Rota: K3 kapısının içinden geçilebiliyordu</td><td>Kutu üretiminde kapı bölgesi 1,8 m açılmıştı ve kanatların kutusu yoktu; ölçülen kasaya göre pervaz ve kanat kutuları eklendi</td><td>Çözüldü</td></tr>
+<tr><td>Rota: engel yanlış gösterildi (kapı yerine basamak)</td><td>Önce başlangıç–hedef doğrusuna en yakın dar kapı, yoksa merdiven</td><td>Çözüldü</td></tr>
+<tr><td>Kapı ölçümü: aynı kapı birden çok kez sayıldı, önü kapalı kapılar hatalı</td><td>Tespit sayısı ve belirsizlikle ayıklama; yalnız güvenilir kapılar rotaya verildi</td><td>Kısmen</td></tr>
+<tr><td>Poz 3: kapı yanı duvarda koyu leke, kapı açıklıkları siyah</td><td>b2k ve b3k'de var; nedeni araştırılmadı</td><td>Açık</td></tr>
+<tr><td>Kürsü önünde ve zeminde bozulma</td><td>Silme işe yaramadı. Neden Spirula'nın kare seçimi ve SfM'i (kürsü çevresinde %19 daha az kamera); eğitim eski kareler ve COLMAP kamera konumlarıyla yapıldı (b3k)</td><td>Çözüldü</td></tr>
+</tbody>
+</table>
+<div class="cap"><b>Tablo 15.</b> Sorunlar ve çözümler.</div>
+</div>
+
+<!-- ===================== 14 / 14 : DERSLER + ARŞİV ===================== -->
+<div class="sayfa s14">
+<h3 style="margin-top:0">9.1 Yapılmaması gerekenler ve nedenleri</h3>
+<table>
+<thead><tr><th style="width:30%">Yapılmaması gereken</th><th style="width:36%">Neden</th><th>Doğrusu</th></tr></thead>
+<tbody>
+<tr><td>Netlik için önce kare seçimini ya da kare sayısını değiştirmek</td><td>E1 E0'ı geçmedi; kaynak kareler netti, bulanıklık eğitimden</td><td>Önce modelin çizdiği kare ile gerçek kareyi yakından karşılaştırıp darboğazı bulmak</td></tr>
+<tr><td>Büyük modeli budayıp kısa ince ayarla küçültmek</td><td>Y1'de tahta yazısı ve ince ayrıntı kayboldu</td><td>Gaussian sayısını eğitimin başında sınırlamak (B1/B2/B3)</td></tr>
+<tr><td>FPS için çözünürlüğü ya da SH derecesini düşürmek</td><td>Çözünürlüğü yarıya indirmek 1,17 kat kazandırdı; SH düşürmek görüntüyü bozdu</td><td>Gaussian sayısını azaltmak; kare süresi buna doğrusal bağlı</td></tr>
+<tr><td>Test karesi skorlarına göre tek başına model seçmek</td><td>Spirula skorlarda iyi değil ama VR açılarında daha net; B2 skorda B1'in gerisinde ama tahta lekesiz</td><td>Skor + Unity'de aynı bakışlardan görsel karşılaştırma</td></tr>
+<tr><td>Farklı bilgisayarların FPS'ini doğrudan karşılaştırmak</td><td>Aynı model RTX 2060'ta M2'den 1,5 kat hızlı</td><td>Oranları ve milyon Gaussian başına süreyi karşılaştırmak</td></tr>
+<tr><td>Algılanan bütün kapıları rotaya vermek</td><td>Önü kapalı ya da yandan görülen kapılar 30–50 cm yanlış ölçüldü; dar sanılan kapı rotayı haksız kapatır</td><td>Tespit sayısı ve belirsizlikle ayıklamak; sınırdaki ölçüleri mezurayla kontrol etmek</td></tr>
+<tr><td>Çarpışma kutularında kapı bölgesini geniş açmak</td><td>Kapı yanındaki duvardan geçildi; rota kapı genişliğini yanlış görür</td><td>Kapı açıklığını ölçülen kasa değerleriyle tanımlamak, kanatları ayrı kutu yapmak</td></tr>
+<tr><td>Rotayı yalnız sandalye profiliyle denemek</td><td>Engelin sandalyeye özgü olduğu gösterilemez</td><td>Aynı başlangıç ve hedefle yaya profilini de çalıştırıp farkı raporlamak</td></tr>
+</tbody>
+</table>
+<div class="cap"><b>Tablo 16.</b> Bu haftadan çıkan dersler.</div>
+
+<h2><span class="no">10</span>Arşiv</h2>
+<table>
+<thead><tr><th style="width:27%">İçerik</th><th>Yer</th></tr></thead>
+<tbody>
+<tr><td>Spirula modelleri ve birleştirme</td><td>Drive <code>Hafta 7 Çalışmaları/</code>: <code>spirula_sinif/</code>, <code>spirula_koridor/</code>, <code>spirula_birlesik/</code> (birleşik PLY'ler, <code>birlestir*.json</code>, <code>kontrol_birlestir*.png</code>, <code>yontem1/</code>, <code>b1/</code>, <code>b2/</code>, <code>b3/</code>, <code>mip_floater/</code>)</td></tr>
+<tr><td>E1 ve E4</td><td>Drive <code>Hafta 7 Çalışmaları/derslik4_e1/</code>, <code>derslik4_e4/</code></td></tr>
+<tr><td>Spirula Colab defteri</td><td>Drive <code>Hafta 7 Çalışmaları/Spirula_Deneme.ipynb</code></td></tr>
+<tr><td>Betikler (model, FPS)</td><td>GitHub <code>scripts/hafta07/</code>: <code>hat_spirula.py</code>, <code>birlestir_spirula.py</code>, <code>budama_sh.py</code>, <code>hat_yontem1.py</code>, <code>hat_butce.py</code>, <code>hat_b2.py</code>, <code>hat_b3.py</code>, <code>birlestir_b3.py</code>, <code>mip_floater.py</code></td></tr>
+<tr><td>Ayrıntılı sonuçlar</td><td>GitHub <code>experiments/hafta-07_optimizasyon/</code>: <code>sonuclar_spirula_birlestirme.md</code>, <code>RAPOR_GS_FPS_TOPLU.md</code>, <code>B3_kursu_duzeltmesi.md</code></td></tr>
+<tr><td>Kapı ölçümü</td><td>Drive <code>Hafta 6 Algılama/Hafta7_Kapi_Olcum.ipynb</code>; çıktılar <code>Hafta 6 Algılama/rota/</code>: <code>tespitler.json</code>, <code>kapilar.json</code>, <code>kapilar_ayrinti.json</code>, <code>kapilar_plan.png</code>, <code>kapi_ornekleri.jpg</code></td></tr>
+<tr><td>Rota (Unity)</td><td><code>ErisilebilirRota.cs</code> (Derslik4 nesnesinde, <code>DerslikCarpisma.cs</code> ile birlikte), <code>kapilar.json</code>; proje RTX 2060 dizüstünde <code>C:\UnityProjeler\ErisilebilirRotaVR</code></td></tr>
+</tbody>
+</table>
+<div class="cap"><b>Tablo 17.</b> Dosyalar ve konumlar.</div>
+</div>
+
+</body>
+</html>

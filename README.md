@@ -9,6 +9,39 @@ simülasyon sistemi.
 
 ---
 
+## Hafta 7 Raporu — Netlik ve FPS optimizasyonu
+
+**PDF:** [`docs/raporlar/Hafta7_Rapor.pdf`](docs/raporlar/Hafta7_Rapor.pdf) · kaynak: [`docs/raporlar/hafta-07/`](docs/raporlar/hafta-07/)
+
+Sınıf ve koridor modelleri Spirula ile yeniden eğitildi, Gaussian sayısı VR için sınırlandı (hedef: Quest 2 + RTX 2060, stabil 72 FPS) ve kürsü çevresindeki bozulma eski kareler + eski COLMAP SfM ile giderildi.
+
+| Konu | Sonuç |
+| :--- | :--- |
+| FPS darboğazı | Gaussian sayısı (~11 ms / milyon, M2); 4,46 M'lik ilk birleşik model 16,5 FPS |
+| Gaussian bütçesi (B1) | Baştan 800k sınıf + 400k koridor eğitimi, budama + ince ayardan (Y1) daha net |
+| Kırpma | Sınıfa ait her şey sınıf modelinden; koridordan yalnız asansör→K3 yolu (±2 m) ve K3 kapısı |
+| Tahta lekeleri (B2) | Derinlik/normal denetimi ve floater bastırmayla giderildi |
+| Kürsü bozulması (B3) | Nedeni Spirula'nın kare seçimi/SfM'i (kürsü yakınında −%19 kamera); eski 1500 kare + COLMAP SfM ile giderildi, sınıf hizalı PSNR 29,24 dB |
+| Son model | `birlesik_spirula_b3k_unity.ply`, 910.909 Gaussian; M2'de eklenti 2.0 ile 79,1 FPS; birleştirme hatası 2,1 cm |
+| Açık | RTX 2060 + Quest 2 ölçümü; poz 3 kapı yanı leke ve siyah kapı açıklıkları |
+
+**Kod ve sonuçlar (GitHub)**
+
+| İçerik | Yer |
+| :--- | :--- |
+| Spirula hatları (Colab), birleştirme, budama, kürsü karşılaştırma betikleri | [`scripts/hafta07/`](scripts/hafta07/) |
+| Sonuç notları, Unity FPS raporu, B3 notu, görseller | [`experiments/hafta-07_optimizasyon/`](experiments/hafta-07_optimizasyon/) |
+
+**Büyük dosyalar (Drive)** — ayrıntı: [`docs/hafta07_drive_linkleri.md`](docs/hafta07_drive_linkleri.md)
+
+| Klasör | İçerik |
+| :--- | :--- |
+| [Hafta 7 Çalışmaları](https://drive.google.com/drive/folders/1rQaYCIMow3h6eOQz3Hi_sGc_zccODM_d) | Spirula eğitimleri (`spirula_sinif/`, `spirula_koridor/`), birleşik modeller (`spirula_birlesik/`), E1, E4, Colab defteri, betikler |
+
+Son Unity modeli: [`spirula_birlesik/birlesik_spirula_b3k_unity.ply`](https://drive.google.com/file/d/1ySTAr5C2Fc36eZA_icjGMYZ6L2KEs86d/view) (226 MB).
+
+---
+
 ## Hafta 6 Raporu — Derslik 4 ve koridor
 
 **PDF:** [`docs/raporlar/hafta-06_raporu.pdf`](docs/raporlar/hafta-06_raporu.pdf) · kaynak: [`docs/raporlar/hafta-06/`](docs/raporlar/hafta-06/) (`python pdf_olustur.py`)
