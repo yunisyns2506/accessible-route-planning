@@ -1,0 +1,42 @@
+{
+ "U1": {
+  "ad": "Hafta 6 birleşik 1080 + koridor",
+  "gaussian": 975170,
+  "kareler": {}
+ },
+ "U2": {
+  "ad": "Hafta 6 birleşik 1440 + gerçek zemin",
+  "gaussian": 1387985,
+  "kareler": {}
+ },
+ "U3": {
+  "ad": "Hafta 7 Spirula TAM (4,46 M)",
+  "gaussian": 4455645,
+  "kareler": {}
+ },
+ "U4": {
+  "ad": "Hafta 7 budanmış SH3 (2,69 M)",
+  "gaussian": 2685518,
+  "kareler": {}
+ },
+ "U5": {
+  "ad": "Hafta 7 Y1",
+  "gaussian": 869402,
+  "kareler": {}
+ },
+ "U6": {
+  "ad": "Hafta 7 B1K",
+  "gaussian": 856700,
+  "kareler": {}
+ },
+ "U7": {
+  "ad": "Hafta 7 B2K",
+  "gaussian": 908791,
+  "kareler": {}
+ },
+ "U8": {
+  "ad": "Hafta 7 B3K (son)",
+  "gaussian": 910909,
+  "kareler": {}
+ }
+}

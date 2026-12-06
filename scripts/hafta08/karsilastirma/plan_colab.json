@@ -1,0 +1,1392 @@
+{
+ "cikti": "/content/drive/MyDrive/Hafta 8 Çalışmaları/model_karsilastirma/render",
+ "gruplar": {
+  "c2": {
+   "kaynak": {
+    "tur": "colmap",
+    "sparse": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/sfm/loma/sequential_loop/incremental/sparse/1",
+    "kareler_klasoru": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/frames_1080"
+   },
+   "kareler": [
+    "1150",
+    "0300",
+    "0610",
+    "0550"
+   ],
+   "modeller": [
+    {
+     "kod": "E0",
+     "ad": "Hafta 6 taban (splatfacto 30k, 1080p)",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/runs/loma_sequential_loop_incremental/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/runs/loma_sequential_loop_incremental/loma_sequential_loop_incremental/splatfacto/2026-11-06_181548/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "E0H2",
+     "ad": "Hafta 6 H2 pozlama düzeltmesi",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/runs/loma_sequential_loop_incremental_H2/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/runs/loma_sequential_loop_incremental_H2/loma_sequential_loop_incremental_H2/splatfacto/2026-11-06_193116/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "E0B",
+     "ad": "Hafta 6 1440p big + H2",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/runs/loma_sequential_loop_incremental_1440_big_H2/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/runs/loma_sequential_loop_incremental_1440_big_H2/loma_sequential_loop_incremental_1440_big_H2/splatfacto/2026-11-07_172359/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "E1",
+     "ad": "Hafta 7 E1 kapsam tabanlı kare seçimi",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/derslik4_e1/runs/loma_sequential_loop_incremental_H2/export/splat.ply",
+     "kamera": {
+      "tur": "ns",
+      "transforms": "/content/drive/MyDrive/Hafta 7 Çalışmaları/derslik4_e1/ns/loma_sequential_loop_incremental_H2/transforms.json",
+      "dataparser": "/content/drive/MyDrive/Hafta 7 Çalışmaları/derslik4_e1/runs/loma_sequential_loop_incremental_H2/loma_sequential_loop_incremental_H2/splatfacto/2026-11-12_125907/dataparser_transforms.json"
+     },
+     "ad_esle": {
+      "0300": "0071360",
+      "0550": "0130990",
+      "0610": "0145540",
+      "1150": "0274290"
+     }
+    },
+    {
+     "kod": "SP0",
+     "ad": "Hafta 7 Spirula ultra (3 M)",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_ultra/step-000080000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "birlestir_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir.json",
+       "anahtar": "sinif"
+      }
+     ]
+    },
+    {
+     "kod": "SPY1",
+     "ad": "Hafta 7 Y1 budama + ince ayar",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_y1/step-000010000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "birlestir_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_y1.json",
+       "anahtar": "sinif"
+      }
+     ]
+    },
+    {
+     "kod": "SPB1",
+     "ad": "Hafta 7 B1 baştan 800k",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b1/step-000080000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "birlestir_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b1k.json",
+       "anahtar": "sinif"
+      }
+     ]
+    },
+    {
+     "kod": "SPB2",
+     "ad": "Hafta 7 B2 derinlik/normal + floater",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b2/step-000080000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "birlestir_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b2k.json",
+       "anahtar": "sinif"
+      }
+     ]
+    },
+    {
+     "kod": "SPB3",
+     "ad": "Hafta 7 B3 eski kareler + eski SfM",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/step-000080000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      }
+     ]
+    },
+    {
+     "kod": "T3",
+     "ad": "Hafta 8 c3m_80k (3 M)",
+     "ply": "/content/drive/MyDrive/Hafta 8 Çalışmaları/tarama/outputs_yedek/c3m_80k/step-000080000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 8 Çalışmaları/tarama/outputs_yedek/c3m_80k/scene_transform.json"
+      }
+     ]
+    },
+    {
+     "kod": "T6",
+     "ad": "Hafta 8 c6m_100k (6 M)",
+     "ply": "/content/drive/MyDrive/Hafta 8 Çalışmaları/tarama/outputs_yedek/c6m_100k/step-000100000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 8 Çalışmaları/tarama/outputs_yedek/c6m_100k/scene_transform.json"
+      }
+     ]
+    },
+    {
+     "kod": "U1",
+     "ad": "Hafta 6 birleşik 1080 + koridor",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/birlesik/birlesik_sinif1080_koridor_unity.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      }
+     ]
+    },
+    {
+     "kod": "U2",
+     "ad": "Hafta 6 birleşik 1440 + gerçek zemin",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/birlesik/birlesik_sinif1440_koridor_gercek_zemin_unity.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      }
+     ]
+    },
+    {
+     "kod": "U8",
+     "ad": "Hafta 7 B3K (son Unity modeli)",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlesik_spirula_b3k_unity.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      }
+     ]
+    },
+    {
+     "kod": "H5D1",
+     "ad": "Hafta 5 LoMa inc 1080p (taban)",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "ns_dp_ters": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental/loma_sequential_loop_incremental/splatfacto/2026-10-23_164643/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "H5D2",
+     "ad": "Hafta 5 LoMa hierarchical",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_hierarchical_leaf250/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "kamera_esle": [
+        {
+         "transforms": "/content/drive/MyDrive/hafta5_derslik4/ns/loma_sequential_loop_incremental_1440_big/transforms.json",
+         "dataparser": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+        },
+        {
+         "transforms": "/content/drive/MyDrive/hafta5_derslik4/ns/loma_sequential_loop_hierarchical_leaf250/transforms.json",
+         "dataparser": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_hierarchical_leaf250/loma_sequential_loop_hierarchical_leaf250/splatfacto/2026-10-23_171728/dataparser_transforms.json"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kod": "H5D3",
+     "ad": "Hafta 5 SIFT exhaustive",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/sift_exhaustive_incremental/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "kamera_esle": [
+        {
+         "transforms": "/content/drive/MyDrive/hafta5_derslik4/ns/loma_sequential_loop_incremental_1440_big/transforms.json",
+         "dataparser": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+        },
+        {
+         "transforms": "/content/drive/MyDrive/hafta5_derslik4/ns/sift_exhaustive_incremental/transforms.json",
+         "dataparser": "/content/drive/MyDrive/hafta5_derslik4/runs/sift_exhaustive_incremental/sift_exhaustive_incremental/splatfacto/2026-10-26_034423/dataparser_transforms.json"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kod": "H5D4",
+     "ad": "Hafta 5 1440p big",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "ns_dp_ters": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "H5D5",
+     "ad": "Hafta 5 4K big",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_4k_big/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "ns_dp_ters": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_4k_big/loma_sequential_loop_incremental_4k_big/splatfacto/2026-10-24_183036/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "H5D6",
+     "ad": "Hafta 5 H: pozlama + kamera opt",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_H/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "ns_dp_ters": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_H/loma_sequential_loop_incremental_H/splatfacto/2026-10-25_162939/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "H5D7",
+     "ad": "Hafta 5 H2: pozlama düzeltmesi",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_H2/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "ns_dp_ters": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_H2/loma_sequential_loop_incremental_H2/splatfacto/2026-10-25_181726/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "H5D8",
+     "ad": "Hafta 5 DN-Splatter",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_DN/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "ns_dp_ters": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_DN/loma_DN/dn-splatter/2026-10-25_205616/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "H5D9",
+     "ad": "Hafta 5 1440p big + H2",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big_H2/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "ns_dp_ters": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big_H2/loma_sequential_loop_incremental_1440_big_H2/splatfacto/2026-10-26_101523/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "K1",
+     "ad": "Hafta 6 1× lens çekimi (05.11)",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4/runs/loma_sequential_loop_incremental_F/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4/runs/unity/derslik4_h6_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4/runs/loma_sequential_loop_incremental_F/export/splat.ply",
+        "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4/runs/unity/derslik4_h6_unity.ply"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "c2b": {
+   "kaynak": {
+    "tur": "colmap",
+    "sparse": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/sfm/loma/sequential_loop/incremental/sparse/1",
+    "kareler_klasoru": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/frames_1080"
+   },
+   "kareler": [
+    "1151",
+    "0301",
+    "0611",
+    "0551"
+   ],
+   "modeller": [
+    {
+     "kod": "E0",
+     "ad": "Hafta 6 taban (splatfacto 30k, 1080p)",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/runs/loma_sequential_loop_incremental/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/runs/loma_sequential_loop_incremental/loma_sequential_loop_incremental/splatfacto/2026-11-06_181548/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "E0H2",
+     "ad": "Hafta 6 H2 pozlama düzeltmesi",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/runs/loma_sequential_loop_incremental_H2/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/runs/loma_sequential_loop_incremental_H2/loma_sequential_loop_incremental_H2/splatfacto/2026-11-06_193116/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "E0B",
+     "ad": "Hafta 6 1440p big + H2",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/runs/loma_sequential_loop_incremental_1440_big_H2/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_cekim2/runs/loma_sequential_loop_incremental_1440_big_H2/loma_sequential_loop_incremental_1440_big_H2/splatfacto/2026-11-07_172359/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "SP0",
+     "ad": "Hafta 7 Spirula ultra (3 M)",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_ultra/step-000080000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "birlestir_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir.json",
+       "anahtar": "sinif"
+      }
+     ]
+    },
+    {
+     "kod": "SPY1",
+     "ad": "Hafta 7 Y1 budama + ince ayar",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_y1/step-000010000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "birlestir_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_y1.json",
+       "anahtar": "sinif"
+      }
+     ]
+    },
+    {
+     "kod": "SPB1",
+     "ad": "Hafta 7 B1 baştan 800k",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b1/step-000080000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "birlestir_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b1k.json",
+       "anahtar": "sinif"
+      }
+     ]
+    },
+    {
+     "kod": "SPB2",
+     "ad": "Hafta 7 B2 derinlik/normal + floater",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b2/step-000080000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "birlestir_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b2k.json",
+       "anahtar": "sinif"
+      }
+     ]
+    },
+    {
+     "kod": "SPB3",
+     "ad": "Hafta 7 B3 eski kareler + eski SfM",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/step-000080000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      }
+     ]
+    },
+    {
+     "kod": "T3",
+     "ad": "Hafta 8 c3m_80k (3 M)",
+     "ply": "/content/drive/MyDrive/Hafta 8 Çalışmaları/tarama/outputs_yedek/c3m_80k/step-000080000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 8 Çalışmaları/tarama/outputs_yedek/c3m_80k/scene_transform.json"
+      }
+     ]
+    },
+    {
+     "kod": "T6",
+     "ad": "Hafta 8 c6m_100k (6 M)",
+     "ply": "/content/drive/MyDrive/Hafta 8 Çalışmaları/tarama/outputs_yedek/c6m_100k/step-000100000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 8 Çalışmaları/tarama/outputs_yedek/c6m_100k/scene_transform.json"
+      }
+     ]
+    },
+    {
+     "kod": "U1",
+     "ad": "Hafta 6 birleşik 1080 + koridor",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/birlesik/birlesik_sinif1080_koridor_unity.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      }
+     ]
+    },
+    {
+     "kod": "U2",
+     "ad": "Hafta 6 birleşik 1440 + gerçek zemin",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/birlesik/birlesik_sinif1440_koridor_gercek_zemin_unity.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      }
+     ]
+    },
+    {
+     "kod": "U8",
+     "ad": "Hafta 7 B3K (son Unity modeli)",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlesik_spirula_b3k_unity.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      }
+     ]
+    },
+    {
+     "kod": "H5D1",
+     "ad": "Hafta 5 LoMa inc 1080p (taban)",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "ns_dp_ters": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental/loma_sequential_loop_incremental/splatfacto/2026-10-23_164643/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "H5D2",
+     "ad": "Hafta 5 LoMa hierarchical",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_hierarchical_leaf250/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "kamera_esle": [
+        {
+         "transforms": "/content/drive/MyDrive/hafta5_derslik4/ns/loma_sequential_loop_incremental_1440_big/transforms.json",
+         "dataparser": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+        },
+        {
+         "transforms": "/content/drive/MyDrive/hafta5_derslik4/ns/loma_sequential_loop_hierarchical_leaf250/transforms.json",
+         "dataparser": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_hierarchical_leaf250/loma_sequential_loop_hierarchical_leaf250/splatfacto/2026-10-23_171728/dataparser_transforms.json"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kod": "H5D3",
+     "ad": "Hafta 5 SIFT exhaustive",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/sift_exhaustive_incremental/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "kamera_esle": [
+        {
+         "transforms": "/content/drive/MyDrive/hafta5_derslik4/ns/loma_sequential_loop_incremental_1440_big/transforms.json",
+         "dataparser": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+        },
+        {
+         "transforms": "/content/drive/MyDrive/hafta5_derslik4/ns/sift_exhaustive_incremental/transforms.json",
+         "dataparser": "/content/drive/MyDrive/hafta5_derslik4/runs/sift_exhaustive_incremental/sift_exhaustive_incremental/splatfacto/2026-10-26_034423/dataparser_transforms.json"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kod": "H5D4",
+     "ad": "Hafta 5 1440p big",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "ns_dp_ters": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "H5D5",
+     "ad": "Hafta 5 4K big",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_4k_big/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "ns_dp_ters": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_4k_big/loma_sequential_loop_incremental_4k_big/splatfacto/2026-10-24_183036/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "H5D6",
+     "ad": "Hafta 5 H: pozlama + kamera opt",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_H/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "ns_dp_ters": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_H/loma_sequential_loop_incremental_H/splatfacto/2026-10-25_162939/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "H5D7",
+     "ad": "Hafta 5 H2: pozlama düzeltmesi",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_H2/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "ns_dp_ters": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_H2/loma_sequential_loop_incremental_H2/splatfacto/2026-10-25_181726/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "H5D8",
+     "ad": "Hafta 5 DN-Splatter",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_DN/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "ns_dp_ters": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_DN/loma_DN/dn-splatter/2026-10-25_205616/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "H5D9",
+     "ad": "Hafta 5 1440p big + H2",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big_H2/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+        "/content/drive/MyDrive/hafta5_derslik4/unity/derslik4_1440big_unity.ply"
+       ]
+      },
+      {
+       "ns_dp_ters": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big_H2/loma_sequential_loop_incremental_1440_big_H2/splatfacto/2026-10-26_101523/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "K1",
+     "ad": "Hafta 6 1× lens çekimi (05.11)",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4/runs/loma_sequential_loop_incremental_F/export/splat.ply",
+     "donusum": [
+      {
+       "wft_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_sinif/outputs/sinif_b3/scene_transform.json"
+      },
+      {
+       "birlestir": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b3k.json",
+       "anahtar": "sinif"
+      },
+      {
+       "icp_unity_ters": [
+        "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4/runs/unity/derslik4_h6_unity.ply",
+        "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/sinif_spirula_b3k_unity.ply"
+       ]
+      },
+      {
+       "eslestir_ters": [
+        "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4/runs/loma_sequential_loop_incremental_F/export/splat.ply",
+        "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4/runs/unity/derslik4_h6_unity.ply"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "h5": {
+   "kaynak": {
+    "tur": "colmap",
+    "sparse": "/content/drive/MyDrive/hafta5_derslik4/sfm/loma/sequential_loop/incremental/sparse/0",
+    "kareler_klasoru": "/content/drive/MyDrive/Hafta 8 Çalışmaları/model_karsilastirma/kareler_h5"
+   },
+   "kareler": [
+    "0250",
+    "0370",
+    "0610",
+    "0500"
+   ],
+   "modeller": [
+    {
+     "kod": "D1",
+     "ad": "Hafta 5 LoMa inc 1080p (taban)",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental/loma_sequential_loop_incremental/splatfacto/2026-10-23_164643/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "D2",
+     "ad": "Hafta 5 LoMa hierarchical",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_hierarchical_leaf250/export/splat.ply",
+     "kamera": {
+      "tur": "ns",
+      "transforms": "/content/drive/MyDrive/hafta5_derslik4/ns/loma_sequential_loop_hierarchical_leaf250/transforms.json",
+      "dataparser": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_hierarchical_leaf250/loma_sequential_loop_hierarchical_leaf250/splatfacto/2026-10-23_171728/dataparser_transforms.json"
+     }
+    },
+    {
+     "kod": "D3",
+     "ad": "Hafta 5 SIFT exhaustive",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/sift_exhaustive_incremental/export/splat.ply",
+     "kamera": {
+      "tur": "ns",
+      "transforms": "/content/drive/MyDrive/hafta5_derslik4/ns/sift_exhaustive_incremental/transforms.json",
+      "dataparser": "/content/drive/MyDrive/hafta5_derslik4/runs/sift_exhaustive_incremental/sift_exhaustive_incremental/splatfacto/2026-10-26_034423/dataparser_transforms.json"
+     }
+    },
+    {
+     "kod": "D4",
+     "ad": "Hafta 5 1440p big",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-10-24_162653/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "D5",
+     "ad": "Hafta 5 4K big",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_4k_big/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_4k_big/loma_sequential_loop_incremental_4k_big/splatfacto/2026-10-24_183036/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "D6",
+     "ad": "Hafta 5 H: pozlama + kamera opt",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_H/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_H/loma_sequential_loop_incremental_H/splatfacto/2026-10-25_162939/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "D7",
+     "ad": "Hafta 5 H2: pozlama düzeltmesi",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_H2/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_H2/loma_sequential_loop_incremental_H2/splatfacto/2026-10-25_181726/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "D8",
+     "ad": "Hafta 5 DN-Splatter",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_DN/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_DN/loma_DN/dn-splatter/2026-10-25_205616/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "D9",
+     "ad": "Hafta 5 1440p big + H2",
+     "ply": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big_H2/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/hafta5_derslik4/runs/loma_sequential_loop_incremental_1440_big_H2/loma_sequential_loop_incremental_1440_big_H2/splatfacto/2026-10-26_101523/dataparser_transforms.json"
+      }
+     ]
+    }
+   ]
+  },
+  "koridor": {
+   "kaynak": {
+    "tur": "colmap",
+    "sparse": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_koridor/sfm/loma/sequential_loop/incremental/sparse/0",
+    "kareler_klasoru": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_koridor/frames_1080"
+   },
+   "kareler": [
+    "0010",
+    "0060",
+    "0130",
+    "0170"
+   ],
+   "modeller": [
+    {
+     "kod": "R1",
+     "ad": "Hafta 6 koridor 1440p big",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_koridor/runs/loma_sequential_loop_incremental_1440_big/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_koridor/runs/loma_sequential_loop_incremental_1440_big/loma_sequential_loop_incremental_1440_big/splatfacto/2026-11-07_135415/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "R2",
+     "ad": "Hafta 6 koridor 1440p big + H2",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_koridor/runs/loma_sequential_loop_incremental_1440_big_H2/export/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_koridor/runs/loma_sequential_loop_incremental_1440_big_H2/loma_sequential_loop_incremental_1440_big_H2/splatfacto/2026-11-07_151456/dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "R3",
+     "ad": "Hafta 7 Spirula koridor ultra",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_koridor/outputs/koridor_ultra/step-000080000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_koridor/runs/loma_sequential_loop_incremental_1440_big_H2/loma_sequential_loop_incremental_1440_big_H2/splatfacto/2026-11-07_151456/dataparser_transforms.json"
+      },
+      {
+       "eslestir": [
+        "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_koridor/runs/loma_sequential_loop_incremental_1440_big_H2/export/splat.ply",
+        "/content/drive/MyDrive/Hafta 6 Çalışmaları/birlesik/birlesik_sinif1440_koridor_unity.ply"
+       ]
+      },
+      {
+       "birlestir_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir.json",
+       "anahtar": "koridor"
+      }
+     ]
+    },
+    {
+     "kod": "R4",
+     "ad": "Hafta 7 koridor Y1",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_koridor/outputs/koridor_y1/step-000010000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_koridor/runs/loma_sequential_loop_incremental_1440_big_H2/loma_sequential_loop_incremental_1440_big_H2/splatfacto/2026-11-07_151456/dataparser_transforms.json"
+      },
+      {
+       "eslestir": [
+        "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_koridor/runs/loma_sequential_loop_incremental_1440_big_H2/export/splat.ply",
+        "/content/drive/MyDrive/Hafta 6 Çalışmaları/birlesik/birlesik_sinif1440_koridor_unity.ply"
+       ]
+      },
+      {
+       "birlestir_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_y1.json",
+       "anahtar": "koridor"
+      }
+     ]
+    },
+    {
+     "kod": "R5",
+     "ad": "Hafta 7 koridor B1",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_koridor/outputs/koridor_b1/step-000080000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_koridor/runs/loma_sequential_loop_incremental_1440_big_H2/loma_sequential_loop_incremental_1440_big_H2/splatfacto/2026-11-07_151456/dataparser_transforms.json"
+      },
+      {
+       "eslestir": [
+        "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_koridor/runs/loma_sequential_loop_incremental_1440_big_H2/export/splat.ply",
+        "/content/drive/MyDrive/Hafta 6 Çalışmaları/birlesik/birlesik_sinif1440_koridor_unity.ply"
+       ]
+      },
+      {
+       "birlestir_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b1k.json",
+       "anahtar": "koridor"
+      }
+     ]
+    },
+    {
+     "kod": "R6",
+     "ad": "Hafta 7 koridor B2 (B3K içinde)",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_koridor/outputs/koridor_b2/step-000080000.ckpt/splat.ply",
+     "donusum": [
+      {
+       "ns_dp": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_koridor/runs/loma_sequential_loop_incremental_1440_big_H2/loma_sequential_loop_incremental_1440_big_H2/splatfacto/2026-11-07_151456/dataparser_transforms.json"
+      },
+      {
+       "eslestir": [
+        "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4_koridor/runs/loma_sequential_loop_incremental_1440_big_H2/export/splat.ply",
+        "/content/drive/MyDrive/Hafta 6 Çalışmaları/birlesik/birlesik_sinif1440_koridor_unity.ply"
+       ]
+      },
+      {
+       "birlestir_ters": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlestir_b2k.json",
+       "anahtar": "koridor"
+      }
+     ]
+    }
+   ]
+  },
+  "birlesik": {
+   "kaynak": {
+    "tur": "unity",
+    "pozlar": {
+     "poz1": [
+      [
+       -1,
+       1.6,
+       0.5
+      ],
+      [
+       5,
+       -82,
+       0
+      ]
+     ],
+     "poz2": [
+      [
+       9,
+       1.6,
+       -6.5
+      ],
+      [
+       10,
+       -57,
+       0
+      ]
+     ],
+     "poz3": [
+      [
+       -9,
+       1.6,
+       2
+      ],
+      [
+       10,
+       90,
+       0
+      ]
+     ],
+     "kursu_karsi": [
+      [
+       -9.0,
+       1.6,
+       3.3
+      ],
+      [
+       18.43,
+       -90,
+       0
+      ]
+     ]
+    },
+    "W": 1920,
+    "H": 1080,
+    "dikey_fov": 60
+   },
+   "modeller": [
+    {
+     "kod": "U1",
+     "ad": "Hafta 6 birleşik 1080 + koridor",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/birlesik/birlesik_sinif1080_koridor_unity.ply"
+    },
+    {
+     "kod": "U2",
+     "ad": "Hafta 6 birleşik 1440 + gerçek zemin",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/birlesik/birlesik_sinif1440_koridor_gercek_zemin_unity.ply"
+    },
+    {
+     "kod": "U3",
+     "ad": "Hafta 7 Spirula TAM (4,46 M)",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlesik_spirula_unity.ply"
+    },
+    {
+     "kod": "U4",
+     "ad": "Hafta 7 budanmış SH3 (2,69 M)",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlesik_spirula_budanmis_sh3_unity.ply"
+    },
+    {
+     "kod": "U5",
+     "ad": "Hafta 7 Y1",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlesik_spirula_y1_unity.ply"
+    },
+    {
+     "kod": "U6",
+     "ad": "Hafta 7 B1K",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlesik_spirula_b1k_unity.ply"
+    },
+    {
+     "kod": "U7",
+     "ad": "Hafta 7 B2K",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlesik_spirula_b2k_unity.ply"
+    },
+    {
+     "kod": "U8",
+     "ad": "Hafta 7 B3K (son)",
+     "ply": "/content/drive/MyDrive/Hafta 7 Çalışmaları/spirula_birlesik/birlesik_spirula_b3k_unity.ply"
+    }
+   ]
+  },
+  "k1": {
+   "kaynak": {
+    "tur": "ns",
+    "transforms": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4/ns/loma_sequential_loop_incremental_F/transforms.json",
+    "dataparser": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4/runs/loma_sequential_loop_incremental_F/loma_sequential_loop_incremental_F/splatfacto/2026-11-05_182141/dataparser_transforms.json",
+    "kareler_klasoru": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4/frames_1080"
+   },
+   "kareler": [
+    "0850",
+    "0310",
+    "1440",
+    "1480"
+   ],
+   "modeller": [
+    {
+     "kod": "K1",
+     "ad": "Hafta 6 1× lens çekimi (05.11)",
+     "ply": "/content/drive/MyDrive/Hafta 6 Çalışmaları/derslik4/runs/loma_sequential_loop_incremental_F/export/splat.ply"
+    }
+   ]
+  }
+ }
+}

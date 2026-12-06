@@ -1,0 +1,149 @@
+{
+ "cikti": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\experiments\\hafta-08_model_karsilastirma\\render",
+ "gruplar": {
+  "sinif01": {
+   "kaynak": {
+    "tur": "ns",
+    "transforms": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\data\\sinif-01\\sfm_exhaustive\\transforms.json",
+    "dataparser": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G1_varsayilan\\G1_varsayilan\\splatfacto\\2026-10-14_184430\\dataparser_transforms.json",
+    "kareler_klasoru": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\data\\sinif-01\\sfm_exhaustive\\images"
+   },
+   "kareler": [
+    "frame_00180",
+    "frame_00130",
+    "frame_00050",
+    "frame_00040"
+   ],
+   "modeller": [
+    {
+     "kod": "S1",
+     "ad": "Hafta 3 G1 varsayılan (15k)",
+     "ply": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\models\\sinif-01_G1_varsayilan\\splat.ply",
+     "mod": "classic",
+     "donusum": [
+      {
+       "ns_dp_ters": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G1_varsayilan\\G1_varsayilan\\splatfacto\\2026-10-14_184430\\dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G1_varsayilan\\G1_varsayilan\\splatfacto\\2026-10-14_184430\\dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "S2",
+     "ad": "Hafta 3 G2 antialiased (15k)",
+     "ply": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\models\\sinif-01_G2_antialiased\\splat.ply",
+     "mod": "antialiased",
+     "donusum": [
+      {
+       "ns_dp_ters": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G1_varsayilan\\G1_varsayilan\\splatfacto\\2026-10-14_184430\\dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G2_antialiased\\G2_antialiased\\splatfacto\\2026-10-14_185353\\dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "S3",
+     "ad": "Hafta 3 G2 antialiased 30k",
+     "ply": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\models\\sinif-01_G2_antialiased_30k\\splat.ply",
+     "mod": "antialiased",
+     "donusum": [
+      {
+       "ns_dp_ters": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G1_varsayilan\\G1_varsayilan\\splatfacto\\2026-10-14_184430\\dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G2_antialiased_30k\\G2_antialiased_30k\\splatfacto\\2026-10-14_234700\\dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "S4",
+     "ad": "Hafta 3 G3 ölçek düzenleme",
+     "ply": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\models\\sinif-01_G3_scalereg\\splat.ply",
+     "mod": "classic",
+     "donusum": [
+      {
+       "ns_dp_ters": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G1_varsayilan\\G1_varsayilan\\splatfacto\\2026-10-14_184430\\dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G3_scalereg\\G3_scalereg\\splatfacto\\2026-10-14_190321\\dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "S5",
+     "ad": "Hafta 3 G4 kamera opt",
+     "ply": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\models\\sinif-01_G4_camopt\\splat.ply",
+     "mod": "classic",
+     "donusum": [
+      {
+       "ns_dp_ters": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G1_varsayilan\\G1_varsayilan\\splatfacto\\2026-10-14_184430\\dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G4_camopt\\G4_camopt\\splatfacto\\2026-10-14_191430\\dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "S6",
+     "ad": "Hafta 3 G5 big",
+     "ply": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\models\\sinif-01_G5_big\\splat.ply",
+     "mod": "classic",
+     "donusum": [
+      {
+       "ns_dp_ters": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G1_varsayilan\\G1_varsayilan\\splatfacto\\2026-10-14_184430\\dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G5_big\\G5_big\\splatfacto\\2026-10-14_192832\\dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "S7",
+     "ad": "Hafta 3 G6 tam çözünürlük",
+     "ply": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\models\\sinif-01_G6_tamcozunurluk\\splat.ply",
+     "mod": "classic",
+     "donusum": [
+      {
+       "ns_dp_ters": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G1_varsayilan\\G1_varsayilan\\splatfacto\\2026-10-14_184430\\dataparser_transforms.json"
+      },
+      {
+       "ns_dp": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\G6_tamcozunurluk\\G6_tamcozunurluk\\splatfacto\\2026-10-14_194621\\dataparser_transforms.json"
+      }
+     ]
+    },
+    {
+     "kod": "S8",
+     "ad": "Hafta 4 SIFT exhaustive inc",
+     "ply": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\models\\sinif-01_h04_sift_exhaustive_incremental\\splat.ply",
+     "kamera": {
+      "tur": "ns",
+      "transforms": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\data\\sinif-01\\hafta-04\\ns\\sift_exhaustive_incremental\\transforms.json",
+      "dataparser": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\hafta-04\\sift_exhaustive_incremental\\sift_exhaustive_incremental\\splatfacto\\2026-10-19_203757\\dataparser_transforms.json"
+     }
+    },
+    {
+     "kod": "S9",
+     "ad": "Hafta 4 LoMa sequential inc",
+     "ply": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\models\\sinif-01_h04_loma_sequential_incremental\\splat.ply",
+     "kamera": {
+      "tur": "ns",
+      "transforms": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\data\\sinif-01\\hafta-04\\ns\\loma_sequential_incremental\\transforms.json",
+      "dataparser": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\hafta-04\\loma_sequential_incremental\\loma_sequential_incremental\\splatfacto\\2026-10-20_114136\\dataparser_transforms.json"
+     }
+    },
+    {
+     "kod": "S10",
+     "ad": "Hafta 4 ALIKED seq+döngü inc",
+     "ply": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\models\\sinif-01_h04_aliked_sequential_loop_incremental\\splat.ply",
+     "kamera": {
+      "tur": "ns",
+      "transforms": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\data\\sinif-01\\hafta-04\\ns\\aliked_sequential_loop_incremental\\transforms.json",
+      "dataparser": "C:\\Users\\sabod\\OneDrive\\Desktop\\accessible-route-planning\\runs\\sinif-01\\hafta-04\\aliked_sequential_loop_incremental\\aliked_sequential_loop_incremental\\splatfacto\\2026-10-20_044517\\dataparser_transforms.json"
+     }
+    }
+   ]
+  }
+ }
+}

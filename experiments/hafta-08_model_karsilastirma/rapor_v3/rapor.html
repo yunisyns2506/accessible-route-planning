@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>3DGS Modellerinin Gelişimi: Hafta 3 – Hafta 8</title>
+<style>
+@page{size:A4 landscape;margin:8mm 10mm 7mm}
+:root{--ink:#15181d;--mute:#5b636e;--line:#dfe3e7;--acc:#0b5d63;--accbg:#eef5f5;--a:#257de0;--b:#f47230;--good:#0b6b3a;--bad:#9a3b12}
+*{box-sizing:border-box}
+body{margin:0;font:9.4pt/1.45 "Segoe UI",Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{height:194mm;break-after:page;display:flex;flex-direction:column;overflow:hidden;position:relative}
+.page:last-child{break-after:auto}
+@media screen{body{background:#888}.page{width:297mm;height:210mm;padding:8mm 10mm 7mm;background:#fff;margin:0 auto 6mm}body.one .page{margin:0}}
+.run{display:flex;justify-content:space-between;font-size:7.4pt;color:#7a828d;border-bottom:.3mm solid #d9dde2;padding-bottom:1.2mm;margin-bottom:3mm;flex:none}
+h1{font:400 31pt/1.08 Georgia,serif;margin:0}
+h2{font:400 16.5pt/1.15 Georgia,serif;margin:0 0 1.6mm;flex:none}
+h2 .wk{display:inline-block;font:600 8.6pt "Segoe UI";color:#fff;background:var(--acc);border-radius:1mm;padding:.6mm 2mm;margin-right:2.5mm;vertical-align:4pt}
+h2 .wk.alt{background:#3d4652}
+h3{font:600 10.2pt "Segoe UI";margin:2.5mm 0 1.2mm}
+p{margin:0 0 2mm}
+.lead{font-size:9.9pt;max-width:262mm;margin-bottom:2.6mm;color:#262b31;flex:none}
+.g{display:grid;gap:2.4mm 3mm;align-content:start}
+.g+.g{margin-top:2.6mm}
+figure{margin:0;min-width:0;position:relative}
+figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:.8mm;background:#ddd}
+.crop{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:.8mm;background:#ddd}
+.crop img{position:absolute;max-width:none;height:auto;aspect-ratio:auto;border-radius:0}
+figure.gt img,figure.gt .crop{outline:.7mm solid var(--acc);outline-offset:-.7mm}
+figure.gt .crop img{outline:none}
+figcaption{font-size:7.9pt;line-height:1.25;padding-top:.9mm;display:flex;justify-content:space-between;gap:2mm}
+figcaption b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+figcaption span{color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+figure.gt figcaption b{color:var(--acc)}
+.tag{position:absolute;left:1.2mm;top:1.2mm;font-size:6.6pt;font-weight:600;background:#15181dcc;color:#fff;padding:.3mm 1.3mm;border-radius:.6mm;z-index:2}
+.tag.tr{background:#7a5a00e0}
+.wkb{position:absolute;right:1.2mm;top:1.2mm;font-size:6.6pt;font-weight:600;background:#ffffffe0;color:var(--ink);padding:.3mm 1.3mm;border-radius:.6mm;z-index:2}
+.note{font-size:7.8pt;color:var(--mute);margin-top:auto;padding-top:1.4mm;flex:none}
+table{width:100%;border-collapse:collapse;font-size:8.1pt}
+th,td{text-align:left;vertical-align:top;padding:1.05mm 1.6mm 1.05mm 0;border-bottom:.25mm solid var(--line)}
+th{font-weight:600;color:#4a525d;border-bottom:.4mm solid var(--ink);font-size:7.7pt}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.k{font-weight:600;white-space:nowrap}
+tr.best td{background:#e8f3f3}
+table.sm td,table.sm th{padding-top:.6mm;padding-bottom:.6mm}
+.plus{color:var(--good)}.minus{color:var(--bad)}
+.box{border-left:1.2mm solid var(--acc);background:var(--accbg);padding:2mm 3mm;margin:1mm 0 2.4mm;flex:none}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:7mm}
+.big{font:400 21pt/1.1 Georgia,serif;color:var(--acc)}
+.figs{display:grid;grid-template-columns:repeat(4,1fr);border-top:.6mm solid var(--ink);margin:2mm 0 3mm}
+.figs div{padding:2mm 5mm 1mm 0}.figs span{font-size:8pt;color:var(--mute);display:block;margin-top:.8mm}
+.cover{justify-content:center;padding:0 6mm}
+.cover .sub{font-size:12.5pt;color:#3c444e;margin:4mm 0 5mm;max-width:215mm;line-height:1.45}
+.cover .meta{font-size:10pt;color:#454d57;line-height:1.7}
+.cover .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:2.4mm;margin-top:9mm}
+ul{margin:0 0 2mm;padding-left:5mm}li{margin-bottom:1mm}
+ol.find{margin:0;padding-left:5.5mm}ol.find li{margin-bottom:1.8mm}ol.find b{font-weight:600}
+.sec{justify-content:center;padding:0 8mm}
+.sec .num{font:400 60pt/1 Georgia,serif;color:var(--acc)}
+.sec h1{margin-top:2mm}
+.sec .sub{font-size:11.5pt;color:#3c444e;max-width:200mm;margin-top:4mm}
+/* soy ağacı */
+.line{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin:2mm 0 4mm;position:relative}
+.wkcol{padding:0 2.4mm;border-left:.3mm dashed #c4cad1}
+.wkcol:first-child{border-left:0;padding-left:0}
+.wkcol .w{font:600 8pt "Segoe UI";color:var(--acc);text-transform:uppercase;letter-spacing:.06em}
+.wkcol .s{font-size:7.6pt;color:var(--mute);margin-bottom:1.5mm;min-height:7mm}
+.card{border:.3mm solid #c9d0d6;border-radius:1.2mm;padding:1.2mm 1.8mm;margin-bottom:1.6mm;font-size:7.7pt;line-height:1.3;background:#fff}
+.card b{display:block;font-size:8.2pt}
+.card.win{border-color:var(--acc);background:var(--accbg)}
+.card.dead{color:#7d858f;border-style:dashed}
+/* ısı haritası */
+table.hm{table-layout:fixed}
+table.hm td,table.hm th{padding:.75mm 1mm;text-align:center;font-variant-numeric:tabular-nums;font-size:7.6pt;border-bottom:.25mm solid #fff}
+table.hm th{font-size:7.2pt;border-bottom:.4mm solid var(--ink)}
+table.hm td.m,table.hm th.m{text-align:left;font-weight:600;width:24mm}
+table.hm td.tr{background-image:repeating-linear-gradient(135deg,transparent 0 1.1mm,#ffffff88 1.1mm 1.6mm)}
+table.hm td.na{color:#aab0b7}
+table.hm td.bst{font-weight:700;outline:.45mm solid var(--ink);outline-offset:-.45mm}
+table.hm tr.sep td{border-top:.5mm solid #fff}
+.hmgrp{font-size:7.2pt;color:var(--mute);font-weight:400}
+/* çubuk grafikler */
+.bars{display:grid;grid-template-columns:repeat(3,1fr);gap:7mm}
+.bar h3{margin:0 0 .4mm}.bar .u{font-size:7.6pt;color:var(--mute);margin-bottom:1.6mm}
+.br{display:grid;grid-template-columns:23mm 1fr 13mm;align-items:center;gap:1.6mm;height:6.1mm;font-size:7.8pt}
+.br .l{font-weight:600;white-space:nowrap}
+.br .t{position:relative;height:3.4mm}
+.br .t i{position:absolute;left:0;top:0;bottom:0;background:#9fb3c4;border-radius:0 1mm 1mm 0}
+.br.hi .t i{background:var(--acc)}
+.br .t s{position:absolute;top:-1mm;bottom:-1mm;border-left:.3mm dashed #6b737d}
+.br .v{text-align:right;font-variant-numeric:tabular-nums;color:#262b31}
+.br.gap{height:2.2mm}
+.axisl{display:grid;grid-template-columns:23mm 1fr 13mm;gap:1.6mm;font-size:6.8pt;color:var(--mute)}
+.axisl div:nth-child(2){display:flex;justify-content:space-between;border-top:.25mm solid #b7bec6;padding-top:.5mm}
+/* sahne sayfası */
+.scene{display:grid;grid-template-columns:72mm 1fr;gap:5mm;flex:1;min-height:0}
+.scene .txt{font-size:8.5pt;line-height:1.42}
+.scene .txt h3{margin-top:0}
+.scene .txt p{margin-bottom:1.8mm}
+.blk{font:600 7.4pt "Segoe UI";color:var(--mute);text-transform:uppercase;letter-spacing:.07em;margin:0 0 1mm}
+/* Derslik 3 kare satırı */
+.d3row{display:grid;grid-template-columns:1fr 62mm 62mm 62mm;gap:3mm;margin-bottom:2.2mm;align-items:start}
+.d3row.lg{grid-template-columns:1fr 76mm 76mm 76mm;margin-bottom:3.4mm}
+.d3row .inf{font-size:8.1pt;line-height:1.38}
+.d3row .inf .h{font:400 12.5pt/1.1 Georgia,serif;margin-bottom:.8mm}
+.d3row .inf .h small{font:600 7.6pt "Segoe UI";color:#fff;border-radius:.8mm;padding:.3mm 1.4mm;margin-left:1.5mm;vertical-align:2pt}
+.mini{display:grid;grid-template-columns:auto 1fr 1fr;gap:.2mm 3mm;font-variant-numeric:tabular-nums;font-size:7.9pt;margin:1mm 0 1.2mm;max-width:62mm}
+.mini span:nth-child(3n+2),.mini span:nth-child(3n){text-align:right}
+.mini .hh{color:var(--mute);font-size:7.3pt}
+.ca{color:var(--a)}.cb{color:var(--b)}
+.key{display:inline-block;width:2.4mm;height:2.4mm;border-radius:50%;vertical-align:-.2mm;margin-right:1mm}
+/* dumbbell */
+.db{display:grid;grid-template-columns:27mm 1fr 11mm 11mm 14mm 15mm;align-items:center;gap:2mm;font-size:7.9pt;height:7.2mm;border-bottom:.25mm solid var(--line);font-variant-numeric:tabular-nums}
+.db.hd{height:auto;font-size:7.3pt;color:#4a525d;font-weight:600;border-bottom:.4mm solid var(--ink);padding-bottom:.8mm}
+.db .tr2{position:relative;height:4mm}
+.db .tr2 em{position:absolute;top:1.85mm;height:.35mm;background:#9aa3ad}
+.db .tr2 b{position:absolute;top:.4mm;width:3.2mm;height:3.2mm;margin-left:-1.6mm;border-radius:50%;border:.4mm solid #fff}
+.db .r{text-align:right}
+.dbax{display:grid;grid-template-columns:27mm 1fr 11mm 11mm 14mm 15mm;gap:2mm;font-size:6.8pt;color:var(--mute);margin-top:.6mm}
+.dbax div:nth-child(2){position:relative;height:3mm}
+.dbax i{position:absolute;font-style:normal;transform:translateX(-50%)}
+</style>
+</head>
+<body>
+<div id="doc"></div>
+<script src="../rapor_v2/olcutler.js"></script>
+<script>
+{
+const IMG='../rapor_v2/img/',KIRP='../rapor_v2/kirp/';
+// Derslik 3: 8 test karesi, ham PSNR ve LPIPS (A: yalnız video, B: video + fotoğraf)
+const D3=[
+ {i:'132',g:'A çok önde',c:'a',pa:26.40,pb:22.43,la:.401,lb:.422,crop:[18,8,2.2],
+  w:'A\'nın en belirgin üstünlüğü bu karede: +4,0 dB. Kamera tavana dönerken çekilmiş; gerçek karenin kendisi de bulanık. Tavan karoları A\'da kısmen seçilebiliyor, B\'de koyu ve düzgün bir sise karışıyor.',
+  cw:'Gerçek karede tavan karoları koyu lekeler olarak görülüyor. A bu deseni kısmen koruyor; B\'de karolar kayboluyor, yerini tek tonlu bir sis alıyor.'},
+ {i:'004',g:'A önde',c:'a',pa:26.84,pb:24.76,la:.339,lb:.358,crop:[28,14,2.2],
+  w:'Sıraların dizildiği genel görünüm. A, PSNR\'da 2,1 dB, LPIPS\'te de önde. Gözle bakıldığında iki çizim çok yakın; sayısal fark büyük olasılıkla duvar ve zemin gibi geniş düz yüzeylerin tonundan geliyor.',
+  cw:'Masa ve sandalye dizisi iki modelde de aynı ayrıntı düzeyinde. Fark yapısal değil, ton farkı.'},
+ {i:'119',g:'B önde',c:'b',pa:25.11,pb:26.86,la:.341,lb:.334,crop:[46,12,2],
+  w:'B\'nin en çok önde olduğu kare (+1,7 dB). Yakından çekilmiş masa ve sandalye, fotoğrafların iyi kapsadığı bir bakış açısına denk geliyor. A\'da sol duvarda sarımsı bir renk kayması var.',
+  cw:'Masa kenarı ve sandalye sırtları iki modelde de keskin. Fark, çerçevenin dışında kalan sol duvarın renginde.'},
+ {i:'093',g:'B önde',c:'b',pa:25.72,pb:27.28,la:.309,lb:.304,crop:[56,18,2.6],
+  w:'Tahta duvarı boyunca uzanan bakış. B, PSNR\'da 1,6 dB önde; LPIPS\'te iki model neredeyse eşit, yani algısal fark küçük.',
+  cw:'Kapı, askılık ve sandalyedeki çanta iki modelde de doğru yerde ve benzer keskinlikte.'},
+ {i:'139',g:'Tipik kare',c:'n',pa:25.12,pb:24.96,la:.372,lb:.382,crop:[30,20,2],
+  w:'Farkın medyana yakın olduğu sıradan bir kare. İki model hemen hemen aynı görüntüyü üretiyor.',
+  cw:''},
+ {i:'094',g:'Tipik, zor doku',c:'n',pa:20.24,pb:20.07,la:.541,lb:.555,crop:[16,12,2],
+  w:'Kürsü ve öğretmen masası. Fark küçük, ancak iki modelin LPIPS değeri de çok yüksek (0,54+): klavye, kablolar ve ahşap doku iki modelde de yumuşamış.',
+  cw:'Klavye tuşları, kablolar ve masanın ahşap dokusu iki modelde de aynı ölçüde yumuşamış; fotoğraflar bu ayrıntıyı geri getirmemiş.'},
+ {i:'061',g:'İkisi de zayıf',c:'n',pa:16.22,pb:16.25,la:.334,lb:.336,crop:[0,15,2.2],
+  w:'Test kümesinin en düşük karelerinden biri (~16 dB). Geometri doğru ve çizim gerçek kareyle hizalı; düşük değer büyük olasılıkla parlaklık ve renk farkından geliyor: pencereden görünen ağaçlar çizimde soluk, duvar tonu farklı. Ham PSNR bu farkı ağır cezalandırıyor.',
+  cw:'Pencereden görünen ağaçlar gerçek karede canlı, iki çizimde de soluk ve beyaza kaçıyor. Pencere çerçevesi ve radyatör ise doğru yerde.'},
+ {i:'001',g:'İkisi de zayıf',c:'n',pa:16.82,pb:16.98,la:.341,lb:.340,crop:[0,0,2],
+  w:'Videonun ilk karesi, ~17 dB. Yine geometri doğru, fark parlaklıkta: gerçek karede pencereler ve zemin daha parlak, dışarıdaki ağaçlar seçilebiliyor; çizimlerde pencereler soluk. İki model aynı biçimde etkileniyor.',
+  cw:''}];
+const fx=(v,d=1)=>v==null?'—':v.toFixed(d).replace('.',',');
+const sg=v=>(v>=0?'+':'−')+fx(Math.abs(v),2);
+
+// ---- model kayıtları: kod -> [hafta, ad, gaussian, artı, eksi]
+const M={
+O1:[3,'Oda · 309 video karesi',710509,'Veri toplaması hızlı','Bulanık ve az örtüşen kareler; havada asılı iğne biçimli yapılar oluştu'],
+O2:[3,'Oda · 79 fotoğraf',381108,'Keskin kareler; iğne yapılar kayboldu','Örtüşme yetersiz: SfM modeli üç parçaya ayrıldı'],
+O3:[3,'Oda · 512 fotoğraf',696207,'SfM tek parça; her nokta ortalama 7,9 karede görülüyor','Yedi ayar aynı anda değişti; kazancın kaynağı ayrıştırılamadı'],
+S1:[3,'splatfacto, varsayılan (15k adım)',551244,'Hızlı; karşılaştırma tabanı (540×960)','Kenarlarda basamaklanma (aliasing)'],
+S2:[3,'Antialiased çizim',565599,'Üç ölçütte de iyileşme; yalnız %6 ek süre','—'],
+S3:[3,'Antialiased, 30k adım',564657,'Haftanın en iyisi: 15k adıma göre +0,67 dB','Eğitim süresi iki katı'],
+S4:[3,'Ölçek düzenlileştirme',534192,'İğne biçimli Gaussian\'ları bastırıyor','Ölçütlerde kazanç yok'],
+S5:[3,'Kamera pozu optimizasyonu',540493,'Eğitim karelerine daha iyi uyum','Sahne test kameralarına göre kayıyor; ölçüm bozuluyor'],
+S6:[3,'splatfacto-big',1289756,'Ayrıntı için daha çok Gaussian','Kazanç yok; dosya 2,3 kat büyük'],
+S7:[3,'Tam çözünürlük (1080×1920)',673385,'İnce ayrıntı için','Kazanç yok; bellek kullanımı arttı'],
+S8:[4,'SfM: SIFT, tüm çiftler (exhaustive)',560704,'Güvenilir geometri; referans yöntem','Süre kare sayısının karesiyle büyüyor; dokusuz karelerin %18\'i yerleşmedi'],
+S9:[4,'SfM: LoMa, sıralı eşleştirme',577619,'Exhaustive kalitesi 19 kat kısa sürede; dokusuz kareler de yerleşti','Özellik çıkarma kare başına 18 sn'],
+S10:[4,'SfM: ALIKED, sıralı + döngü',570151,'Hızlı','Birbirine benzeyen yüzeylerde yanlış eşleşme; oda kendi üstüne katlandı'],
+D1:[5,'LoMa SfM + splatfacto, 1080p',404247,'1000 karenin hepsi yerleşti; en doğru pozlar','Beyaz duvarlarda gri lekeler'],
+D2:[5,'LoMa, hierarchical mapper',399423,'SfM %31 daha hızlı','D1\'in 0,88 dB gerisinde'],
+D3:[5,'SIFT exhaustive',398852,'—','SfM 8 saat; 20 kare eğitime giremedi, kapıda ayrıntı kaybı'],
+D4:[5,'1440p, splatfacto-big',1108428,'Tahta yazısı ve portre keskinleşti; çekimin en iyi ölçütleri','Eğitim 2,7 kat uzun, Gaussian 3 kat'],
+D5:[5,'4K, splatfacto-big',1150002,'—','1440p\'yi geçmedi; A100 gerektirdi'],
+D6:[5,'Pozlama düzeltmesi + kamera opt. (H)',369945,'Duvarlar temiz','Sahne kayıyor; ölçüm hattında kullanılamaz'],
+D7:[5,'Pozlama düzeltmesi (H2)',406849,'Beyaz duvar lekeleri büyük ölçüde kalktı','Eğitim 2,7 kat uzun'],
+D8:[5,'DN-Splatter (tahmini derinlik)',456570,'Derinlik denetimi','Derinlik tahmini tutarsız; kürsü ve portre bozuldu, 3,8 saat'],
+D9:[5,'1440p big + H2',1038109,'Keskinlik ve temiz duvar bir arada','En pahalısı; ölçütlerde D4\'ün gerisinde'],
+K1:[6,'1× lens çekimi',511370,'Nesne başına daha çok piksel','Dar görüş açısı, az örtüşme: 106 kamera elendi, pozlar bozuk'],
+E0:[6,'0,5× yeniden çekim, splatfacto',407675,'1500 karenin hepsi yerleşti; kaynak kareler daha keskin','Model netliği hafta 5\'e göre belirgin artmadı'],
+E0H2:[6,'E0 + pozlama düzeltmesi (H2)',388926,'Duvar lekeleri azaldı; ilk Unity modelinde kullanıldı','Eğitim 3,4 kat uzun, 49,8 GB RAM'],
+E0B:[6,'1440p big + H2',970339,'Görselde biraz daha keskin','Ölçütlerde fark yok; 2,4 kat Gaussian'],
+R1:[6,'Koridor · 1440p big',1254618,'422 karenin hepsi yerleşti','—'],
+R2:[6,'Koridor · 1440p big + H2',1210630,'Duvar rengi tutarlı; birleşik modelde kullanıldı','Ham PSNR R1\'in gerisinde'],
+U1:[6,'Birleşik · E0H2 + R2',975170,'Tek, metre ölçekli model (ölçek RMSE 3,45 cm)','—'],
+U2:[6,'Birleşik · E0B + R2 + düz zemin',1387985,'Zemindeki dalgalanma kalktı','Quest 2\'de 17–39 FPS'],
+E1:[7,'Kapsam tabanlı kare seçimi',394021,'Az görülen bölge oranı %9,4 → %5,8','E0\'ı geçmedi: darboğaz kare seçiminde değil, eğitimde'],
+SP0:[7,'Spirula ultra · 3 M, 80k adım',2994745,'Genel netlik arttı; pozlama ve kalibrasyon düzeltmesi','Kürsü çevresi dağınık; VR\'da 16,5 FPS'],
+SPY1:[7,'SP0\'dan budama · 800 bin',799872,'VR\'da 49,4 FPS','Tahta yazısı kayboldu; kürsü bozuk'],
+SPB1:[7,'Baştan 800 bin sınırla eğitim',799449,'Budamadan iyi; SP0\'a yakın kalite','Kürsü bozuk'],
+SPB2:[7,'B1 + derinlik/normal, floater bastırma',799740,'Tahtadaki lekeler gitti; VR\'da 80 FPS','Kürsü bozuk'],
+SPB3:[7,'B2 ayarları + eski kareler ve SfM',799676,'Kürsü bozulması kalktı; 0,8 M ile en iyi model','Eski SfM 277 dk sürüyor (Spirula SfM 9,6 dk)'],
+R3:[7,'Koridor · Spirula ultra, 3 M',2998878,'Asansör çevresi keskin','247 kare; bazı karelerde R1\'in gerisinde'],
+R4:[7,'Koridor · budama, 600 bin',599997,'Hafif','Ayrıntı kaybı'],
+R5:[7,'Koridor · baştan 400 bin',399968,'Hafif; R3\'e yakın','—'],
+R6:[7,'Koridor · B2 ayarları, 400 bin',399982,'VR modelindeki koridor','—'],
+U3:[7,'Birleşik · Spirula 3 M',4455645,'Keskin','Çok ağır: 16,5 FPS; kürsü dağınık'],
+U4:[7,'Birleşik · görünürlük budaması',2685518,'24,7 FPS','Hâlâ ağır'],
+U5:[7,'Birleşik · Y1',869402,'49,4 FPS','Tahta yazısı kayıp'],
+U6:[7,'Birleşik · B1K',856700,'77,3 FPS','Kürsü bozuk'],
+U7:[7,'Birleşik · B2K',908791,'80,2 FPS','Kürsü bozuk'],
+U8:[7,'Birleşik · B3K (son VR modeli)',910909,'79,1 FPS; kürsü temiz','Hedef donanımda (RTX 2060 + Quest 2) ölçülmedi'],
+T3:[8,'B3 ayarları · 3 M, 80k adım',2997729,'LPIPS biraz daha iyi','B3 düzeyinde; 3,75 kat Gaussian, VR için ağır'],
+T6:[8,'B3 ayarları · 6 M, 100k adım',5996795,'—','3 M ile aynı düzey'],
+a:[8,'Derslik 3 · A: yalnız video',null,'150 karenin 96\'sında PSNR, 124\'ünde LPIPS önde','Fark çok küçük (+0,23 dB)'],
+b:[8,'Derslik 3 · B: video + 153 fotoğraf',null,'—','Fotoğraflar video test karelerinde kazanç getirmedi'],
+b3:[8,'Derslik 3 · b3: B girdisi, B3 ayarları (0,8 M)',null,'VR için hafif','LPIPS\'te B\'nin belirgin gerisinde'],
+kd:[8,'Derslik 3 koridoru · 3 M, 60k adım',null,'450 karenin hepsi yerleşti','—'],
+kdb3:[8,'Derslik 3 koridoru · B3 ayarları, 0,4 M',null,'VR için hafif','LPIPS\'te 3 M modelin gerisinde']};
+const SH=c=>({a:'A',b:'B',b3:'b3',kd:'K3M',kdb3:'Kb3',SPB3:'B3',SPB1:'B1',SPB2:'B2',SPY1:'Y1'})[c]||c;
+const GAUSS_TXT={a:'≤6 (sınır)',b:'≤6 (sınır)',b3:'≤0,8 (sınır)',kd:'≤3 (sınır)',kdb3:'≤0,4 (sınır)'};
+const WK={E0:6,E0H2:6,E0B:6,E1:7,SP0:7,SPY1:7,SPB1:7,SPB2:7,SPB3:7,T3:8,T6:8,U1:6,U2:6,U8:7};
+
+// ---- ölçümler: her model kendi test karelerinde
+const OWN={d4a:['1150','0300','0610','0550'],d4b:['1151','0301','0611','0551'],h5:['0250','0370','0610','0500'],k1:['0850','0310','1440','1480'],kor:['0010','0060','0130','0170'],s1:['frame_00180','frame_00130','frame_00050','frame_00040']};
+const TB=new Set(['SPB3','T3','T6','U8']);           // test kareleri …1, eğitimde …0
+const TA=new Set(['E0','E0H2','E0B','E1','U1','U2']); // test kareleri …0, eğitimde …1
+function own(c){let s,f;if(/^S\d/.test(c)){s='s1';f=OWN.s1}else if(/^D\d/.test(c)){s='h5';f=OWN.h5}else if(c==='K1'){s='k1';f=OWN.k1}
+ else if(/^R\d/.test(c)){s='kor';f=OWN.kor}else if(c in WK){s='d4';f=TB.has(c)?OWN.d4b:OWN.d4a}else return null;
+ const v=f.map(x=>(MET[s][x]||{})[c]).filter(Boolean);if(!v.length)return null;const m=i=>{const a=v.map(x=>x[i]).filter(x=>x!=null);return a.length?a.reduce((p,q)=>p+q,0)/a.length:null};return [m(0),m(1)]}
+const EXTRA={a:[23.09,.368],b:[22.86,.374],b3:[22.39,.402],kd:[23.70,.341],kdb3:[23.64,.369]};
+const met=(set,fold,c)=>{if(set==='s1')return (MET.s1['frame_0'+fold]||{})[c];if(set==='d3'){const f=D3.find(x=>x.i===fold);return f&&(c==='a'?[f.pa,f.la]:c==='b'?[f.pb,f.lb]:null)}return (MET[set]?.[fold]||{})[c]};
+const trainFrame=(c,f)=>(TA.has(c)&&f.endsWith('1'))||(TB.has(c)&&f.endsWith('0'));
+
+// ---- yapı taşları
+let pg=0;const pages=[];
+const page=(sec,html,cls='')=>{pg++;pages.push(`<section class="page ${cls}" id="p${pg}">${/cover|sec/.test(cls)?'':`<div class="run"><span>3DGS modellerinin gelişimi · Hafta 3 – Hafta 8</span><span>${sec}</span><span>${pg}</span></div>`}${html}</section>`)};
+const GTN={d4:'Gerçek kare',h5:'Gerçek kare',k1:'Gerçek kare (1× lens)',kor:'Gerçek kare',s1:'Gerçek kare',d3:'Gerçek kare'};
+// T: tam kare; opt: {crop:[x,y,z], tag, wk, name, right, src}
+function T(set,fold,c,opt={}){const g=c==='gt';const p=opt.src||`${IMG}${set}/${fold}/${c}.jpg`;const v=g?null:met(set,fold,c);
+ const name=opt.name||(g?GTN[set]||'Gerçek kare':`${SH(c)} · ${M[c]?M[c][1]:c}`);
+ let right=opt.right;if(right==null)right=g?`kare ${/^\d+$/.test(fold)?parseInt(fold,10):fold}`:(v?`${fx(v[0])} dB${v[1]!=null&&opt.lp?' · '+fx(v[1],3):''}`:(M[c]&&M[c][2]?fx(M[c][2]/1e6,2)+' M':''));
+ const body=opt.crop?`<div class="crop"><img src="${p}" style="width:${opt.crop[2]*100}%;left:${-opt.crop[0]*opt.crop[2]}%;top:${-opt.crop[1]*opt.crop[2]}%"></div>`:`<img src="${p}">`;
+ const tr=!g&&set==='d4'&&trainFrame(c,fold);
+ return `<figure class="${g?'gt':''}">${tr?'<span class="tag tr">eğitim karesi</span>':''}${opt.tag?`<span class="tag">${opt.tag}</span>`:''}${opt.wk?`<span class="wkb">${opt.wk}</span>`:''}${body}<figcaption><b>${name}</b><span>${right}</span></figcaption></figure>`}
+const K=(dir,set,fold,c,o={})=>T(set,fold,c,Object.assign({src:`${KIRP}${dir}/${c}.jpg`},o));
+const grid=(n,items,st='')=>`<div class="g" style="grid-template-columns:repeat(${n},minmax(0,1fr));${st}">${items.join('')}</div>`;
+const head=(w,t,alt)=>`<h2>${w?`<span class="wk${alt?' alt':''}">${typeof w==='number'?'Hafta '+w:w}</span>`:''}${t}</h2>`;
+function mtable(codes,opt={}){const best=opt.best||[];
+ return `<table><thead><tr><th>Kod</th><th>Model / yöntem</th><th>Artısı</th><th>Eksisi</th><th class="n">PSNR (dB)</th><th class="n">LPIPS</th><th class="n">Gaussian (M)</th></tr></thead><tbody>`+
+ codes.map(c=>{const m=M[c],o=own(c)||EXTRA[c];return `<tr class="${best.includes(c)?'best':''}"><td class="k">${SH(c)}</td><td>${m[1]}</td><td class="plus">${m[3]}</td><td class="minus">${m[4]}</td><td class="n">${o?fx(o[0],2):'—'}</td><td class="n">${o&&o[1]!=null?fx(o[1],3):'—'}</td><td class="n">${m[2]?fx(m[2]/1e6,2):(GAUSS_TXT[c]||'—')}</td></tr>`}).join('')+'</tbody></table>'}
+const note=t=>`<p class="note">${t}</p>`;
+const OLC='PSNR: renk düzeltmeli, modelin kendi dört test karesinin ortalaması (yüksek iyi). LPIPS: algısal fark (düşük iyi). Sayılar yalnız aynı çekimin modelleri arasında karşılaştırılabilir.';
+
+// ================= KAPAK
+page('',`<h1>3DGS modellerinin gelişimi<br>Hafta 3'ten Hafta 8'e</h1>
+<p class="sub">Altı hafta boyunca eğittiğimiz 3D Gaussian Splatting modellerini tek bir çerçevede karşılaştırıyoruz. Her model, eğitimde kullanılmayan test karelerinin kamera pozundan yeniden çizildi; çizimler gerçek kareyle ve birbirleriyle yan yana kondu, PSNR ve LPIPS ölçütleriyle sayısallaştırıldı.</p>
+<div class="meta">Sabri Duruk · Yunis Teymurlu<br>Danışman: Öğr. Gör. Koray AKİ</div>
+<div class="strip">${[T('s1','0040','S3',{name:'Hafta 3 · sınıf-01',right:'S3'}),T('h5','0250','D4',{name:'Hafta 5 · Derslik 4',right:'D4'}),T('d4','1151','SPB3',{name:'Hafta 7 · Derslik 4',right:'B3'}),T('d3','004','a',{name:'Hafta 8 · Derslik 3',right:'A'})].join('')}</div>
+<p class="note" style="margin-top:1.5mm">Dört haftanın öne çıkan modelleri, kendi test karelerinden çizim.</p>`,'cover');
+
+// ================= ÖZET
+const own4=c=>own(c);
+page('Özet',`${head(0,'Özet')}
+<p class="lead">Hafta 3'te küçük bir sınıfın telefon videosundan ilk modelleri kurduk. Hafta 8'e geldiğimizde Derslik 4 ve koridoru metre ölçekli, VR'da 79 FPS'te çalışan tek bir modelde birleştirmiş, Derslik 3'ü de 4K videoyla yeniden çekip modellemiştik. Bu süreçte görüntüyü asıl iyileştiren üç şey oldu: <b>doğru kamera pozları</b>, <b>iyi seçilmiş kareler</b> ve <b>daha güçlü bir eğitim yöntemi</b>. Çözünürlüğü ya da Gaussian sayısını artırmak ise belli bir noktadan sonra fark yaratmadı.</p>
+<div class="figs">
+<div><div class="big">${fx(MET.d4['1151'].SP0[0])} → ${fx(MET.d4['1151'].SPB3[0])} dB</div><span>Derslik 4 kürsü karesi: hafta 7'nin ilk Spirula modeli (SP0) → son model B3. Raporun en büyük görünür düzelmesi.</span></div>
+<div><div class="big">16,5 → 79,1 FPS</div><span>Birleşik VR modeli, MacBook Air M2: 4,46 M Gaussian'dan 0,91 M Gaussian'a.</span></div>
+<div><div class="big">≈ 26,9 dB</div><span>Derslik 4 ortalama PSNR: E0 ${fx(own('E0')[0],2)} (hafta 6), B3 ${fx(own('SPB3')[0],2)} (hafta 7), T3 ${fx(own('T3')[0],2)} (hafta 8). Ortalama yerinde sayıyor; farklar yerel.</span></div>
+<div><div class="big">23,09 / 22,86 dB</div><span>Derslik 3, ortak 150 test karesi: yalnız video (A) / video + fotoğraf (B). Fotoğraf eklemek kazandırmadı.</span></div></div>
+<h3>Ana bulgular</h3>
+<ol class="find">
+<li><b>Kaliteyi önce kamera pozları belirliyor.</b> Pozların kaydığı ya da eksik kaldığı her denemede (S5, D6, K1, SP0–B2) eğitim yöntemi ne olursa olsun görüntü bozuldu.</li>
+<li><b>En büyük sıçrama Spirula ile geldi, ama tam kazanç iki hattın birleşiminde görüldü.</b> Spirula'nın eğitimi, eski hattın 1500 karelik SfM'iyle birleştirildiğinde (B3) kürsü bozulması ortadan kalktı.</li>
+<li><b>Büyütmek kazandırmadı.</b> 4K eğitim, aynı çözünürlükte splatfacto-big, 3 M ve 6 M Gaussian ölçütleri değiştirmedi; yalnız eğitim süresini ve dosya boyutunu katladı.</li>
+<li><b>Ortalama PSNR yerel bozulmaları gizliyor.</b> Derslik 4'te hafta 6–8 arası ortalama yalnız ~0,1 dB oynadı, oysa kürsü karesinde SP0 ile B3 arasında 10 dB fark var. Bu yüzden Derslik 4 modelleri dört sahnede (sekiz test karesi), Derslik 3 modelleri sekiz test karesinde, yakın planlarla karşılaştırıldı.</li>
+<li><b>Sınır artık kaynak veride.</b> Derslik 3'te fotoğraflı ve fotoğrafsız modeller aynı karelerde aynı ölçüde zayıf. Hatalar dokusuz yüzeylerde, pencere çevrelerinde ve az görülen köşelerde; en düşük skorlu karelerde ise bulanık kaynak kare ve pozlama farkı belirleyici.</li></ol>
+<h3>Bir bakışta: aynı kürsü, üç model (kare 1151, yakın plan)</h3>
+${grid(4,[['gt','Gerçek kare',''],['E0','E0 · hafta 6','eğitim karesi'],['SP0','SP0 · hafta 7, ilk Spirula',''],['SPB3','B3 · hafta 7, son model','']].map(([c,n])=>T('d4','1151',c,{crop:[22,20,1.7],name:n})),'gap:2mm 3mm')}`);
+
+// ================= YOL HARİTASI
+page('Yol haritası',`${head(0,'Altı haftanın yol haritası')}
+<p class="lead">Her hafta bir öncekinin en iyi modelinden yola çıktık. Aşağıda her haftanın sahnesi, denenen ana yöntemler ve bir sonraki haftaya taşınan model görülüyor. Yeşil çerçeveli kartlar haftanın kazananı; kesik çizgili kartlar elenen yöntemler.</p>
+<div class="line">
+<div class="wkcol"><div class="w">Hafta 3</div><div class="s">Oda, sınıf-01 · telefon videosu ve fotoğraf</div>
+<div class="card dead"><b>O1 · video</b>havada asılı yapılar</div><div class="card"><b>O3 · 512 fotoğraf</b>tek parça SfM</div><div class="card dead"><b>S5 · kamera opt.</b>sahne kayıyor</div><div class="card win"><b>S3 · antialiased, 30k</b>eğitim ayarlarının en iyisi</div></div>
+<div class="wkcol"><div class="w">Hafta 4</div><div class="s">Sınıf-01 · 30'dan fazla SfM koşusu</div>
+<div class="card"><b>S8 · SIFT exhaustive</b>doğru ama yavaş</div><div class="card dead"><b>S10 · ALIKED</b>oda katlandı</div><div class="card win"><b>S9 · LoMa sıralı</b>exhaustive kalitesi, 19 kat hızlı</div></div>
+<div class="wkcol"><div class="w">Hafta 5</div><div class="s">Derslik 4, 1. çekim · 1000 kare, metrik ölçek</div>
+<div class="card dead"><b>D5 · 4K</b>1440p'yi geçmedi</div><div class="card dead"><b>D8 · DN-Splatter</b>derinlik tutarsız</div><div class="card win"><b>D4 · 1440p big</b>en keskin</div><div class="card win"><b>D7 · H2</b>temiz beyaz duvar</div></div>
+<div class="wkcol"><div class="w">Hafta 6</div><div class="s">Derslik 4, 2. çekim · koridor · Unity</div>
+<div class="card dead"><b>K1 · 1× lens</b>pozlar bozuk</div><div class="card win"><b>E0 / E0H2 · 0,5× lens</b>1500/1500 kare</div><div class="card"><b>R2 · koridor</b>1440p big + H2</div><div class="card"><b>U1 / U2 · birleşik</b>ilk VR modeli</div></div>
+<div class="wkcol"><div class="w">Hafta 7</div><div class="s">Derslik 4, koridor · Spirula, VR hızı</div>
+<div class="card dead"><b>E1 · kare seçimi</b>E0'ı geçmedi</div><div class="card"><b>SP0 → Y1 → B1 → B2</b>net ama kürsü bozuk</div><div class="card win"><b>B3 · Spirula + eski SfM</b>kürsü düzeldi</div><div class="card win"><b>U8 · B3K</b>0,91 M, 79 FPS</div></div>
+<div class="wkcol"><div class="w">Hafta 8</div><div class="s">Derslik 4 bütçe taraması · Derslik 3 yeni çekim</div>
+<div class="card"><b>T3 / T6 · 3 M / 6 M</b>B3 düzeyinde</div><div class="card"><b>A · yalnız video</b>hafif önde</div><div class="card"><b>B · video + foto</b>kazanç yok</div><div class="card"><b>b3 · 0,8 M</b>VR sürümü</div></div>
+</div>
+<table><thead><tr><th style="width:12mm">Hafta</th><th style="width:38mm">Sahne</th><th>Ne denedik?</th><th>Ne kazandık?</th><th>Ne öğrendik?</th></tr></thead><tbody>
+<tr><td class="k">3</td><td>Oda, sınıf-01</td><td>Video ve fotoğraf; yedi eğitim ayarını tek tek</td><td>Antialiased çizim ve 30k adım en iyi sonucu verdi</td><td>Kamera pozu optimizasyonu modeli kaydırıyor; büyük model kazandırmıyor</td></tr>
+<tr><td class="k">4</td><td>Sınıf-01</td><td>SIFT, ALIKED ve LoMa; beş eşleştirme, üç mapper</td><td>LoMa + sıralı eşleştirme: exhaustive kalitesi, 19 kat hız</td><td>Kaliteyi SfM'in doğruluğu belirliyor</td></tr>
+<tr><td class="k">5</td><td>Derslik 4 (1. çekim)</td><td>1000 kare; 1440p / 4K; pozlama düzeltmesi; tahmini derinlik</td><td>1440p keskin, H2 beyaz duvarı temizledi</td><td>4K ve tek kameradan tahmin edilen derinlik işe yaramadı</td></tr>
+<tr><td class="k">6</td><td>Derslik 4 (2. çekim), koridor</td><td>1× ve 0,5× lensle yeniden çekim; birleşik Unity modeli</td><td>Bütün kareler yerleşti; tek, metre ölçekli model</td><td>1× lens pozları bozdu; Quest 2'de 17–39 FPS</td></tr>
+<tr><td class="k">7</td><td>Derslik 4, koridor</td><td>Spirula, Gaussian bütçesi, budama, derinlik/normal denetimi</td><td>B3: kürsü düzeldi; 0,91 M Gaussian ile 79 FPS</td><td>Spirula'nın kendi SfM'i kürsüyü yeterince görmedi</td></tr>
+<tr><td class="k">8</td><td>Derslik 4; Derslik 3 (yeni çekim)</td><td>3 M / 6 M Gaussian; videoya fotoğraf ekleme</td><td>Hiçbiri B3'ün ve yalnız video modelinin önüne geçmedi</td><td>Darboğaz eğitimde değil, kaynak veride</td></tr></tbody></table>`);
+
+// ================= DEĞERLENDİRME DÜZENİ
+page('Değerlendirme düzeni',`${head(0,'Modeller nasıl karşılaştırıldı?')}
+<div class="cols"><div>
+<h3>Test kareleri</h3>
+<p>Her çekimde kareler zaman sırasına göre dizildi ve her 10. kare test için ayrıldı. Test kareleri SfM'e girer, böylece kamera pozları bilinir; ancak modelin eğitiminde kullanılmaz. Model bu pozdan çizilir ve çizim gerçek kareyle piksel piksel karşılaştırılır. Bir model kendi test karesinde ne kadar iyiyse, daha önce görmediği bir bakış açısını o kadar iyi canlandırıyor demektir.</p>
+<h3>Derslik 4'te iki test kümesi</h3>
+<p>Derslik 4'ün 06.11 çekiminde iki araç farklı kareleri ayırdı: nerfstudio …0 ile biten kareleri (0010, 0020, …), Spirula ise …1 ile biten kareleri (0011, 0021, …) test için kullandı. İki küme yan yana kareler olduğu için bakış açıları neredeyse aynı. Bu raporda her sahne <b>tek bir kareden</b> çizildi; o kareyi eğitimde görmüş modellerin görüntüsüne sarı <span class="tag tr" style="position:static;padding:.2mm 1.2mm">eğitim karesi</span> etiketi kondu. Tablolardaki ortalamalar ise her modelin yalnız <b>kendi</b> test karelerinden hesaplandı.</p>
+<h3>Ölçütler</h3>
+<table class="sm"><tbody>
+<tr><td class="k">PSNR</td><td>Piksel düzeyinde benzerlik, desibel cinsinden; yüksek iyi. Otomatik pozlamanın yarattığı parlaklık farkını ayıklamak için renk düzeltmeli değer kullanıldı (Derslik 3'te ham değer).</td></tr>
+<tr><td class="k">LPIPS</td><td>Bir sinir ağının gözüyle algısal fark; düşük iyi. Bulanıklığa ve dokunun kaybolmasına PSNR'dan daha duyarlı.</td></tr>
+<tr><td class="k">Gaussian</td><td>Modeldeki nokta sayısı; dosya boyutunu ve VR'daki kare hızını doğrudan belirliyor.</td></tr></tbody></table>
+</div><div>
+<h3>Nasıl okunmalı?</h3>
+<div class="g" style="grid-template-columns:1fr 1fr;margin-bottom:2mm">${T('d4','0611','gt')}${T('d4','0611','SPB3',{wk:'Hafta 7',lp:1})}</div>
+<ul>
+<li>Yeşil çerçeveli görüntü <b>gerçek karedir</b>; diğerleri modellerin aynı kamera pozundan çizimidir.</li>
+<li>Görüntü altındaki değer o karedeki PSNR, varsa ikinci değer LPIPS'tir.</li>
+<li>Sağ üst köşedeki etiket modelin eğitildiği haftayı gösterir.</li>
+<li>Farklı odaların ya da farklı çekimlerin sayıları birbiriyle karşılaştırılamaz: kare zorluğu, ışık ve kamera farklıdır. Bu durumlarda aynı türden nesneler (kürsü, tahta, kapı) görsel olarak karşılaştırıldı.</li>
+<li>Yakın planlar, tam kare çizimlerin aynı bölgesinden büyütüldü; her model aynı kırpımla gösterildi.</li></ul>
+<div class="box"><b>Kapsam.</b> Kayıtlı 48 modelin 41'inin dosyası saklanmış durumda; bunların hepsi bu raporda çizildi. Dosyası saklanmayan modeller yalnız tablolarda yer alıyor.</div>
+</div></div>`);
+
+// ================= YÖNTEMLER SÖZLÜĞÜ
+const GL=(t,d)=>`<div style="break-inside:avoid;margin-bottom:2.2mm"><b style="font-weight:600">${t}</b><br>${d}</div>`;
+page('Yöntemler',`${head(0,'Kullanılan yöntemler, kısaca')}
+<p class="lead">Raporda geçen yöntemler, bir 3DGS modelinin üretim sırasına göre gruplandı: önce kameraların yerini bulan SfM, sonra Gaussian'ları sahneye oturtan eğitim, en son VR için hafifletme.</p>
+<div style="columns:3;column-gap:7mm;font-size:8.3pt;line-height:1.4">
+<div class="blk">1 · Kamera pozları (SfM)</div>
+${GL('SfM (Structure from Motion)','Karelerdeki ortak noktaları eşleştirerek her karenin kamera konumunu ve sahnenin seyrek nokta bulutunu bulur. 3DGS eğitimi bu pozlara dayanır; pozdaki hata doğrudan görüntü bozulmasına dönüşür.')}
+${GL('SIFT · ALIKED · LoMa','Karelerden öznitelik çıkaran yöntemler. SIFT klasik ve güvenilir; ALIKED hızlı ama tekrar eden yüzeylerde yanılıyor; LoMa öğrenilmiş bir eşleştirici, dokusuz karelerde bile tutarlı.')}
+${GL('Exhaustive · sıralı · döngü eşleştirme','Exhaustive her kare çiftini dener (süre kare sayısının karesiyle artar). Sıralı eşleştirme yalnız zaman komşularını eşler; döngü tespiti, aynı yere dönüldüğünde uzak kareleri de bağlar.')}
+${GL('Incremental · hierarchical mapper','Incremental kareleri tek tek ekleyip modeli büyütür; yavaş ama doğru. Hierarchical sahneyi parçalara bölüp birleştirir; hızlı ama bizde daha az doğru.')}
+<div class="blk" style="margin-top:3mm">2 · Eğitim</div>
+${GL('splatfacto (nerfstudio)','Hafta 3–6\'daki eğitim aracı. Varsayılan 30k adım; <i>-big</i> sürümü daha çok Gaussian üretir.')}
+${GL('Antialiased çizim','Uzaktaki ince yapıların basamaklanmasını önleyen çizim kipi; maliyeti küçük, kazancı tutarlı.')}
+${GL('Kamera pozu optimizasyonu','Eğitim sırasında pozları da düzeltir. Eğitim karelerine uyumu artırır ama modeli test kameralarına göre kaydırdığı için ölçüm hattımızla bağdaşmadı.')}
+${GL('H2 · pozlama düzeltmesi','Her kare için öğrenilen bir renk dönüşümü (bilateral grid). Telefonun otomatik pozlamasının beyaz duvarlarda bıraktığı gri lekeleri temizler.')}
+${GL('DN-Splatter','Tek kareden tahmin edilen derinlik ve normallerle eğitimi denetler. Tahminler kareden kareye tutarsız olduğu için bizde bozulma üretti.')}
+${GL('Spirula Studio','Hafta 7\'de geçtiğimiz açık kaynak, Vulkan tabanlı 3DGS aracı. 80k adımlık <i>ultra</i> eğitim, kare başına pozlama ve vinyet modeli, rolling shutter ve kalibrasyon düzeltmesi, havada asılı Gaussian\'ları bastırma (floater suppression) ve Gaussian sayısı sınırı sunuyor. Kendi kare seçimi ve SfM\'i de var.')}
+${GL('Derinlik/normal denetimi, mip','Spirula\'nın kendi ürettiği derinlik ve normal tutarlılığıyla düz yüzeyleri düzleştirir; tahtadaki lekeleri bu ayarlar temizledi.')}
+<div class="blk" style="margin-top:3mm">3 · VR için hafifletme</div>
+${GL('Gaussian bütçesi','Eğitimi baştan belli bir Gaussian sayısıyla sınırlamak (B1, B2, B3: 800 bin). Aynı sayıya sonradan budamaktan daha iyi kalite verdi.')}
+${GL('Budama (Y1)','Eğitilmiş modelden önemsiz Gaussian\'ları silip kısa bir ince ayar yapmak. Hızlı ama ince ayrıntıyı (tahta yazısı) kaybettirdi.')}
+${GL('B3','Spirula\'nın B2 ayarlarıyla, ama eski hattın 1500 karesi ve COLMAP pozlarıyla eğitilen model. Hafta 7\'nin sonucu; Derslik 4\'ün başvuru modeli.')}
+${GL('B3K · birleştirme','B3 sınıf modeli ile koridor modelinin kırpılıp metre ölçekli tek modelde birleştirilmesi (U8). Unity ve VR\'da kullanılan son model.')}
+</div>`);
+
+// ================= BÖLÜM 1: HAFTALAR
+page('',`<div class="num">1</div><h1>Haftalık gelişim</h1><p class="sub">Her hafta neyi denedik, hangi model öne çıktı, hangi yöntem neden elendi. Hafta 3–5 farklı odalarda ya da farklı bir çekimde yapıldığı için bu bölümdeki karşılaştırmalar her haftanın kendi içinde geçerlidir.</p>`,'sec');
+
+page('Hafta 3',`${head(3,'İlk modeller: oda ve sınıf-01')}
+<p class="lead">Önce bir odada video ile fotoğrafı karşılaştırdık. Ardından sınıf-01'de SfM'i sabit tutup yedi eğitim ayarını tek tek değiştirdik (15k adım; S3 30k). Ölçüm için 33 kare ayrıldı.</p>
+${mtable(['S1','S2','S3','S4','S5','S6','S7'],{best:['S3']})}
+<div style="display:grid;grid-template-columns:112mm 1fr;gap:6mm;margin-top:3mm;min-height:0"><img src="${IMG}oda01.jpg" style="width:112mm;height:auto;max-height:80mm;object-fit:contain;object-position:left top">
+<div>${mtable(['O1','O2','O3'])}<p class="note" style="margin-top:2mm">Oda görselleri eğitim karelerinden alındı (bu denemelerde test kümesi ayrılmamıştı), bu yüzden sayı verilmedi. Üstte 309 video karesiyle oluşan havada asılı yapılar, ortada 79 fotoğraf, altta 512 fotoğrafla kurulan model.</p></div></div>
+${note(OLC)}`);
+page('Hafta 3',`${head(3,'Sınıf-01: yedi eğitim ayarı, aynı kare')}
+${grid(4,['gt','S1','S2','S3','S4','S5','S6','S7'].map(c=>T('s1','0040',c)))}
+${grid(4,['gt','S1','S3','S5'].map(c=>T('s1','0180',c)))}
+${note('Dikey karelerin orta bölgesi gösteriliyor. S5\'te (kamera pozu optimizasyonu) görüntü bulanık değil, kaymış; PSNR\'daki düşüş bundan kaynaklanıyor.')}`);
+
+page('Hafta 4',`${head(4,'SfM yöntemleri: aynı kareler, farklı kamera pozları')}
+<p class="lead">SIFT, ALIKED + LightGlue ve LoMa; beş eşleştirme stratejisi ve üç mapper ile 30'dan fazla SfM koşusu yapıldı. Eğitim sabit tutuldu (splatfacto, 30k adım). Sonucu belirleyen, doğru yerleşen kare oranıydı.</p>
+${mtable(['S8','S9','S10'],{best:['S9']})}
+<div style="margin-top:3mm">${grid(4,[T('s1','0040','gt'),T('s1','0040','S3'),T('s1','0040','S8'),T('s1','0040','S9'),T('s1','0180','gt'),T('s1','0180','S8'),T('s1','0180','S9'),T('s1','0180','S10')])}</div>
+${note('S3 hafta 3\'ün en iyisi (aynı SfM, 30k adım). ALIKED (S10) tekrar eden yapıda yanlış eşleşiyor. Diğer 13 SfM kombinasyonunun modeli saklanmadı. LoMa\'nın ölçütte biraz geride kalması, aynı kalitede pozu 19 kat kısa sürede vermesinin yanında küçük kaldı; bina ölçeği için LoMa seçildi.')}`);
+
+page('Hafta 5',`${head(5,'Derslik 4, ilk çekim: büyük sınıf, metrik ölçek')}
+<p class="lead">4K videodan hareket ve keskinliğe göre 1000 kare seçildi, her 10. kare test için ayrıldı. SfM yöntemi, eğitim çözünürlüğü ve iyileştirme yöntemleri ayrı ayrı denendi.</p>
+${mtable(['D1','D2','D3','D4','D5','D6','D7','D8','D9'],{best:['D4','D7']})}
+<h3>SfM yöntemi · kapı karesi</h3>
+${grid(4,['gt','D1','D2','D3'].map(c=>T('h5','0500',c)))}
+${note(OLC+' D4 ölçütlerde, D7 beyaz duvarda en iyisi. SIFT exhaustive (D3) 20 kareyi eğitime alamadı ve kapı çevresinde ayrıntı kaybetti.')}`);
+page('Hafta 5',`${head(5,'Çözünürlük: tahta yazısı')}
+<h3 style="margin-top:0">Yakın plan</h3>
+${grid(4,['gt','D1','D4','D5'].map(c=>K('tahta_0370','h5','0370',c)))}
+<h3>Tam kare</h3>
+${grid(4,['gt','D1','D4','D5'].map(c=>T('h5','0370',c)))}
+${note('1440p (D4) tahta yazısını ve kenarları keskinleştiriyor; 4K (D5) bunun üstüne çıkmıyor ve A100 gerektiriyor.')}`);
+page('Hafta 5',`${head(5,'İyileştirme yöntemleri: kürsü karesi')}
+${grid(3,['gt','D1','D6','D7','D8','D9'].map(c=>T('h5','0250',c)))}
+${note('D6\'da kamera pozu optimizasyonu sahneyi kaydırıyor; D8\'de tahmini derinlik kürsüyü bozuyor. Pozlama düzeltmesi kullanan D7 ve D9 temiz.')}`);
+
+page('Hafta 6',`${head(6,'Yeniden çekim, koridor ve ilk birleşik model')}
+<p class="lead">Derslik 4 yeni bir rotayla iki kez çekildi: önce 1× lensle, sonra 0,5× geniş açılı lensle (45° çapraz geçişler, alçak açılar, zemin ve tavan taramaları). Koridor ayrıca çekildi ve iki model metre ölçekli tek bir modelde birleştirildi (ölçek RMSE 3,45 cm).</p>
+${mtable(['K1','E0','E0H2','E0B','R1','R2','U1','U2'],{best:['E0H2','R2']})}
+<h3>Lens seçimi · kapı: 1× lens (solda) ve 0,5× lens (sağda)</h3>
+${grid(4,[T('k1','1480','gt'),T('k1','1480','K1'),T('d4','0551','gt'),T('d4','0551','E0')])}
+${note(OLC+' K1 ayrı bir çekim olduğu için sayısı E0 ile karşılaştırılamaz. 1× çekimde pozların bozuk olduğu bölgelerde kapı çevresi dağılıyor; 0,5× lensin geniş açısı yeterli örtüşmeyi sağlıyor.')}`);
+page('Hafta 6',`${head(6,'Pozlama düzeltmesi, koridor ve birleşik model')}
+<h3 style="margin-top:0">Pozlama düzeltmesi ve 1440p · tahta ve beyaz duvar, yakın plan (kare 301)</h3>
+${grid(4,['gt','E0','E0H2','E0B'].map(c=>K('tahta_0301','d4','0301',c)))}
+<h3>Koridor · asansörler (kare 10)</h3>
+${grid(4,[T('kor','0010','gt'),T('kor','0010','R1'),T('kor','0010','R2'),T('kor','0170','R2',{name:'R2 · kare 170, Derslik 4 kapısı'})])}
+<h3>Birleşik Unity modeli · gerçek kare yok, Unity'deki ölçüm pozları</h3>
+${grid(4,[T('uni','kursu_karsi','U1'),T('uni','kursu_karsi','U2'),T('uni','poz1','U1'),T('uni','poz1','U2')])}
+${note('E0\'daki gri bulutlar H2 ile azalıyor; 1440p büyük model (E0B) görselde çok az fark yaratıyor. Koridorda H2 ham PSNR\'ı düşürüyor ama duvar rengini tutarlı kılıyor; birleşik modelde bu yüzden R2 kullanıldı.')}`);
+
+page('Hafta 7',`${head(7,'Spirula, Gaussian bütçesi ve B3')}
+<p class="lead">Hedef, VR'da bulanıklaşmayan ve akıcı çalışan bir modeldi. Önce eski hatta kare seçimini değiştirdik (E1); sonuç alamayınca Spirula'ya geçtik. 80k adım, Gaussian bütçesi, budama ve derinlik denetimi denendi. Kürsü bozulmasının kaynağının Spirula'nın kendi SfM'i olduğu anlaşıldı ve B3 ile giderildi.</p>
+${mtable(['E1','SP0','SPY1','SPB1','SPB2','SPB3','R3','R4','R5','R6'],{best:['SPB3']})}
+<h3>Kare seçimi (E1, kare 1150) ve derinlik denetimi (B2 / B3, kare 301)</h3>
+${grid(6,[T('d4','1150','gt'),T('d4','1150','E0',{name:'E0'}),T('d4','1150','E1',{name:'E1'}),T('d4','0301','gt'),T('d4','0301','SPB2',{name:'B2'}),T('d4','0301','SPB3',{name:'B3'})])}
+${note(OLC+' SP0–B2 Spirula\'nın kendi kare seçimiyle eğitildi; …0 karelerinin bu modellerin eğitiminde olup olmadığı bilinmiyor. B3 kendi test karelerinde (…1) ölçüldü. E1, E0\'dan görsel olarak ayırt edilemiyor.')}`);
+page('Hafta 7',`${head(7,'Spirula\'ya geçiş ve B3: kürsü karesi (1151)')}
+${grid(4,['gt','E0','SP0','SPY1','SPB1','SPB2','SPB3','U8'].map(c=>T('d4','1151',c)))}
+${note('E0 hafta 6 referansı (bu kareyi eğitimde gördü). Spirula modellerinde duvar ve tahta keskinleşirken kürsünün önü dağılıyor. B2 ile B3 arasında yalnız kareler ve SfM farklı: Spirula\'nın SfM\'inde kürsünün 3 m çevresinde 158 yerine 128 kamera var (%19 daha az). Eski SfM 1500 karenin hepsini yerleştirdi.')}`);
+page('Hafta 7',`${head(7,'Koridor: nerfstudio ve Spirula (asansörler)')}
+${grid(3,['gt','R1','R3','R4','R5','R6'].map(c=>T('kor','0010',c)))}
+${note('R1 hafta 6 referansı. Spirula koridor modelleri bu karede R1\'in gerisinde; diğer karelerde fark daha küçük (tablo).')}`);
+const FPS={U3:16.5,U4:24.7,U5:49.4,U6:77.3,U7:80.2,U8:79.1};
+page('Hafta 7',`${head(7,'VR modeli: Gaussian sayısı ve kare hızı')}
+<p class="lead">Birleşik modelin kare hızını büyük ölçüde Gaussian sayısı belirliyor: milyon Gaussian başına yaklaşık 11 ms. Aynı bakış açısından (kürsüye karşıdan) Unity görüntüleri ve ölçülen kare hızı aşağıda.</p>
+<div style="display:grid;grid-template-columns:1fr 80mm;gap:6mm">
+${grid(3,['U3','U4','U5','U6','U7','U8'].map(c=>T('uni','kursu_karsi',c,{right:`${fx(M[c][2]/1e6,2)} M · ${fx(FPS[c])} FPS`})))}
+<div class="bar"><h3>Kare hızı (FPS)</h3><div class="u">MacBook Air M2, Unity · kesik çizgi: 72 FPS (VR alt sınırı)</div>
+${['U3','U4','U5','U6','U7','U8'].map(c=>`<div class="br${c==='U8'?' hi':''}"><span class="l">${SH(c)}</span><span class="t"><i style="width:${FPS[c]/90*100}%"></i><s style="left:${72/90*100}%"></s></span><span class="v">${fx(FPS[c])}</span></div>`).join('')}
+<div class="axisl"><div></div><div><span>0</span><span>45</span><span>90</span></div><div></div></div>
+<h3 style="margin-top:4mm">Gaussian sayısı (M)</h3>
+${['U3','U4','U5','U6','U7','U8'].map(c=>`<div class="br${c==='U8'?' hi':''}"><span class="l">${SH(c)}</span><span class="t"><i style="width:${M[c][2]/4.6e6*100}%"></i></span><span class="v">${fx(M[c][2]/1e6,2)}</span></div>`).join('')}
+</div></div>
+${note('U8 (B3K) VR\'da kullanılan son model. Hedef donanımda (RTX 2060 + Quest 2) ölçüm henüz yapılmadı.')}`);
+
+page('Hafta 8',`${head(8,'Gaussian bütçesi ve Derslik 3')}
+<p class="lead">Derslik 4'te B3 ayarlarını koruyup Gaussian sınırını 3 M ve 6 M'ye çıkardık. Derslik 3 ve koridoru 4K/30 fps videoyla yeniden çekildi; sınıfa ayrıca 170 fotoğraf eklendi. Aynı SfM üzerinde üç model eğitildi: yalnız video (A), video + fotoğraf (B) ve B'nin girdisiyle B3 ayarları (b3). Derslik 3'ün ayrıntılı karşılaştırması Bölüm 3'te.</p>
+${mtable(['T3','T6','a','b','b3','kd','kdb3'],{best:['a']})}
+<h3>Derslik 4 · Gaussian bütçesi: 0,8 M, 3 M ve 6 M, kürsü yakın plan (kare 1151)</h3>
+${grid(4,['gt','SPB3','T3','T6'].map(c=>T('d4','1151',c,{crop:[27,24,2],lp:1,name:c==='gt'?'Gerçek kare':SH(c)+' · '+fx(M[c][2]/1e6,1)+' M Gaussian'})))}
+${note('Derslik 4 (T3, T6): '+OLC+' Derslik 3: ham PSNR. A ve B ortak 150 video test karesinde; b3 150 video + 17 fotoğraf test karesinde ölçüldü (aynı kümede B: 22,32 dB, LPIPS 0,383). Koridor: 45 test karesi. 10 M Gaussian koşusu durduruldu; yoğun ilk bulutlu 3 M koşusu çıktı vermedi.')}`);
+
+// ================= BÖLÜM 2: DERSLİK 4
+page('',`<div class="num">2</div><h1>Derslik 4: dört sahnede<br>doğrudan karşılaştırma</h1><p class="sub">Hafta 6, 7 ve 8 modelleri aynı çekimden ve aynı kamera pozlarından çizilebildiği için birebir karşılaştırılabilir. Kürsünün yanı sıra tahta ve beyaz duvar, sıraların dizildiği salon ve kapı olmak üzere dört sahne, toplam sekiz test karesi incelendi.</p>`,'sec');
+
+// ---- ısı haritaları
+const HM_ROWS=[['E0','E0H2','E0B','E1','U1','U2'],['SP0','SPY1','SPB1','SPB2'],['SPB3','U8','T3','T6']];
+const HM_COLS=[['1150','1151','Kürsü'],['0300','0301','Tahta'],['0610','0611','Salon'],['0550','0551','Kapı']];
+const RAMP=['#eef3f8','#d5e3f1','#b3cde6','#87b0d6','#5a8fc3','#3470ad','#1f5594'];
+function heat(idx,hib,dec){const cols=HM_COLS.flatMap(x=>[x[0],x[1]]);const all=HM_ROWS.flat();
+ const rank={};cols.forEach(f=>{const vs=all.map(c=>MET.d4[f][c]).filter(Boolean).map(v=>v[idx]);const s=[...vs].sort((p,q)=>hib?p-q:q-p);rank[f]={s,best:s[s.length-1]}});
+ let h=`<table class="hm"><thead><tr><th class="m">Model</th>${HM_COLS.map(x=>`<th colspan="2">${x[2]}<br><span class="hmgrp">${x[0]} · ${x[1]}</span></th>`).join('')}</tr></thead><tbody>`;
+ HM_ROWS.forEach((grp,gi)=>grp.forEach((c,ri)=>{h+=`<tr class="${gi&&!ri?'sep':''}"><td class="m">${SH(c)} <span class="hmgrp">H${WK[c]}</span></td>`+cols.map(f=>{const v=MET.d4[f][c];if(!v)return '<td class="na">—</td>';const x=v[idx];const r=rank[f].s.indexOf(x)/(rank[f].s.length-1);const k=Math.round(r*(RAMP.length-1));
+  return `<td class="${trainFrame(c,f)?'tr ':''}${x===rank[f].best?'bst':''}" style="background-color:${RAMP[k]};color:${k>=4?'#fff':'#15181d'}">${fx(x,dec)}</td>`}).join('')+'</tr>'}));
+ return h+'</tbody></table>'}
+page('Derslik 4 · Ölçütler',`${head('Derslik 4','Sekiz test karesinde bütün modeller')}
+<p class="lead">Her hücre bir modelin bir karedeki değeri. Renk, değerin <b>o sütundaki sırasını</b> gösterir (koyu = o karede daha iyi); böylece kolay ve zor kareler aynı tabloda okunabilir. Çerçeveli hücre o karenin en iyisi. Taralı hücrelerde model o kareyi eğitimde görmüştü, yani değeri olduğundan iyi görünür.</p>
+<div class="cols" style="gap:6mm"><div><h3 style="margin-top:0">PSNR (dB) · yüksek iyi</h3>${heat(0,true,1)}</div><div><h3 style="margin-top:0">LPIPS · düşük iyi</h3>${heat(1,false,3)}</div></div>
+<div class="box" style="margin-top:3mm"><b>Okuma:</b> Spirula'nın ilk dört modeli (SP0, Y1, B1, B2) kürsü karelerinde 16–18 dB'ye düşüyor, öteki sahnelerde ise en iyi LPIPS değerlerinden bazılarını veriyor: sorun yerel. B3 ve onun büyük bütçeli sürümleri (T3, T6) her sahnede ilk sıralarda. U8'in salon karelerinde düşük kalması (~21 dB) birleştirmeden kaynaklanıyor: arka duvarda, koridor modelinden alınan kapının çevresinde kırpma sınırında koyu bir boşluk kalıyor.</div>
+${note('E1 yalnız …0 karelerinde çizildi. U1 ve U2, E0H2 ve E0B\'nin birleşik Unity sürümleri; U8, B3\'ün kırpılmış birleşik sürümü.')}`);
+
+// ---- çubuk grafikler (kendi test kareleri)
+const BR_ROWS=['E0','E0H2','E0B','E1','SP0','SPY1','SPB1','SPB2','SPB3','T3','T6','U8'];
+function bars(title,unit,val,lo,hi,dec,best){const mx=hi,mn=lo;return `<div class="bar"><h3>${title}</h3><div class="u">${unit}</div>`+BR_ROWS.map((c,i)=>{const v=val(c);const gap=(i===4||i===8)?'<div class="br gap"></div>':'';return gap+`<div class="br${c===best||(Array.isArray(best)&&best.includes(c))?' hi':''}"><span class="l">${SH(c)} <span class="hmgrp">H${WK[c]}</span></span><span class="t"><i style="width:${v==null?0:Math.max(1,(v-mn)/(mx-mn)*100)}%"></i></span><span class="v">${fx(v,dec)}</span></div>`}).join('')+`<div class="axisl"><div></div><div><span>${fx(mn,dec===3?2:0)}</span><span>${fx(mx,dec===3?2:0)}</span></div><div></div></div></div>`}
+page('Derslik 4 · Ölçütler',`${head('Derslik 4','Her model kendi test karelerinde')}
+<p class="lead">Adil bir sıralama için her modelin yalnız eğitimde görmediği dört karenin ortalaması alındı: nerfstudio modelleri ve SP0–B2 için …0 kareleri, B3 ailesi için …1 kareleri. Üç grafik aynı sırayla dizildi; satırlar soldan sağa bir tablo gibi okunabilir.</p>
+<div class="bars">
+${bars('Ortalama PSNR','dB · yüksek iyi · eksen 20–28 dB',c=>(own(c)||[])[0],20,28,2,['SPB3','T3'])}
+${bars('Ortalama LPIPS','düşük iyi · eksen 0,25–0,40',c=>(own(c)||[])[1],.25,.40,3,['SPB3','T3'])}
+${bars('Gaussian sayısı','milyon · eksen 0–6',c=>M[c][2]/1e6,0,6,2,['SPB3','U8'])}
+</div>
+<div class="box" style="margin-top:4mm"><b>Sonuç:</b> Ortalamada E0 (hafta 6), B3 (hafta 7) ve T3 (hafta 8) birbirine çok yakın: ${fx(own('E0')[0],2)}, ${fx(own('SPB3')[0],2)} ve ${fx(own('T3')[0],2)} dB. B3 aynı düzeye 0,80 M Gaussian ile ulaşıyor; T3 3,75 kat, T6 7,5 kat Gaussian harcıyor. SP0–B2'nin düşük ortalaması tamamen kürsü karesinden geliyor; öteki üç sahnede bu modeller B3'e yakın. Ortalamaların bu kadar yakın olması, farkların neden sahne sahne incelenmesi gerektiğini gösteriyor (sonraki sayfalar).</div>`);
+
+// ---- sahne sayfaları
+const SHORT={E0:'E0 · 0,5× çekim, splatfacto',E0H2:'E0H2 · E0 + pozlama düz.',SP0:'SP0 · Spirula, 3 M',SPB3:'B3 · Spirula + eski SfM',T3:'T3 · B3 ayarları, 3 M'};
+const SC6=[['gt',''],['E0','Hafta 6'],['E0H2','Hafta 6'],['SP0','Hafta 7'],['SPB3','Hafta 7'],['T3','Hafta 8']];
+const SCENES=[
+ {f:'1151',f0:'1150',ad:'Kürsü',crop:[27,24,2],bak:'Kürsü logosu, mikrofon, monitör ve masa kenarı.',
+  txt:`<p>Spirula'nın ilk modeli SP0, kürsünün önünde ve solunda havada asılı, dağınık Gaussian'lar üretiyor. Logo seçilebiliyor, ama çevresi bulanık bir perdenin arkasında kalıyor (15,8 dB).</p>
+<p>Aynı eğitim ayarlarını eski hattın kamera pozlarıyla kullanan B3'te bu bozulma tamamen kalkıyor (26,2 dB). B3 ve T3'te logodaki yazı, mikrofon gövdesi ve masa kenarı keskin; E0 ve E0H2 bu kareyi eğitimde görmelerine rağmen logoyu daha yumuşak çiziyor.</p>
+<p>T3, B3'ün 3,75 katı Gaussian kullanıyor; görüntü de sayı da neredeyse aynı.</p>`},
+ {f:'0301',f0:'0300',ad:'Tahta ve beyaz duvar',crop:[4,8,2.1],bak:'Tahtadaki yazı izleri, tahta çerçevesi ve tahtanın altındaki beyaz duvar.',
+  txt:`<p>Kolay bir kare: bütün modeller 30–32 dB aralığında. Fark, tahtanın parlak yüzeyinde ortaya çıkıyor.</p>
+<p>Gerçek karede tahtanın üzerinde tavan lambalarının yansımaları var. E0, E0H2 ve SP0 bu yansımaları üretiyor. B3 ve T3'te yansımalar büyük ölçüde kayboluyor ve tahta mat görünüyor. Bunun nedeni, B2'den gelen derinlik/normal denetiminin düz yüzeyleri düzleştirirken bakış açısına bağlı parlamayı da bastırması olabilir.</p>
+<p>Buna karşılık tahtadaki yazı izleri B3 ve T3'te daha seçilebilir; E0'da izler silik ve lekeli.</p>`},
+ {f:'0611',f0:'0610',ad:'Salon ve sıralar',crop:[36,20,2.5],bak:'Arka sıraların ayakları ve kolçakları, tavan ızgarası, arka duvardaki kapı ve tabela.',
+  txt:`<p>Tekrar eden ince sandalye yapısı ile geniş beyaz duvar bu karede bir arada; iki farklı zorluk aynı anda sınanıyor.</p>
+<p>E0'ın arka duvarında gri, bulutsu lekeler var. Spirula modellerinde (SP0, B3, T3) duvar temiz, tavan ışıkları daha keskin. Uzak sıraların ayakları ise bütün modellerde birbirine karışıyor; hiçbir model tek tek sandalye ayaklarını ayıramıyor.</p>
+<p>LPIPS'te bu sahnenin en iyisi SP0 (0,157); T3 ve B3 ona yakın. VR modeli U8'in düşük değeri (21,4 dB) kırpma sınırından: arka duvarın solunda, koridor modelinden alınan kapının çevresinde koyu bir boşluk kalıyor (Ek B).</p>`},
+ {f:'0551',f0:'0550',ad:'Kapı',crop:[34,14,2.1],bak:'Kapı kasası, kapı kolu, duvar ile kapı arasındaki kenar ve öndeki sandalyeler.',
+  txt:`<p>Bu sahnede sıralama tersine dönüyor: 551 karesinde SP0 (24,5 dB, LPIPS 0,224) B3 ve T3'ün önünde.</p>
+<p>B3 ve T3'te kapı kasasının üst köşesinde koyu, dumanımsı bir bulut var; SP0'da kapı daha temiz. E0'da ise kapının çevresindeki beyaz duvarda gri lekeler görülüyor.</p>
+<p>Kapının kendisi gibi büyük, düz ve koyu yüzeyler bütün modellerde doğru; hatalar kenarlarda ve az görülen üst köşelerde toplanıyor.</p>`}];
+function sceneTable(s){const rows=['E0','E0H2','E0B','SP0','SPY1','SPB1','SPB2','SPB3','T3','T6','U8'];
+ return `<table class="sm" style="font-size:7.6pt"><thead><tr><th>Model</th><th class="n">${s.f} PSNR</th><th class="n">LPIPS</th><th class="n">${s.f0} PSNR</th><th class="n">LPIPS</th></tr></thead><tbody>`+
+ rows.map(c=>{const a=MET.d4[s.f][c],b=MET.d4[s.f0][c];const st=f=>trainFrame(c,f)?' style="color:#9aa1a9"':'';return `<tr class="${['SPB3','T3'].includes(c)?'best':''}"><td class="k">${SH(c)}</td><td class="n"${st(s.f)}>${a?fx(a[0],2):'—'}</td><td class="n"${st(s.f)}>${a?fx(a[1],3):'—'}</td><td class="n"${st(s.f0)}>${b?fx(b[0],2):'—'}</td><td class="n"${st(s.f0)}>${b?fx(b[1],3):'—'}</td></tr>`}).join('')+'</tbody></table>'}
+SCENES.forEach((s,i)=>page('Derslik 4 · '+s.ad,`${head('Derslik 4',`Sahne ${i+1}: ${s.ad.toLowerCase()} (kare ${parseInt(s.f,10)})`)}
+<div class="scene"><div class="txt">
+<div class="blk">Nereye bakmalı?</div><p>${s.bak}</p>
+<div class="blk">Ne görülüyor?</div>${s.txt}
+<div class="blk" style="margin-top:2mm">Bu sahnenin iki karesi</div>${sceneTable(s)}
+<p class="note" style="margin-top:1mm">Gri değerler: model o kareyi eğitimde gördü.</p>
+</div><div>
+<div class="blk">Tam kare</div>
+${grid(3,SC6.map(([c,w])=>T('d4',s.f,c,{wk:w,lp:1,name:c==='gt'?null:SHORT[c]})))}
+<div class="blk" style="margin-top:2.4mm">Yakın plan · aynı bölge, ${fx(s.crop[2],1)}× büyütme</div>
+${grid(3,SC6.map(([c,w])=>T('d4',s.f,c,{crop:s.crop,right:c==='gt'?'':w,name:c==='gt'?'Gerçek kare':`${SH(c)}`})))}
+</div></div>`));
+
+// ---- hafta 5 → 8, aynı sahneler
+const PR=[['Kürsü','0250','1151'],['Tahta','0370','0301'],['Salon','0610','0611'],['Kapı','0500','0551']];
+page('Derslik 4 · Haftalar',`${head('Derslik 4','Aynı dört sahne, hafta 5\'ten hafta 8\'e')}
+<p class="lead">Hafta 5 modeli (D4) Derslik 4'ün ilk çekiminden geliyor; kamera pozları farklı olduğu için kendi gerçek karesiyle birlikte verildi ve sayısı sonrakilerle karşılaştırılamaz. Hafta 6–8 modelleri ise aynı kareden çizildi.</p>
+<div class="g" style="grid-template-columns:14mm repeat(6,minmax(0,1fr));gap:2mm 2.4mm;align-items:center">
+<div></div>${['Hafta 5 · gerçek','Hafta 5 · D4','Hafta 6–8 · gerçek','Hafta 6 · E0','Hafta 7 · B3','Hafta 8 · T3'].map(t=>`<div class="blk" style="margin:0">${t}</div>`).join('')}
+${PR.map(([ad,h,d])=>`<div style="font:400 11pt Georgia,serif;color:var(--acc);writing-mode:vertical-rl;transform:rotate(180deg);text-align:center">${ad}</div>`+[T('h5',h,'gt',{name:'Gerçek'}),T('h5',h,'D4',{name:'D4'}),T('d4',d,'gt',{name:'Gerçek'}),T('d4',d,'E0',{name:'E0'}),T('d4',d,'SPB3',{name:'B3'}),T('d4',d,'T3',{name:'T3'})].join('')).join('')}
+</div>
+${note('Hafta 5 ile hafta 6 arasında genel netlik belirgin biçimde değişmedi; kazanç, hafta 7\'de kürsü ve tahta gibi ayrıntılı bölgelerde geldi. E0 bu kareleri eğitimde gördü.')}`);
+
+// ================= BÖLÜM 3: DERSLİK 3
+page('',`<div class="num">3</div><h1>Derslik 3: videoya fotoğraf<br>eklemek işe yaradı mı?</h1><p class="sub">Derslik 3, Derslik 4 ile aynı planda; yalnız sandalyeler farklı. Hafta 8'de 4K videoyla yeniden çekildi ve sınıfa ayrıca fotoğraf eklendi. Aynı SfM ve aynı eğitim ayarlarıyla eğitilen iki model sekiz ayrı test karesinde, tam kare ve yakın plan olarak karşılaştırıldı.</p>`,'sec');
+
+const AV=D3.reduce((s,f)=>s+(f.pa-f.pb),0)/D3.length;
+function dumbbell(){const lo=15,hi=28,X=v=>(v-lo)/(hi-lo)*100;
+ return `<div class="db hd"><span>Kare</span><span><span class="key" style="background:var(--a)"></span>A &nbsp; <span class="key" style="background:var(--b)"></span>B · PSNR (dB)</span><span class="r">A</span><span class="r">B</span><span class="r">Fark</span><span class="r">LPIPS A/B</span></div>`+
+ D3.map(f=>{const a=X(f.pa),b=X(f.pb);return `<div class="db"><span><b style="font-weight:600">${parseInt(f.i,10)}</b> · ${f.g}</span><span class="tr2"><em style="left:${Math.min(a,b)}%;width:${Math.abs(a-b)}%"></em><b style="left:${b}%;background:var(--b)"></b><b style="left:${a}%;background:var(--a)"></b></span><span class="r">${fx(f.pa,2)}</span><span class="r">${fx(f.pb,2)}</span><span class="r">${f.pa>=f.pb?'A ':'B '}+${fx(Math.abs(f.pa-f.pb),2)}</span><span class="r">${fx(f.la,3).slice(1)}/${fx(f.lb,3).slice(1)}</span></div>`}).join('')+
+ `<div class="dbax"><div></div><div>${[16,18,20,22,24,26,28].map(v=>`<i style="left:${X(v)}%">${v}</i>`).join('')}</div></div>`}
+page('Derslik 3 · Ölçütler',`${head('Derslik 3','İki model, aynı veri, tek fark: fotoğraflar')}
+<div style="display:grid;grid-template-columns:112mm 1fr;gap:8mm">
+<div>
+<p style="font-size:9.6pt"><b>Veri.</b> Sınıf videosu 4K, 30 fps ve 0,5× lensle çekildi. Hareket ve keskinliğe göre 1500 kare seçildi; her 10. kare (150 kare) test için ayrıldı. Ayrıca 170 fotoğraf (12 MP) çekildi; bunların 17'si test için ayrıldı. Kamera pozları LoMa tabanlı COLMAP hattıyla bulundu ve fotoğraflar aynı modele kaydedildi.</p>
+<table class="sm"><thead><tr><th>Model</th><th>Eğitim girdisi</th><th>Eğitim</th></tr></thead><tbody>
+<tr><td class="k"><span class="key" style="background:var(--a)"></span>A</td><td>1350 video karesi</td><td>Spirula, ≤6 M Gaussian, 100k adım</td></tr>
+<tr><td class="k"><span class="key" style="background:var(--b)"></span>B</td><td>1350 video karesi + 153 fotoğraf</td><td>A ile aynı</td></tr>
+<tr><td class="k">b3</td><td>B ile aynı</td><td>B3 ayarları, ≤0,8 M Gaussian, 80k adım</td></tr></tbody></table>
+<h3>Ortak 150 video test karesi</h3>
+<table class="sm"><thead><tr><th>Ölçüt</th><th class="n">A</th><th class="n">B</th><th class="n">A'nın önde olduğu kare</th></tr></thead><tbody>
+<tr class="best"><td>PSNR (dB, ham)</td><td class="n"><b>23,09</b></td><td class="n">22,86</td><td class="n">96 / 150</td></tr>
+<tr><td>SSIM</td><td class="n"><b>0,829</b></td><td class="n">0,826</td><td class="n"></td></tr>
+<tr class="best"><td>LPIPS (düşük iyi)</td><td class="n"><b>0,368</b></td><td class="n">0,374</td><td class="n">124 / 150</td></tr>
+<tr><td>PSNR, renk hizalı</td><td class="n"><b>27,13</b></td><td class="n">27,03</td><td class="n"></td></tr></tbody></table>
+<p class="note" style="margin-top:1.5mm">B ve b3, 17 test fotoğrafı da eklenerek 167 karede ölçüldü: B 22,32 dB / LPIPS 0,383; b3 22,39 dB / 0,402. B'nin test fotoğraflarındaki değeri 17,56 dB / 0,460; B'nin kendi raporladığı ortalamayı düşüren bu fotoğraflar.</p>
+</div>
+<div>
+<h3 style="margin-top:0">Sekiz test karesi, kare kare</h3>
+<p style="font-size:8.6pt;color:#262b31">A ile B arasındaki fark büyük ölçüde kareye bağlı: dört karede bir model belirgin önde, dört karede ikisi aynı. En zayıf iki karede (61 ve 1) iki model de 16–17 dB'de kalıyor.</p>
+${dumbbell()}
+<div class="box" style="margin-top:4mm"><b>Değerlendirme:</b> Fotoğraflar eğitime 153 yeni bakış açısı ekledi, ama video test karelerinde ölçülebilir bir kazanç getirmedi: 150 karenin 96'sında A, PSNR'da önde. Bunun olası nedenleri, fotoğrafların videoyla farklı pozlama ve renk işleme taşıması ve videonun sınıfı zaten yoğun biçimde kapsaması. En düşük iki karede (61 ve 1) iki model de aynı değeri alıyor; bu karelerde geometri doğru, düşüşü parlaklık ve renk farkı yaratıyor. Yani zayıf kareler modeller arasında ayrım yapmıyor, kaynak verinin sınırını gösteriyor.</div>
+</div></div>`);
+
+function d3row(f){const cl=f.c==='a'?'var(--a)':f.c==='b'?'var(--b)':'#6b737d';
+ return `<div class="d3row"><div class="inf"><div class="h">Kare ${parseInt(f.i,10)}<small style="background:${cl}">${f.g}</small></div>
+<div class="mini"><span class="hh"></span><span class="hh ca">A</span><span class="hh cb">B</span>
+<span>PSNR</span><span${f.pa>=f.pb?' style="font-weight:700"':''}>${fx(f.pa,2)}</span><span${f.pb>f.pa?' style="font-weight:700"':''}>${fx(f.pb,2)}</span>
+<span>LPIPS</span><span${f.la<=f.lb?' style="font-weight:700"':''}>${fx(f.la,3)}</span><span${f.lb<f.la?' style="font-weight:700"':''}>${fx(f.lb,3)}</span></div>
+${f.w}</div>${T('d3',f.i,'gt')}${T('d3',f.i,'a',{name:'A · yalnız video',lp:1})}${T('d3',f.i,'b',{name:'B · video + foto',lp:1})}</div>`}
+page('Derslik 3 · Kareler',`${head('Derslik 3','Tam kare: modellerin ayrıştığı kareler')}${D3.slice(0,4).map(d3row).join('')}`);
+page('Derslik 3 · Kareler',`${head('Derslik 3','Tam kare: tipik ve zor kareler')}${D3.slice(4).map(d3row).join('')}`);
+
+function d3crop(i){const f=D3.find(x=>x.i===i);const cl=f.c==='a'?'var(--a)':f.c==='b'?'var(--b)':'#6b737d';
+ return `<div class="d3row lg"><div class="inf"><div class="h">Kare ${parseInt(i,10)}<small style="background:${cl}">${f.g}</small></div>
+<div class="mini"><span class="hh"></span><span class="hh ca">A</span><span class="hh cb">B</span><span>PSNR</span><span>${fx(f.pa,2)}</span><span>${fx(f.pb,2)}</span></div>${f.cw}</div>
+${T('d3',i,'gt',{crop:f.crop,name:'Gerçek kare',right:fx(f.crop[2],1)+'×'})}${T('d3',i,'a',{crop:f.crop,name:'A · yalnız video',right:''})}${T('d3',i,'b',{crop:f.crop,name:'B · video + foto',right:''})}</div>`}
+page('Derslik 3 · Yakın plan',`${head('Derslik 3','Yakın plan: modellerin ayrıştığı kareler')}
+<p class="lead">Her satırda aynı bölge, aynı büyütmeyle: gerçek kare, A ve B.</p>
+${['132','004','119'].map(d3crop).join('')}`);
+page('Derslik 3 · Yakın plan',`${head('Derslik 3','Yakın plan: ince ayrıntı ve zayıf kareler')}
+<p class="lead">Her satırda aynı bölge, aynı büyütmeyle: gerçek kare, A ve B.</p>
+${['093','094','061'].map(d3crop).join('')}`);
+
+// ================= SONUÇ
+page('Sonuç',`${head(0,'Sonuç')}
+<div class="cols"><div><h3>Bugünkü hat</h3><ul>
+<li><b>Kare seçimi:</b> videodan, hareketi düşük en keskin kareler; her 10. kare test için ayrılıyor.</li>
+<li><b>Kamera pozları:</b> LoMa + sıralı ve döngü eşleştirme, COLMAP incremental mapper; bütün kareler yerleşiyor.</li>
+<li><b>Eğitim:</b> Spirula, 80k adım; pozlama ve kalibrasyon düzeltmesi, derinlik/normal denetimi, floater bastırma.</li>
+<li><b>VR:</b> sınıfta 0,8 M Gaussian bütçesi, kırpılıp koridorla birleştirme: 0,91 M Gaussian, M2'de 79 FPS.</li></ul>
+<h3>Altı haftada öğrendiklerimiz</h3><ul>
+<li>Görüntü kalitesini önce kamera pozları belirliyor. Yanlış ya da eksik poz, eğitim yöntemi ne olursa olsun bozulma üretiyor (S5, D6, K1, SP0–B2).</li>
+<li>Çözünürlük, model boyutu ve Gaussian sayısı belli bir noktadan sonra kazandırmıyor; B3 0,8 M Gaussian ile 3 M ve 6 M modellerle aynı düzeyde.</li>
+<li>Otomatik pozlamanın yarattığı renk farkları gerçek bir sorun; pozlama düzeltmesi beyaz yüzeyleri temizliyor.</li>
+<li>Görsel kazanç ortalama PSNR'a her zaman yansımıyor; bozulmalar yerel olduğu için modeller sahne sahne ve yakın planda karşılaştırılmalı.</li>
+<li>Bu çekimde videoya fotoğraf eklemek kazanç getirmedi (Derslik 3); olası nedeni, fotoğrafların videodan farklı pozlama ve renk işlemesi taşıması.</li></ul></div>
+<div><h3>Kalan sorunlar</h3><ul>
+<li>Genel netlik hafta 6'dan bu yana belirgin biçimde artmadı. Sınır kaynak videonun kendisi: sıkıştırma, loş ışık ve geniş açılı lensin kenar bulanıklığı.</li>
+<li>Dokusuz ve tekrar eden yüzeyler (beyaz duvar, sıra dizileri) ile pencere çevreleri hâlâ zayıf; Derslik 3'te pencereli karelerde parlaklık ve renk farkı belirgin.</li>
+<li>VR modeli hedef donanımda (RTX 2060 + Quest 2) henüz ölçülmedi.</li></ul>
+<h3>Önerilen sonraki adım</h3>
+<p>İyi ışıkta, hızlı enstantaneyle ve farklı yüksekliklerden yeni bir çekim; özellikle pencere, kürsü ve köşeler gibi az görülen bölgelere yakın geçişler. Bu bir öneri, henüz denenmedi.</p>
+<div class="box"><b>Kısaca:</b> Derslik 4 için başvuru modeli B3 (VR'da B3K), Derslik 3 için yalnız video modeli A. Gaussian bütçesini büyütmek ya da fotoğraf eklemek bu modelleri geçmedi.</div></div></div>`);
+
+// ================= EK A
+const ALL=Object.keys(M).filter(c=>!['O1','O2','O3'].includes(c));
+const tA=cs=>`<table class="sm"><thead><tr><th>Kod</th><th class="n">Hafta</th><th>Model / yöntem</th><th class="n">PSNR (dB)</th><th class="n">LPIPS</th><th class="n">Gaussian (M)</th></tr></thead><tbody>`+cs.map(c=>{const m=M[c],o=own(c)||EXTRA[c];return `<tr><td class="k">${SH(c)}</td><td class="n">${m[0]}</td><td>${m[1]}</td><td class="n">${o?fx(o[0],2):'—'}</td><td class="n">${o&&o[1]!=null?fx(o[1],3):'—'}</td><td class="n">${m[2]?fx(m[2]/1e6,2):(GAUSS_TXT[c]||'—')}</td></tr>`}).join('')+'</tbody></table>';
+const half=Math.ceil(ALL.length/2);
+page('Ek A',`${head(0,'Ek A. Bütün modeller')}
+<div class="cols">${tA(ALL.slice(0,half))}${tA(ALL.slice(half))}</div>${note(OLC+' Derslik 3 ve koridoru: ham PSNR (bkz. Bölüm 3). Dosyası saklanmayan modeller (S6b, 13 SfM kombinasyonu, K1a, E4, T10, T3Y) listede yok.')}`);
+
+// ================= EK B
+const SC=[['1151','kürsü'],['0301','tahta ve beyaz duvar'],['0611','salon'],['0551','kapı']];
+SC.forEach(([f,ad])=>page('Ek B',`${head(0,`Ek B. Derslik 4, bütün modeller: ${ad} (kare ${parseInt(f,10)})`)}
+${grid(4,['gt','E0','E0H2','E0B','SP0','SPY1','SPB1','SPB2','SPB3','T3','T6','U8'].map(c=>T('d4',f,c,{lp:1})))}
+${note('…1 kareleri B3, T3, T6 ve U8\'in test kareleri; E0, E0H2 ve E0B bu kareleri eğitimde gördü (sarı etiket).')}`));
+
+document.getElementById('doc').innerHTML=pages.join('');
+const m=location.hash.match(/^#p(\d+)$/);if(m){document.body.classList.add('one');document.querySelectorAll('.page').forEach(e=>{if(e.id!=='p'+m[1])e.style.display='none'})}
+}
+</script>
+</body>
+</html>

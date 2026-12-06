@@ -1,0 +1,272 @@
+{
+ "D1": {
+  "ad": "Hafta 5 LoMa inc 1080p (taban)",
+  "gaussian": 404247,
+  "kareler": {
+   "0250": {
+    "psnr": 29.92,
+    "psnr_rd": 30.89,
+    "ssim": 0.9331,
+    "lpips": 0.2552
+   },
+   "0370": {
+    "psnr": 26.46,
+    "psnr_rd": 30.13,
+    "ssim": 0.9535,
+    "lpips": 0.2086
+   },
+   "0610": {
+    "psnr": 26.3,
+    "psnr_rd": 26.68,
+    "ssim": 0.9042,
+    "lpips": 0.1387
+   },
+   "0500": {
+    "psnr": 28.5,
+    "psnr_rd": 28.54,
+    "ssim": 0.9522,
+    "lpips": 0.1778
+   }
+  }
+ },
+ "D2": {
+  "ad": "Hafta 5 LoMa hierarchical",
+  "gaussian": 399423,
+  "kareler": {
+   "0250": {
+    "psnr": 26.89,
+    "psnr_rd": 27.41,
+    "ssim": 0.9075,
+    "lpips": 0.2781
+   },
+   "0370": {
+    "psnr": 26.43,
+    "psnr_rd": 29.24,
+    "ssim": 0.9408,
+    "lpips": 0.2251
+   },
+   "0610": {
+    "psnr": 24.32,
+    "psnr_rd": 24.61,
+    "ssim": 0.8631,
+    "lpips": 0.152
+   },
+   "0500": {
+    "psnr": 27.96,
+    "psnr_rd": 28.2,
+    "ssim": 0.9494,
+    "lpips": 0.1787
+   }
+  }
+ },
+ "D3": {
+  "ad": "Hafta 5 SIFT exhaustive",
+  "gaussian": 398852,
+  "kareler": {
+   "0250": {
+    "psnr": 27.48,
+    "psnr_rd": 29.65,
+    "ssim": 0.9226,
+    "lpips": 0.2603
+   },
+   "0370": {
+    "psnr": 26.17,
+    "psnr_rd": 29.74,
+    "ssim": 0.9532,
+    "lpips": 0.2157
+   },
+   "0610": {
+    "psnr": 24.97,
+    "psnr_rd": 25.44,
+    "ssim": 0.8813,
+    "lpips": 0.1446
+   },
+   "0500": {
+    "psnr": 25.25,
+    "psnr_rd": 25.4,
+    "ssim": 0.9415,
+    "lpips": 0.1901
+   }
+  }
+ },
+ "D4": {
+  "ad": "Hafta 5 1440p big",
+  "gaussian": 1108428,
+  "kareler": {
+   "0250": {
+    "psnr": 31.06,
+    "psnr_rd": 31.89,
+    "ssim": 0.9351,
+    "lpips": 0.2503
+   },
+   "0370": {
+    "psnr": 26.93,
+    "psnr_rd": 31.44,
+    "ssim": 0.9554,
+    "lpips": 0.1926
+   },
+   "0610": {
+    "psnr": 26.85,
+    "psnr_rd": 27.32,
+    "ssim": 0.9112,
+    "lpips": 0.1231
+   },
+   "0500": {
+    "psnr": 29.09,
+    "psnr_rd": 29.19,
+    "ssim": 0.9536,
+    "lpips": 0.1735
+   }
+  }
+ },
+ "D5": {
+  "ad": "Hafta 5 4K big",
+  "gaussian": 1150002,
+  "kareler": {
+   "0250": {
+    "psnr": 30.71,
+    "psnr_rd": 31.65,
+    "ssim": 0.9322,
+    "lpips": 0.257
+   },
+   "0370": {
+    "psnr": 27.47,
+    "psnr_rd": 29.96,
+    "ssim": 0.9537,
+    "lpips": 0.2035
+   },
+   "0610": {
+    "psnr": 26.58,
+    "psnr_rd": 26.95,
+    "ssim": 0.907,
+    "lpips": 0.1312
+   },
+   "0500": {
+    "psnr": 29.01,
+    "psnr_rd": 29.31,
+    "ssim": 0.9523,
+    "lpips": 0.175
+   }
+  }
+ },
+ "D6": {
+  "ad": "Hafta 5 H: pozlama + kamera opt",
+  "gaussian": 369945,
+  "kareler": {
+   "0250": {
+    "psnr": 17.59,
+    "psnr_rd": 26.15,
+    "ssim": 0.859,
+    "lpips": 0.2974
+   },
+   "0370": {
+    "psnr": 24.55,
+    "psnr_rd": 29.75,
+    "ssim": 0.9414,
+    "lpips": 0.2316
+   },
+   "0610": {
+    "psnr": 20.74,
+    "psnr_rd": 21.5,
+    "ssim": 0.8112,
+    "lpips": 0.1591
+   },
+   "0500": {
+    "psnr": 22.86,
+    "psnr_rd": 23.58,
+    "ssim": 0.9265,
+    "lpips": 0.2126
+   }
+  }
+ },
+ "D7": {
+  "ad": "Hafta 5 H2: pozlama düzeltmesi",
+  "gaussian": 406849,
+  "kareler": {
+   "0250": {
+    "psnr": 17.88,
+    "psnr_rd": 30.56,
+    "ssim": 0.9057,
+    "lpips": 0.2822
+   },
+   "0370": {
+    "psnr": 25.09,
+    "psnr_rd": 30.6,
+    "ssim": 0.9551,
+    "lpips": 0.2204
+   },
+   "0610": {
+    "psnr": 23.46,
+    "psnr_rd": 25.34,
+    "ssim": 0.8995,
+    "lpips": 0.137
+   },
+   "0500": {
+    "psnr": 26.01,
+    "psnr_rd": 27.33,
+    "ssim": 0.9537,
+    "lpips": 0.189
+   }
+  }
+ },
+ "D8": {
+  "ad": "Hafta 5 DN-Splatter",
+  "gaussian": 456570,
+  "kareler": {
+   "0250": {
+    "psnr": 24.95,
+    "psnr_rd": 25.03,
+    "ssim": 0.8911,
+    "lpips": 0.3329
+   },
+   "0370": {
+    "psnr": 26.63,
+    "psnr_rd": 29.3,
+    "ssim": 0.939,
+    "lpips": 0.2509
+   },
+   "0610": {
+    "psnr": 24.26,
+    "psnr_rd": 25.03,
+    "ssim": 0.8596,
+    "lpips": 0.2085
+   },
+   "0500": {
+    "psnr": 26.8,
+    "psnr_rd": 27.11,
+    "ssim": 0.9419,
+    "lpips": 0.2074
+   }
+  }
+ },
+ "D9": {
+  "ad": "Hafta 5 1440p big + H2",
+  "gaussian": 1038109,
+  "kareler": {
+   "0250": {
+    "psnr": 15.4,
+    "psnr_rd": 29.84,
+    "ssim": 0.873,
+    "lpips": 0.3057
+   },
+   "0370": {
+    "psnr": 25.06,
+    "psnr_rd": 30.61,
+    "ssim": 0.9571,
+    "lpips": 0.2333
+   },
+   "0610": {
+    "psnr": 20.86,
+    "psnr_rd": 25.63,
+    "ssim": 0.8968,
+    "lpips": 0.1484
+   },
+   "0500": {
+    "psnr": 21.85,
+    "psnr_rd": 28.07,
+    "ssim": 0.9447,
+    "lpips": 0.223
+   }
+  }
+ }
+}

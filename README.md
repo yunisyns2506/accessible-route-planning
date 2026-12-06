@@ -9,6 +9,42 @@ simülasyon sistemi.
 
 ---
 
+## Hafta 8 Raporu — Fiziksel ölçümler, otomatik kapı/geçit ölçümü ve erişilebilir rota
+
+**PDF:** [`docs/raporlar/Hafta8_Raporu.pdf`](docs/raporlar/Hafta8_Raporu.pdf)
+
+Derslik 4 çekim günü dolu olduğu için çekim aynı kattaki Derslik 3 ve önündeki koridorda yapıldı. Ölçümler şerit metreyle alınıp fotoğrafla belgelendi, TS 9111'e göre erişilebilirlik grafiği kuruldu ve kapı/geçit genişlikleri 3B modelden otomatik ölçüldü.
+
+| Konu | Sonuç |
+| :--- | :--- |
+| 3DGS (sınıf) | 1500 video karesi + 170 fotoğraf (2 kamera, 1670 poz); Spirula ile üç model: `sinif_A` (yalnız video) 23,09 dB, `sinif_B` (video + fotoğraf), `sinif_b3` (0,8 M Gaussian, 198 MB) |
+| 3DGS (koridor) | 450 kare, 0,4 M Gaussian |
+| Birleşik model | Derslik 3 + Derslik 4, 1.800.970 Gaussian; masaüstünde 48–64 FPS |
+| Rota | Erişilebilirlik filtreli yöntem 8/8 senaryoda doğru, 0 ihlal; filtresiz en kısa yol 5/8 |
+| Kapı ölçümü | YOLOE + kanat–kasa ek yeri: MAE 2,6 cm, RMSE 2,8 cm (7 ölçüm) |
+| Geçit ölçümü | 90 cm altındaki tek nokta (K02) doğru bulundu; hatalar −3 ile −11 cm (güvenli yönde) |
+| Ölçek | Pencerelerden; kürsü modelde 161 cm, gerçekte 162 cm. Birleşik modelde ölçek sınıfta −%7,4, koridorda +%5,8 farklı; ölçümler ayrı modellerden alınır |
+| SfM | RealityScan 2.2 en fazla 169/1500 kamerayı birleştirdi; kendi hattımız (LoMa + ardışık eşleştirme + döngü tespiti) 1500/1500 |
+| Açık | Cam kapı, çift kanatlı kapı ve kameranın içinden geçmediği dar geçitlerde otomatik ölçüm |
+
+**Kod ve sonuçlar (GitHub)**
+
+| İçerik | Yer |
+| :--- | :--- |
+| D3 + D4 birleştirme, aynalamasız sürüm, SfM hat taraması ve karşılaştırması, çekim rotası | [`scripts/hafta08/`](scripts/hafta08/) |
+| Bütün 3DGS modellerinin aynı karelerden karşılaştırması (Colab defteri dahil) | [`scripts/hafta08/karsilastirma/`](scripts/hafta08/karsilastirma/) |
+| Karşılaştırma ölçütleri, gelişim raporu, çekim planı | [`experiments/hafta-08_model_karsilastirma/`](experiments/hafta-08_model_karsilastirma/) |
+
+**Büyük dosyalar (Drive)** — ayrıntı: [`docs/hafta08_drive_linkleri.md`](docs/hafta08_drive_linkleri.md)
+
+| Klasör | İçerik |
+| :--- | :--- |
+| [Hafta 8 Çalışmaları](https://drive.google.com/drive/folders/1QvNSGIv-2OF6rtjVSfFvKLZUtmXw48fX) | Derslik 3 eğitimleri (`derslik3/`), rota için modeller (`derslik3/paylasim_rota/ply/`), birleşik D3 + D4 (`birlesik_d3d4/`), model ve SfM karşılaştırmaları, çekimler, Colab defteri, betikler |
+
+Son Unity modeli: [`birlesik_d3d4/birlesik_d3d4_unity.ply`](https://drive.google.com/file/d/12NLtecNjPB7TI8FBxNr0Pq_i2smgAkRK/view) (447 MB).
+
+---
+
 ## Hafta 7 Raporu — Netlik ve FPS optimizasyonu
 
 **PDF:** [`docs/raporlar/Hafta7_Rapor.pdf`](docs/raporlar/Hafta7_Rapor.pdf) · kaynak: [`docs/raporlar/hafta-07/`](docs/raporlar/hafta-07/)

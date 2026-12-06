@@ -1,0 +1,392 @@
+{
+ "E0": {
+  "ad": "Hafta 6 taban (splatfacto 30k, 1080p)",
+  "gaussian": 407675,
+  "kareler": {
+   "1151": {
+    "psnr": 25.03,
+    "psnr_rd": 26.56,
+    "ssim": 0.8486,
+    "lpips": 0.4391
+   },
+   "0301": {
+    "psnr": 30.67,
+    "psnr_rd": 31.33,
+    "ssim": 0.9122,
+    "lpips": 0.3535
+   },
+   "0611": {
+    "psnr": 26.87,
+    "psnr_rd": 27.13,
+    "ssim": 0.8885,
+    "lpips": 0.184
+   },
+   "0551": {
+    "psnr": 24.48,
+    "psnr_rd": 26.27,
+    "ssim": 0.9318,
+    "lpips": 0.2527
+   }
+  }
+ },
+ "E0H2": {
+  "ad": "Hafta 6 H2 pozlama düzeltmesi",
+  "gaussian": 388926,
+  "kareler": {
+   "1151": {
+    "psnr": 20.14,
+    "psnr_rd": 26.39,
+    "ssim": 0.843,
+    "lpips": 0.4483
+   },
+   "0301": {
+    "psnr": 28.99,
+    "psnr_rd": 32.32,
+    "ssim": 0.9153,
+    "lpips": 0.3497
+   },
+   "0611": {
+    "psnr": 25.91,
+    "psnr_rd": 26.35,
+    "ssim": 0.8863,
+    "lpips": 0.1878
+   },
+   "0551": {
+    "psnr": 25.02,
+    "psnr_rd": 25.37,
+    "ssim": 0.9315,
+    "lpips": 0.2475
+   }
+  }
+ },
+ "E0B": {
+  "ad": "Hafta 6 1440p big + H2",
+  "gaussian": 970339,
+  "kareler": {
+   "1151": {
+    "psnr": 17.74,
+    "psnr_rd": 26.23,
+    "ssim": 0.8314,
+    "lpips": 0.4648
+   },
+   "0301": {
+    "psnr": 22.27,
+    "psnr_rd": 32.2,
+    "ssim": 0.9109,
+    "lpips": 0.3749
+   },
+   "0611": {
+    "psnr": 23.69,
+    "psnr_rd": 25.99,
+    "ssim": 0.884,
+    "lpips": 0.1861
+   },
+   "0551": {
+    "psnr": 23.75,
+    "psnr_rd": 25.14,
+    "ssim": 0.931,
+    "lpips": 0.2762
+   }
+  }
+ },
+ "SP0": {
+  "ad": "Hafta 7 Spirula ultra (3 M)",
+  "gaussian": 2994745,
+  "kareler": {
+   "1151": {
+    "psnr": 14.35,
+    "psnr_rd": 15.84,
+    "ssim": 0.744,
+    "lpips": 0.55
+   },
+   "0301": {
+    "psnr": 29.27,
+    "psnr_rd": 31.27,
+    "ssim": 0.9097,
+    "lpips": 0.3413
+   },
+   "0611": {
+    "psnr": 22.72,
+    "psnr_rd": 24.69,
+    "ssim": 0.8568,
+    "lpips": 0.1569
+   },
+   "0551": {
+    "psnr": 21.67,
+    "psnr_rd": 24.54,
+    "ssim": 0.9174,
+    "lpips": 0.2235
+   }
+  }
+ },
+ "SPY1": {
+  "ad": "Hafta 7 Y1 budama + ince ayar",
+  "gaussian": 799872,
+  "kareler": {
+   "1151": {
+    "psnr": 14.57,
+    "psnr_rd": 16.44,
+    "ssim": 0.752,
+    "lpips": 0.5805
+   },
+   "0301": {
+    "psnr": 30.35,
+    "psnr_rd": 30.87,
+    "ssim": 0.9068,
+    "lpips": 0.3566
+   },
+   "0611": {
+    "psnr": 24.14,
+    "psnr_rd": 24.96,
+    "ssim": 0.8564,
+    "lpips": 0.1996
+   },
+   "0551": {
+    "psnr": 24.12,
+    "psnr_rd": 25.27,
+    "ssim": 0.9214,
+    "lpips": 0.267
+   }
+  }
+ },
+ "SPB1": {
+  "ad": "Hafta 7 B1 baştan 800k",
+  "gaussian": 799449,
+  "kareler": {
+   "1151": {
+    "psnr": 14.25,
+    "psnr_rd": 16.83,
+    "ssim": 0.7503,
+    "lpips": 0.5529
+   },
+   "0301": {
+    "psnr": 28.42,
+    "psnr_rd": 30.76,
+    "ssim": 0.9067,
+    "lpips": 0.3547
+   },
+   "0611": {
+    "psnr": 23.05,
+    "psnr_rd": 25.23,
+    "ssim": 0.8637,
+    "lpips": 0.1708
+   },
+   "0551": {
+    "psnr": 21.11,
+    "psnr_rd": 23.88,
+    "ssim": 0.9143,
+    "lpips": 0.2359
+   }
+  }
+ },
+ "SPB2": {
+  "ad": "Hafta 7 B2 derinlik/normal + floater",
+  "gaussian": 799740,
+  "kareler": {
+   "1151": {
+    "psnr": 15.52,
+    "psnr_rd": 18.19,
+    "ssim": 0.7666,
+    "lpips": 0.5304
+   },
+   "0301": {
+    "psnr": 28.24,
+    "psnr_rd": 30.26,
+    "ssim": 0.9021,
+    "lpips": 0.3666
+   },
+   "0611": {
+    "psnr": 22.62,
+    "psnr_rd": 24.53,
+    "ssim": 0.8531,
+    "lpips": 0.1844
+   },
+   "0551": {
+    "psnr": 21.85,
+    "psnr_rd": 23.9,
+    "ssim": 0.9156,
+    "lpips": 0.2325
+   }
+  }
+ },
+ "SPB3": {
+  "ad": "Hafta 7 B3 eski kareler + eski SfM",
+  "gaussian": 799676,
+  "kareler": {
+   "1151": {
+    "psnr": 19.61,
+    "psnr_rd": 26.2,
+    "ssim": 0.8398,
+    "lpips": 0.4423
+   },
+   "0301": {
+    "psnr": 29.42,
+    "psnr_rd": 31.18,
+    "ssim": 0.9087,
+    "lpips": 0.3607
+   },
+   "0611": {
+    "psnr": 23.47,
+    "psnr_rd": 26.26,
+    "ssim": 0.8822,
+    "lpips": 0.1777
+   },
+   "0551": {
+    "psnr": 21.53,
+    "psnr_rd": 23.81,
+    "ssim": 0.9165,
+    "lpips": 0.2441
+   }
+  }
+ },
+ "T3": {
+  "ad": "Hafta 8 c3m_80k (3 M)",
+  "gaussian": 2997729,
+  "kareler": {
+   "1151": {
+    "psnr": 19.63,
+    "psnr_rd": 26.25,
+    "ssim": 0.8418,
+    "lpips": 0.4294
+   },
+   "0301": {
+    "psnr": 29.67,
+    "psnr_rd": 31.32,
+    "ssim": 0.9088,
+    "lpips": 0.3532
+   },
+   "0611": {
+    "psnr": 23.28,
+    "psnr_rd": 26.04,
+    "ssim": 0.8801,
+    "lpips": 0.1685
+   },
+   "0551": {
+    "psnr": 22.12,
+    "psnr_rd": 24.12,
+    "ssim": 0.9213,
+    "lpips": 0.2295
+   }
+  }
+ },
+ "T6": {
+  "ad": "Hafta 8 c6m_100k (6 M)",
+  "gaussian": 5996795,
+  "kareler": {
+   "1151": {
+    "psnr": 19.34,
+    "psnr_rd": 26.19,
+    "ssim": 0.838,
+    "lpips": 0.4204
+   },
+   "0301": {
+    "psnr": 29.57,
+    "psnr_rd": 31.35,
+    "ssim": 0.907,
+    "lpips": 0.3492
+   },
+   "0611": {
+    "psnr": 23.15,
+    "psnr_rd": 25.6,
+    "ssim": 0.871,
+    "lpips": 0.165
+   },
+   "0551": {
+    "psnr": 21.81,
+    "psnr_rd": 23.88,
+    "ssim": 0.919,
+    "lpips": 0.2339
+   }
+  }
+ },
+ "U1": {
+  "ad": "Hafta 6 birleşik 1080 + koridor",
+  "gaussian": 975170,
+  "kareler": {
+   "1151": {
+    "psnr": 19.89,
+    "psnr_rd": 25.38,
+    "ssim": 0.832,
+    "lpips": 0.464
+   },
+   "0301": {
+    "psnr": 23.4,
+    "psnr_rd": 25.74,
+    "ssim": 0.8945,
+    "lpips": 0.418
+   },
+   "0611": {
+    "psnr": 22.83,
+    "psnr_rd": 23.31,
+    "ssim": 0.8589,
+    "lpips": 0.2288
+   },
+   "0551": {
+    "psnr": 22.91,
+    "psnr_rd": 23.03,
+    "ssim": 0.9183,
+    "lpips": 0.2773
+   }
+  }
+ },
+ "U2": {
+  "ad": "Hafta 6 birleşik 1440 + gerçek zemin",
+  "gaussian": 1387985,
+  "kareler": {
+   "1151": {
+    "psnr": 17.62,
+    "psnr_rd": 24.96,
+    "ssim": 0.8221,
+    "lpips": 0.4778
+   },
+   "0301": {
+    "psnr": 24.91,
+    "psnr_rd": 29.7,
+    "ssim": 0.8988,
+    "lpips": 0.3757
+   },
+   "0611": {
+    "psnr": 22.36,
+    "psnr_rd": 23.44,
+    "ssim": 0.8561,
+    "lpips": 0.2244
+   },
+   "0551": {
+    "psnr": 20.21,
+    "psnr_rd": 21.34,
+    "ssim": 0.9137,
+    "lpips": 0.3062
+   }
+  }
+ },
+ "U8": {
+  "ad": "Hafta 7 B3K (son Unity modeli)",
+  "gaussian": 910909,
+  "kareler": {
+   "1151": {
+    "psnr": 19.64,
+    "psnr_rd": 26.19,
+    "ssim": 0.8397,
+    "lpips": 0.4425
+   },
+   "0301": {
+    "psnr": 29.48,
+    "psnr_rd": 31.21,
+    "ssim": 0.9086,
+    "lpips": 0.3607
+   },
+   "0611": {
+    "psnr": 19.71,
+    "psnr_rd": 21.43,
+    "ssim": 0.8484,
+    "lpips": 0.1971
+   },
+   "0551": {
+    "psnr": 21.54,
+    "psnr_rd": 23.8,
+    "ssim": 0.9166,
+    "lpips": 0.2443
+   }
+  }
+ }
+}

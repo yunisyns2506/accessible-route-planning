@@ -1,0 +1,302 @@
+{
+ "S1": {
+  "ad": "Hafta 3 G1 varsayılan (15k)",
+  "gaussian": 551244,
+  "kareler": {
+   "frame_00180": {
+    "psnr": 27.08,
+    "psnr_rd": 27.8,
+    "ssim": 0.9159,
+    "lpips": null
+   },
+   "frame_00130": {
+    "psnr": 28.93,
+    "psnr_rd": 30.56,
+    "ssim": 0.9172,
+    "lpips": null
+   },
+   "frame_00050": {
+    "psnr": 28.3,
+    "psnr_rd": 28.42,
+    "ssim": 0.8882,
+    "lpips": null
+   },
+   "frame_00040": {
+    "psnr": 28.96,
+    "psnr_rd": 29.53,
+    "ssim": 0.8734,
+    "lpips": null
+   }
+  }
+ },
+ "S2": {
+  "ad": "Hafta 3 G2 antialiased (15k)",
+  "gaussian": 565599,
+  "kareler": {
+   "frame_00180": {
+    "psnr": 27.41,
+    "psnr_rd": 28.19,
+    "ssim": 0.9173,
+    "lpips": null
+   },
+   "frame_00130": {
+    "psnr": 28.94,
+    "psnr_rd": 30.67,
+    "ssim": 0.9169,
+    "lpips": null
+   },
+   "frame_00050": {
+    "psnr": 28.46,
+    "psnr_rd": 28.61,
+    "ssim": 0.8924,
+    "lpips": null
+   },
+   "frame_00040": {
+    "psnr": 29.4,
+    "psnr_rd": 29.99,
+    "ssim": 0.8797,
+    "lpips": null
+   }
+  }
+ },
+ "S3": {
+  "ad": "Hafta 3 G2 antialiased 30k",
+  "gaussian": 564657,
+  "kareler": {
+   "frame_00180": {
+    "psnr": 28.48,
+    "psnr_rd": 28.84,
+    "ssim": 0.9214,
+    "lpips": null
+   },
+   "frame_00130": {
+    "psnr": 29.27,
+    "psnr_rd": 30.89,
+    "ssim": 0.917,
+    "lpips": null
+   },
+   "frame_00050": {
+    "psnr": 29.62,
+    "psnr_rd": 29.98,
+    "ssim": 0.9046,
+    "lpips": null
+   },
+   "frame_00040": {
+    "psnr": 31.19,
+    "psnr_rd": 31.72,
+    "ssim": 0.8877,
+    "lpips": null
+   }
+  }
+ },
+ "S4": {
+  "ad": "Hafta 3 G3 ölçek düzenleme",
+  "gaussian": 534192,
+  "kareler": {
+   "frame_00180": {
+    "psnr": 26.91,
+    "psnr_rd": 27.69,
+    "ssim": 0.9164,
+    "lpips": null
+   },
+   "frame_00130": {
+    "psnr": 28.86,
+    "psnr_rd": 30.49,
+    "ssim": 0.9173,
+    "lpips": null
+   },
+   "frame_00050": {
+    "psnr": 28.19,
+    "psnr_rd": 28.31,
+    "ssim": 0.888,
+    "lpips": null
+   },
+   "frame_00040": {
+    "psnr": 28.96,
+    "psnr_rd": 29.57,
+    "ssim": 0.8737,
+    "lpips": null
+   }
+  }
+ },
+ "S5": {
+  "ad": "Hafta 3 G4 kamera opt",
+  "gaussian": 540493,
+  "kareler": {
+   "frame_00180": {
+    "psnr": 22.2,
+    "psnr_rd": 22.77,
+    "ssim": 0.8402,
+    "lpips": null
+   },
+   "frame_00130": {
+    "psnr": 26.37,
+    "psnr_rd": 27.2,
+    "ssim": 0.853,
+    "lpips": null
+   },
+   "frame_00050": {
+    "psnr": 21.5,
+    "psnr_rd": 21.61,
+    "ssim": 0.7428,
+    "lpips": null
+   },
+   "frame_00040": {
+    "psnr": 24.49,
+    "psnr_rd": 24.65,
+    "ssim": 0.696,
+    "lpips": null
+   }
+  }
+ },
+ "S6": {
+  "ad": "Hafta 3 G5 big",
+  "gaussian": 1289756,
+  "kareler": {
+   "frame_00180": {
+    "psnr": 25.96,
+    "psnr_rd": 26.92,
+    "ssim": 0.9147,
+    "lpips": null
+   },
+   "frame_00130": {
+    "psnr": 29.84,
+    "psnr_rd": 31.0,
+    "ssim": 0.9175,
+    "lpips": null
+   },
+   "frame_00050": {
+    "psnr": 28.02,
+    "psnr_rd": 28.27,
+    "ssim": 0.8823,
+    "lpips": null
+   },
+   "frame_00040": {
+    "psnr": 28.58,
+    "psnr_rd": 28.98,
+    "ssim": 0.871,
+    "lpips": null
+   }
+  }
+ },
+ "S7": {
+  "ad": "Hafta 3 G6 tam çözünürlük",
+  "gaussian": 673385,
+  "kareler": {
+   "frame_00180": {
+    "psnr": 26.81,
+    "psnr_rd": 27.52,
+    "ssim": 0.9161,
+    "lpips": null
+   },
+   "frame_00130": {
+    "psnr": 29.13,
+    "psnr_rd": 30.73,
+    "ssim": 0.9196,
+    "lpips": null
+   },
+   "frame_00050": {
+    "psnr": 28.46,
+    "psnr_rd": 28.62,
+    "ssim": 0.8983,
+    "lpips": null
+   },
+   "frame_00040": {
+    "psnr": 29.47,
+    "psnr_rd": 30.03,
+    "ssim": 0.8886,
+    "lpips": null
+   }
+  }
+ },
+ "S8": {
+  "ad": "Hafta 4 SIFT exhaustive inc",
+  "gaussian": 560704,
+  "kareler": {
+   "frame_00180": {
+    "psnr": 27.56,
+    "psnr_rd": 27.97,
+    "ssim": 0.9066,
+    "lpips": null
+   },
+   "frame_00130": {
+    "psnr": 29.1,
+    "psnr_rd": 30.28,
+    "ssim": 0.9089,
+    "lpips": null
+   },
+   "frame_00050": {
+    "psnr": 27.21,
+    "psnr_rd": 27.41,
+    "ssim": 0.8634,
+    "lpips": null
+   },
+   "frame_00040": {
+    "psnr": 29.27,
+    "psnr_rd": 29.53,
+    "ssim": 0.8464,
+    "lpips": null
+   }
+  }
+ },
+ "S9": {
+  "ad": "Hafta 4 LoMa sequential inc",
+  "gaussian": 577619,
+  "kareler": {
+   "frame_00180": {
+    "psnr": 26.37,
+    "psnr_rd": 26.54,
+    "ssim": 0.8938,
+    "lpips": null
+   },
+   "frame_00130": {
+    "psnr": 29.15,
+    "psnr_rd": 30.86,
+    "ssim": 0.908,
+    "lpips": null
+   },
+   "frame_00050": {
+    "psnr": 26.68,
+    "psnr_rd": 26.79,
+    "ssim": 0.849,
+    "lpips": null
+   },
+   "frame_00040": {
+    "psnr": 28.76,
+    "psnr_rd": 29.09,
+    "ssim": 0.8337,
+    "lpips": null
+   }
+  }
+ },
+ "S10": {
+  "ad": "Hafta 4 ALIKED seq+döngü inc",
+  "gaussian": 570151,
+  "kareler": {
+   "frame_00180": {
+    "psnr": 26.32,
+    "psnr_rd": 26.75,
+    "ssim": 0.8932,
+    "lpips": null
+   },
+   "frame_00130": {
+    "psnr": 29.91,
+    "psnr_rd": 31.08,
+    "ssim": 0.9079,
+    "lpips": null
+   },
+   "frame_00050": {
+    "psnr": 26.08,
+    "psnr_rd": 26.13,
+    "ssim": 0.8506,
+    "lpips": null
+   },
+   "frame_00040": {
+    "psnr": 29.22,
+    "psnr_rd": 29.34,
+    "ssim": 0.8362,
+    "lpips": null
+   }
+  }
+ }
+}

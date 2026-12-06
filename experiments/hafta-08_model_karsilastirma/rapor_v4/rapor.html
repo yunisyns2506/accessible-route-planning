@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>3DGS Modellerinin Gelişimi: Görsel Karşılaştırma</title>
+<style>
+@page{size:A4 landscape;margin:8mm 10mm 7mm}
+:root{--ink:#15181d;--mute:#5b636e;--acc:#0b5d63;--a:#257de0;--b:#f47230}
+*{box-sizing:border-box}
+body{margin:0;font:9.4pt/1.4 "Segoe UI",Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{height:194mm;break-after:page;display:flex;flex-direction:column;overflow:hidden}
+.page:last-child{break-after:auto}
+@media screen{body{background:#888}.page{width:297mm;height:210mm;padding:8mm 10mm 7mm;background:#fff;margin:0 auto 6mm}body.one .page{margin:0}}
+.run{display:flex;justify-content:space-between;font-size:7.4pt;color:#7a828d;border-bottom:.3mm solid #d9dde2;padding-bottom:1.2mm;margin-bottom:2.6mm;flex:none}
+h1{font:400 32pt/1.08 Georgia,serif;margin:0}
+h2{font:400 16pt/1.15 Georgia,serif;margin:0 0 1mm;flex:none}
+h2 .wk{display:inline-block;font:600 8.6pt "Segoe UI";color:#fff;background:var(--acc);border-radius:1mm;padding:.6mm 2mm;margin-right:2.5mm;vertical-align:4pt}
+.lead{font-size:9.6pt;color:#363c44;margin:0 0 2.4mm;flex:none}
+.lbl{font:600 7.4pt "Segoe UI";color:var(--mute);text-transform:uppercase;letter-spacing:.07em;margin:2mm 0 1mm}
+.g{display:grid;gap:2.2mm 2.6mm;align-content:start}
+figure{margin:0;min-width:0;position:relative}
+figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:.8mm;background:#ddd}
+.crop{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:.8mm;background:#ddd}
+.crop img{position:absolute;max-width:none;height:auto;aspect-ratio:auto;border-radius:0}
+figure.gt img,figure.gt .crop{outline:.7mm solid var(--acc);outline-offset:-.7mm}
+figure.gt .crop img{outline:none}
+figcaption{font-size:7.8pt;line-height:1.25;padding-top:.8mm;display:flex;justify-content:space-between;gap:1.5mm}
+figcaption b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+figcaption span{color:#262b31;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+figure.gt figcaption b{color:var(--acc)}
+.tag{position:absolute;left:1.2mm;top:1.2mm;font-size:6.4pt;font-weight:600;background:#7a5a00e0;color:#fff;padding:.3mm 1.3mm;border-radius:.6mm;z-index:2}
+.wkb{position:absolute;right:1.2mm;top:1.2mm;font-size:6.6pt;font-weight:700;background:#ffffffe6;color:var(--ink);padding:.3mm 1.4mm;border-radius:.6mm;z-index:2}
+.note{font-size:7.6pt;color:var(--mute);margin-top:auto;padding-top:1.2mm;flex:none}
+table{width:100%;border-collapse:collapse;font-size:8.4pt}
+th,td{text-align:left;padding:1.1mm 2mm 1.1mm 0;border-bottom:.25mm solid #dfe3e7;vertical-align:top}
+th{font-weight:600;color:#4a525d;border-bottom:.4mm solid var(--ink);font-size:7.8pt}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.k{font-weight:600;white-space:nowrap}
+tr.best td{background:#e8f3f3}
+.ok{color:#0b6b3a;font-weight:600}.no{color:#9a3b12}
+.cover{justify-content:center;padding:0 6mm}
+.cover .sub{font-size:12.5pt;color:#3c444e;margin:4mm 0 5mm;max-width:220mm;line-height:1.45}
+.cover .meta{font-size:10pt;color:#454d57;line-height:1.7}
+.how{display:flex;gap:8mm;margin-top:7mm;font-size:9pt;color:#363c44}
+.how div{flex:1;border-top:.6mm solid var(--ink);padding-top:2mm}
+.how b{display:block;font-size:9.6pt;color:var(--ink);margin-bottom:.6mm}
+.d3row{display:grid;grid-template-columns:1fr 66mm 66mm 66mm;gap:2.6mm;margin-bottom:2.2mm;align-items:start}
+.d3row .inf{padding-top:1mm}
+.d3row .h{font:400 14pt/1.1 Georgia,serif;margin-bottom:1.2mm}
+.chip{display:inline-block;font:600 7.6pt "Segoe UI";color:#fff;border-radius:.8mm;padding:.4mm 1.6mm;margin-bottom:1.6mm}
+.mini{display:grid;grid-template-columns:auto 1fr 1fr;gap:.4mm 3mm;font-variant-numeric:tabular-nums;font-size:8.6pt;max-width:52mm}
+.mini span:nth-child(3n+2),.mini span:nth-child(3n){text-align:right}
+.mini .hh{font-size:7.6pt;font-weight:700}
+.ca{color:var(--a)}.cb{color:var(--b)}
+.br{display:grid;grid-template-columns:10mm 1fr 12mm;align-items:center;gap:1.5mm;height:5.6mm;font-size:8pt}
+.br .t{position:relative;height:3.2mm}.br .t i{position:absolute;left:0;top:0;bottom:0;background:#9fb3c4;border-radius:0 1mm 1mm 0}
+.br.hi .t i{background:var(--acc)}.br .t s{position:absolute;top:-1mm;bottom:-1mm;border-left:.3mm dashed #6b737d}
+.br .v{text-align:right;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<div id="doc"></div>
+<script src="../rapor_v2/olcutler.js"></script>
+<script>
+{
+const IMG='../rapor_v2/img/';
+const fx=(v,d=1)=>v==null?'—':v.toFixed(d).replace('.',',');
+// Derslik 3: ham PSNR, LPIPS
+const D3=[
+ {i:'132',g:'A önde',c:'a',pa:26.40,pb:22.43,la:.401,lb:.422},{i:'004',g:'A önde',c:'a',pa:26.84,pb:24.76,la:.339,lb:.358},
+ {i:'119',g:'B önde',c:'b',pa:25.11,pb:26.86,la:.341,lb:.334},{i:'093',g:'B önde',c:'b',pa:25.72,pb:27.28,la:.309,lb:.304},
+ {i:'139',g:'Fark yok',c:'n',pa:25.12,pb:24.96,la:.372,lb:.382},{i:'094',g:'Fark yok',c:'n',pa:20.24,pb:20.07,la:.541,lb:.555},
+ {i:'061',g:'İkisi de zayıf',c:'n',pa:16.22,pb:16.25,la:.334,lb:.336},{i:'001',g:'İkisi de zayıf',c:'n',pa:16.82,pb:16.98,la:.341,lb:.340}];
+// kısa adlar ve haftalar
+const N={S1:'S1 · varsayılan',S3:'S3 · antialiased, 30k',S5:'S5 · kamera opt.',S8:'S8 · SfM: SIFT',S9:'S9 · SfM: LoMa',S10:'S10 · SfM: ALIKED',
+ D1:'D1 · LoMa, 1080p',D3:'D3 · SfM: SIFT',D4:'D4 · 1440p big',D5:'D5 · 4K big',D7:'D7 · pozlama düz.',D8:'D8 · DN-Splatter',
+ E0:'E0 · splatfacto',E0H2:'E0H2 · + pozlama düz.',E0B:'E0B · 1440p big',SP0:'SP0 · Spirula 3 M',SPB2:'B2 · Spirula 0,8 M',SPB3:'B3 · Spirula + eski SfM',T3:'T3 · 3 M Gaussian',T6:'T6 · 6 M Gaussian',U8:'U8 · VR modeli',
+ R1:'R1 · 1440p big',R2:'R2 · + pozlama düz.',R3:'R3 · Spirula 3 M',R6:'R6 · Spirula 0,4 M',a:'A · yalnız video',b:'B · video + foto'};
+const WK=c=>/^S\d/.test(c)?(['S8','S9','S10'].includes(c)?4:3):/^D/.test(c)?5:['E0','E0H2','E0B','R1','R2'].includes(c)?6:['T3','T6','a','b'].includes(c)?8:7;
+const TA=new Set(['E0','E0H2','E0B']),TB=new Set(['SPB3','T3','T6','U8']);
+const trainFrame=(set,c,f)=>set==='d4'&&((TA.has(c)&&f.endsWith('1'))||(TB.has(c)&&f.endsWith('0')));
+const met=(set,f,c)=>{if(set==='s1')return (MET.s1['frame_0'+f]||{})[c];if(set==='d3'){const x=D3.find(y=>y.i===f);return c==='a'?[x.pa,x.la]:[x.pb,x.lb]}return (MET[set]?.[f]||{})[c]};
+let pg=0;const pages=[];
+const page=(sec,html,cls='')=>{pg++;pages.push(`<section class="page ${cls}" id="p${pg}">${cls?'':`<div class="run"><span>3DGS modellerinin gelişimi · görsel karşılaştırma</span><span>${sec}</span><span>${pg}</span></div>`}${html}</section>`)};
+// T: set, kare, model; o: {crop:[x,y,z], name, right}
+function T(set,f,c,o={}){const g=c==='gt';const p=`${IMG}${set}/${f}/${c}.jpg`;const v=g?null:met(set,f,c);
+ const name=o.name||(g?'Gerçek kare':N[c]||c);
+ const right=o.right!=null?o.right:g?`kare ${parseInt(f,10)}`:v?`${fx(v[0])} dB${v[1]!=null?' · '+fx(v[1],3):''}`:'';
+ const body=o.crop?`<div class="crop"><img src="${p}" style="width:${o.crop[2]*100}%;left:${-o.crop[0]*o.crop[2]}%;top:${-o.crop[1]*o.crop[2]}%"></div>`:`<img src="${p}">`;
+ return `<figure class="${g?'gt':''}">${!g&&trainFrame(set,c,f)?'<span class="tag">eğitim karesi</span>':''}${!g&&o.wk!==false?`<span class="wkb">H${WK(c)}</span>`:''}${body}<figcaption><b>${name}</b><span>${right}</span></figcaption></figure>`}
+const grid=(n,items,st='')=>`<div class="g" style="grid-template-columns:repeat(${n},minmax(0,1fr));${st}">${items.join('')}</div>`;
+const head=(w,t)=>`<h2>${w?`<span class="wk">${w}</span>`:''}${t}</h2>`;
+const VAL='Değerler: PSNR (dB, yüksek iyi) · LPIPS (düşük iyi). Sayılar yalnız aynı karedeki modeller arasında karşılaştırılabilir.';
+
+// ===== KAPAK
+page('',`<h1>3DGS modellerinin gelişimi</h1>
+<p class="sub">Hafta 3'ten hafta 8'e kadar eğittiğimiz modeller, aynı kamera açılarından çizilip gerçek kareyle ve birbirleriyle yan yana kondu. Her görüntünün altında o karedeki ölçüm değerleri var.</p>
+<div class="meta">Sabri Duruk · Yunis Teymurlu<br>Danışman: Öğr. Gör. Koray AKİ</div>
+<div class="how">
+<div><b>Yeşil çerçeve</b>Gerçek kare. Diğer görüntüler modellerin aynı kamera pozundan çizimi; bu kareler eğitimde kullanılmadı.</div>
+<div><b>Alttaki değerler</b>PSNR (dB): gerçek kareye benzerlik, yüksek iyi. LPIPS: algısal fark, düşük iyi.</div>
+<div><b>Köşe etiketleri</b>H3–H8: modelin eğitildiği hafta. Sarı <i>eğitim karesi</i>: model o kareyi eğitimde gördü, değeri olduğundan iyi görünür.</div>
+</div>`,'cover');
+
+// ===== MODELLER
+const MR=[
+ [3,'S3','sınıf-01','splatfacto, antialiased çizim, 30k adım','Haftanın en iyisi'],
+ [4,'S9','sınıf-01','SfM\'de LoMa + sıralı eşleştirme','Seçildi: aynı kalite, 19 kat hızlı'],
+ [5,'D4','Derslik 4, 1. çekim','1000 kare, 1440p, splatfacto-big','En keskin'],
+ [5,'D7','Derslik 4, 1. çekim','Pozlama düzeltmesi (H2)','Beyaz duvar temiz'],
+ [6,'E0','Derslik 4, 2. çekim','0,5× lensle yeniden çekim, 1500 kare','Yeni taban'],
+ [6,'E0H2','Derslik 4, 2. çekim','E0 + pozlama düzeltmesi','İlk Unity modeli'],
+ [7,'SP0','Derslik 4, 2. çekim','Spirula\'ya geçiş, 3 M Gaussian','Net, ama kürsü bozuk'],
+ [7,'SPB2','Derslik 4, 2. çekim','Spirula, 0,8 M Gaussian + derinlik/normal','VR\'da hızlı, kürsü bozuk'],
+ [7,'SPB3','Derslik 4, 2. çekim','B2 ayarları + eski kareler ve SfM','Kürsü düzeldi; başvuru modeli'],
+ [7,'U8','Derslik 4 + koridor','B3 kırpılıp koridorla birleştirildi','VR\'daki model, 79 FPS'],
+ [8,'T3','Derslik 4, 2. çekim','B3 ayarları, 3 M Gaussian','B3 düzeyinde, 3,75 kat ağır'],
+ [8,'a','Derslik 3','Yeni 4K çekim, yalnız video','Derslik 3\'ün en iyisi'],
+ [8,'b','Derslik 3','A + 153 fotoğraf','A\'yı geçmedi']];
+const own={S3:[30.36,null],S9:[28.32,null],D4:[29.96,.185],D7:[28.46,.207],E0:[26.81,.304],E0H2:[26.74,.303],SP0:[24.03,.303],SPB2:[24.07,.314],SPB3:[26.86,.306],U8:[25.66,.311],T3:[26.93,.295],a:[23.09,.368],b:[22.86,.374]};
+const GS={S3:.56,S9:.58,D4:1.11,D7:.41,E0:.41,E0H2:.39,SP0:2.99,SPB2:.80,SPB3:.80,U8:.91,T3:3.00,a:'≤6',b:'≤6'};
+page('Modeller',`${head('','Karşılaştırılan modeller')}
+<p class="lead">Her haftanın öne çıkan modelleri. Değerler modelin kendi test karelerinin ortalaması; yalnız aynı sahnenin modelleri birbiriyle karşılaştırılabilir.</p>
+<table><thead><tr><th style="width:12mm">Hafta</th><th style="width:16mm">Kod</th><th style="width:38mm">Sahne</th><th>Ne değişti?</th><th>Durum</th><th class="n">PSNR (dB)</th><th class="n">LPIPS</th><th class="n">Gaussian (M)</th></tr></thead><tbody>
+${MR.map(([w,c,s,d,r])=>`<tr class="${['SPB3','a'].includes(c)?'best':''}"><td class="k">${w}</td><td class="k">${(N[c]||c).split(' · ')[0]}</td><td>${s}</td><td>${d}</td><td>${r}</td><td class="n">${fx(own[c][0],2)}</td><td class="n">${own[c][1]==null?'—':fx(own[c][1],3)}</td><td class="n">${typeof GS[c]==='number'?fx(GS[c],2):GS[c]}</td></tr>`).join('')}
+</tbody></table>
+${`<p class="note">Hafta 3–4 sınıf-01'de, hafta 5 Derslik 4'ün ilk çekiminde, hafta 6–8 Derslik 4'ün ikinci çekiminde yapıldı. Derslik 3 değerleri ham PSNR (renk düzeltmesiz); diğerleri renk düzeltmeli.</p>`}`);
+
+// ===== HAFTA 3–4
+page('Hafta 3–4',`${head('Hafta 3–4','Sınıf-01: eğitim ayarları ve SfM yöntemleri')}
+<p class="lead">İki farklı açı, aynı kareler. Üstte eğitim ayarları (hafta 3), altta SfM yöntemleri (hafta 4).</p>
+${grid(4,['gt','S1','S3','S5'].map(c=>T('s1','0040',c)))}
+<div style="height:2mm"></div>
+${grid(4,['gt','S8','S9','S10'].map(c=>T('s1','0180',c)))}
+<p class="note">S5'te kamera pozu optimizasyonu sahneyi kaydırıyor. ALIKED (S10) tekrar eden yüzeylerde yanlış eşleşiyor. ${VAL}</p>`);
+
+// ===== HAFTA 5
+page('Hafta 5',`${head('Hafta 5','Derslik 4, ilk çekim: çözünürlük ve iyileştirme yöntemleri')}
+<p class="lead">Kürsü ve tahta açıları. 1440p (D4) yazıyı keskinleştiriyor; pozlama düzeltmesi (D7) beyaz duvarı temizliyor; DN-Splatter (D8) bozuyor.</p>
+${grid(4,['gt','D1','D7','D8'].map(c=>T('h5','0250',c)))}
+<div style="height:2mm"></div>
+${grid(4,['gt','D1','D4','D5'].map(c=>T('h5','0370',c,{crop:[52,6,2.2]})))}
+<p class="note">Alt sıra: tahtanın yakın planı (2,2× büyütme). ${VAL}</p>`);
+
+// ===== HAFTA 5 → 8 AYNI SAHNELER
+const PR=[['Kürsü','0250','1151'],['Tahta','0370','0301'],['Salon','0610','0611'],['Kapı','0500','0551']];
+page('Hafta 5 → 8',`${head('Hafta 5 → 8','Derslik 4: dört açı, haftaların en iyi modelleri')}
+<p class="lead">Hafta 5 ayrı bir çekim olduğu için kendi gerçek karesiyle verildi. Hafta 6, 7 ve 8 modelleri birebir aynı kareden çizildi.</p>
+<div class="g" style="grid-template-columns:9mm repeat(6,minmax(0,1fr));gap:1.8mm 2.2mm;align-items:center">
+<div></div>${['Hafta 5 · gerçek','Hafta 5 · D4','Hafta 6–8 · gerçek','Hafta 6 · E0','Hafta 7 · B3','Hafta 8 · T3'].map(t=>`<div class="lbl" style="margin:0">${t}</div>`).join('')}
+${PR.map(([ad,h,d])=>`<div style="font:400 11pt Georgia,serif;color:var(--acc);writing-mode:vertical-rl;transform:rotate(180deg);text-align:center">${ad}</div>`+[T('h5',h,'gt',{name:'Gerçek'}),T('h5',h,'D4',{name:'D4',right:fx(met('h5',h,'D4')[0])+' dB',wk:false}),T('d4',d,'gt',{name:'Gerçek'}),T('d4',d,'E0',{name:'E0',right:fx(met('d4',d,'E0')[0])+' dB',wk:false}),T('d4',d,'SPB3',{name:'B3',right:fx(met('d4',d,'SPB3')[0])+' dB',wk:false}),T('d4',d,'T3',{name:'T3',right:fx(met('d4',d,'T3')[0])+' dB',wk:false})].join('')).join('')}
+</div>
+<p class="note">Hafta 5 değerleri hafta 6–8 ile karşılaştırılamaz (farklı çekim ve kamera pozları).</p>`);
+
+// ===== DERSLİK 4: DÖRT SAHNE
+const M8=['gt','E0','E0H2','E0B','SP0','SPB2','SPB3','T3'];
+const SC=[['1151','Kürsü',[27,24,2]],['0301','Tahta ve beyaz duvar',[4,8,2.1]],['0611','Salon',[36,20,2.5]],['0551','Kapı',[34,14,2.1]]];
+const CAP={'1151':'Spirula\'nın ilk modellerinde (SP0, B2) kürsünün önü dağılıyor; B3\'te bozulma kalkıyor, logo ve mikrofon keskinleşiyor.',
+ '0301':'Bütün modeller yakın (30–32 dB). B3 ve T3\'te tahtadaki lamba yansımaları kayboluyor, yazı izleri daha seçilebilir.',
+ '0611':'E0\'ın arka duvarında gri lekeler var; Spirula modellerinde (SP0, B3, T3) duvar temiz, tavan ışıkları keskin.',
+ '0551':'Bu açıda SP0 önde. B3 ve T3\'te kapı kasasının üst köşesinde koyu bir bulut, E0\'da duvarda gri lekeler var.'};
+SC.forEach(([f,ad,cr],i)=>page('Derslik 4 · '+ad,`${head('Derslik 4',`Açı ${i+1}: ${ad.toLowerCase()} (kare ${parseInt(f,10)})`)}
+<p class="lead">${CAP[f]}</p>
+${grid(4,M8.map(c=>T('d4',f,c)))}
+<div class="lbl">Yakın plan · aynı bölge, ${fx(cr[2],1)}× büyütme</div>
+${grid(4,['gt','E0','SP0','SPB3'].map(c=>T('d4',f,c,{crop:cr})))}
+<p class="note">${VAL}</p>`));
+
+// ===== KORİDOR + VR
+const FPS={U3:16.5,U5:49.4,U7:80.2,U8:79.1};const GU={U3:4.46,U5:.87,U7:.91,U8:.91};
+const NU={U3:'U3 · Spirula 3 M',U5:'U5 · budanmış',U7:'U7 · B2K',U8:'U8 · B3K (son)'};
+page('Koridor ve VR',`${head('Hafta 6–7','Koridor ve VR\'daki birleşik model')}
+<div class="lbl" style="margin-top:0">Koridor · asansörler (kare 10)</div>
+${grid(4,['gt','R1','R3','R6'].map(c=>T('kor','0010',c)))}
+<div class="lbl" style="margin-top:3mm">Birleşik VR modeli · Unity'de aynı bakış açısı (gerçek kare yok) · Gaussian sayısı ve kare hızı (MacBook Air M2)</div>
+${grid(4,['U3','U5','U7','U8'].map(c=>`<figure><span class="wkb">H7</span><img src="${IMG}uni/kursu_karsi/${c}.jpg"><figcaption><b>${NU[c]}</b><span>${fx(GU[c],2)} M · ${fx(FPS[c])} FPS</span></figcaption></figure>`))}
+<p class="note">Koridorda Spirula modelleri bu karede R1'in gerisinde. VR modeli 4,46 M Gaussian'dan 0,91 M'ye inerek 16,5 FPS'ten 79 FPS'e çıktı; U8'de kürsü de temiz. VR için alt sınır 72 FPS.</p>`);
+
+// ===== DERSLİK 3
+function d3row(f){const cl=f.c==='a'?'var(--a)':f.c==='b'?'var(--b)':'#6b737d';
+ return `<div class="d3row"><div class="inf"><div class="h">Kare ${parseInt(f.i,10)}</div><span class="chip" style="background:${cl}">${f.g}</span>
+<div class="mini"><span class="hh"></span><span class="hh ca">A</span><span class="hh cb">B</span>
+<span>PSNR</span><span${f.pa>=f.pb?' style="font-weight:700"':''}>${fx(f.pa,2)}</span><span${f.pb>f.pa?' style="font-weight:700"':''}>${fx(f.pb,2)}</span>
+<span>LPIPS</span><span${f.la<=f.lb?' style="font-weight:700"':''}>${fx(f.la,3)}</span><span${f.lb<f.la?' style="font-weight:700"':''}>${fx(f.lb,3)}</span></div></div>
+${T('d3',f.i,'gt')}${T('d3',f.i,'a',{wk:false})}${T('d3',f.i,'b',{wk:false})}</div>`}
+page('Derslik 3',`${head('Hafta 8','Derslik 3: yalnız video (A) ve video + fotoğraf (B)')}
+<p class="lead">Aynı veri, aynı eğitim; tek fark B'ye eklenen 153 fotoğraf. 150 test karesinin ortalaması: <b class="ca">A 23,09 dB · 0,368</b>, <b class="cb">B 22,86 dB · 0,374</b>. Fotoğraflar kazanç getirmedi.</p>
+${D3.slice(0,4).map(d3row).join('')}`);
+page('Derslik 3',`${head('Hafta 8','Derslik 3: farkın olmadığı ve iki modelin de zayıf kaldığı açılar')}
+${D3.slice(4).map(d3row).join('')}
+<p class="note">Derslik 3 değerleri ham PSNR. 61 ve 1. karelerde geometri doğru; düşük değer gerçek kareyle çizim arasındaki parlaklık ve renk farkından.</p>`);
+
+document.getElementById('doc').innerHTML=pages.join('');
+const m=location.hash.match(/^#p(\d+)$/);if(m){document.body.classList.add('one');document.querySelectorAll('.page').forEach(e=>{if(e.id!=='p'+m[1])e.style.display='none'})}
+}
+</script>
+</body>
+</html>

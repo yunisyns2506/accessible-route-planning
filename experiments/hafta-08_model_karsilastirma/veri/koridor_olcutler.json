@@ -1,0 +1,182 @@
+{
+ "R1": {
+  "ad": "Hafta 6 koridor 1440p big",
+  "gaussian": 1254618,
+  "kareler": {
+   "0010": {
+    "psnr": 29.66,
+    "psnr_rd": 30.08,
+    "ssim": 0.8466,
+    "lpips": 0.408
+   },
+   "0060": {
+    "psnr": 29.08,
+    "psnr_rd": 29.14,
+    "ssim": 0.8811,
+    "lpips": 0.2674
+   },
+   "0130": {
+    "psnr": 24.87,
+    "psnr_rd": 25.12,
+    "ssim": 0.8917,
+    "lpips": 0.1651
+   },
+   "0170": {
+    "psnr": 32.94,
+    "psnr_rd": 33.53,
+    "ssim": 0.9701,
+    "lpips": 0.1203
+   }
+  }
+ },
+ "R2": {
+  "ad": "Hafta 6 koridor 1440p big + H2",
+  "gaussian": 1210630,
+  "kareler": {
+   "0010": {
+    "psnr": 20.78,
+    "psnr_rd": 28.72,
+    "ssim": 0.8325,
+    "lpips": 0.4244
+   },
+   "0060": {
+    "psnr": 23.41,
+    "psnr_rd": 26.33,
+    "ssim": 0.8515,
+    "lpips": 0.2776
+   },
+   "0130": {
+    "psnr": 21.51,
+    "psnr_rd": 22.85,
+    "ssim": 0.8972,
+    "lpips": 0.162
+   },
+   "0170": {
+    "psnr": 20.96,
+    "psnr_rd": 29.05,
+    "ssim": 0.9621,
+    "lpips": 0.1513
+   }
+  }
+ },
+ "R3": {
+  "ad": "Hafta 7 Spirula koridor ultra",
+  "gaussian": 2998878,
+  "kareler": {
+   "0010": {
+    "psnr": 23.14,
+    "psnr_rd": 23.38,
+    "ssim": 0.7553,
+    "lpips": 0.3644
+   },
+   "0060": {
+    "psnr": 23.54,
+    "psnr_rd": 23.76,
+    "ssim": 0.7627,
+    "lpips": 0.2435
+   },
+   "0130": {
+    "psnr": 25.08,
+    "psnr_rd": 25.92,
+    "ssim": 0.8886,
+    "lpips": 0.1052
+   },
+   "0170": {
+    "psnr": 27.12,
+    "psnr_rd": 28.48,
+    "ssim": 0.9556,
+    "lpips": 0.1144
+   }
+  }
+ },
+ "R4": {
+  "ad": "Hafta 7 koridor Y1",
+  "gaussian": 599997,
+  "kareler": {
+   "0010": {
+    "psnr": 23.17,
+    "psnr_rd": 23.69,
+    "ssim": 0.7754,
+    "lpips": 0.4337
+   },
+   "0060": {
+    "psnr": 24.23,
+    "psnr_rd": 24.3,
+    "ssim": 0.8007,
+    "lpips": 0.2937
+   },
+   "0130": {
+    "psnr": 23.0,
+    "psnr_rd": 24.69,
+    "ssim": 0.8498,
+    "lpips": 0.139
+   },
+   "0170": {
+    "psnr": 25.94,
+    "psnr_rd": 26.92,
+    "ssim": 0.946,
+    "lpips": 0.1267
+   }
+  }
+ },
+ "R5": {
+  "ad": "Hafta 7 koridor B1",
+  "gaussian": 399968,
+  "kareler": {
+   "0010": {
+    "psnr": 24.21,
+    "psnr_rd": 24.99,
+    "ssim": 0.7901,
+    "lpips": 0.4344
+   },
+   "0060": {
+    "psnr": 23.94,
+    "psnr_rd": 24.3,
+    "ssim": 0.8026,
+    "lpips": 0.2895
+   },
+   "0130": {
+    "psnr": 25.25,
+    "psnr_rd": 25.9,
+    "ssim": 0.8833,
+    "lpips": 0.122
+   },
+   "0170": {
+    "psnr": 27.85,
+    "psnr_rd": 28.67,
+    "ssim": 0.9547,
+    "lpips": 0.118
+   }
+  }
+ },
+ "R6": {
+  "ad": "Hafta 7 koridor B2 (B3K içinde)",
+  "gaussian": 399982,
+  "kareler": {
+   "0010": {
+    "psnr": 22.74,
+    "psnr_rd": 23.15,
+    "ssim": 0.776,
+    "lpips": 0.4633
+   },
+   "0060": {
+    "psnr": 22.71,
+    "psnr_rd": 23.07,
+    "ssim": 0.78,
+    "lpips": 0.3102
+   },
+   "0130": {
+    "psnr": 24.25,
+    "psnr_rd": 25.21,
+    "ssim": 0.8779,
+    "lpips": 0.1432
+   },
+   "0170": {
+    "psnr": 25.05,
+    "psnr_rd": 27.45,
+    "ssim": 0.9496,
+    "lpips": 0.1253
+   }
+  }
+ }
+}
