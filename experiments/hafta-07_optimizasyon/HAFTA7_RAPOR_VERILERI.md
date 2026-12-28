@@ -1,6 +1,6 @@
 # Hafta 7 (11–18 Kasım 2026): 3D model netliği, Spirula'ya geçiş ve FPS optimizasyonu — rapor verileri
 
-Bu dosya haftalık rapor için **ham kaynak**tır: yapılan her iş, nasıl yapıldığı, sayılar, karşılaşılan sorunlar ve dosyaların yerleri. Rota planlama kısmı bu dosyada yok; diğer arkadaş ekleyecek.
+Bu dosya haftalık rapor için **ham kaynak**tır: yapılan her iş, nasıl yapıldığı, sayılar, karşılaşılan sorunlar ve dosyaların yerleri. Rota planlama kısmı raporun kendisindedir.
 
 **Drive ana klasörü:** [Hafta 7 Çalışmaları](https://drive.google.com/drive/folders/1rQaYCIMow3h6eOQz3Hi_sGc_zccODM_d). Bu dosyada geçen Drive yolları bu klasöre göredir.
 **Repo:** betikler `scripts/hafta07/`, sonuç dosyaları `experiments/hafta-07_optimizasyon/`.

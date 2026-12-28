@@ -1,4 +1,4 @@
-"""3DGS modellerinin gelişim raporu (hocaya, haftalık rapordan ayrı): kısa metin, büyük görseller.
+"""3DGS modellerinin gelişim raporu: kısa metin, büyük görseller.
 Veri: ../veri/*_olcutler.json; ayarlar scripts/hafta08/karsilastirma/modeller.py; görseller gorseller/.
 Kullanım: python rapor_gelisim.py   (çıktı: ../Gelisim_Raporu.pdf)
 """
