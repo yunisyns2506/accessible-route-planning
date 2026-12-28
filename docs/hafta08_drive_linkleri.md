@@ -28,7 +28,7 @@ Büyük dosyalar (3DGS eğitim çıktıları, Unity modelleri, Colab günlükler
 
 `_unity` dosyaları metre ölçekli, y yukarı, Unity'nin sol el sistemi için z ekseni çevrilmiş.
 
-## Derslik 3 modelleri (COLMAP `sparse/0` çerçevesinde, `paylasim_rota/ply/`)
+## Derslik 3 modelleri (ham COLMAP çerçevesinde, `paylasim_rota/ply/`)
 
 | Dosya | Açıklama | Gaussian | Boyut | Bağlantı |
 |---|---|---:|---:|---|
@@ -37,7 +37,7 @@ Büyük dosyalar (3DGS eğitim çıktıları, Unity modelleri, Colab günlükler
 | `sinif_b3.ply` | B ile aynı veri, 0,8 M sınırı, 80.000 adım | 799.202 | 198 MB | [İndir](https://drive.google.com/file/d/13kyF-j-7sDRs_PUl3OmMvWOeG4A9Or32/view?usp=drive_link) |
 | `koridor.ply` | 450 kare, 0,4 M sınırı, 80.000 adım | 399.914 | 99 MB | [İndir](https://drive.google.com/file/d/1v2gmA25863hWoWHF_nFnJTKIRaAn6ldB/view?usp=drive_link) |
 
-`sinif_B`, `sinif_b3` ve `koridor` aynı COLMAP `sparse/0` koordinat sisteminde; `sinif_A` fotoğrafsız ayrı bir SfM ile eğitildi, aynı çerçevede olduğu doğrulanmadı.
+Her model kendi COLMAP `sparse/0` çerçevesinde: `sinif_B` ile `sinif_b3` aynı SfM'i paylaşır, `sinif_A` fotoğrafsız ayrı bir SfM ile, `koridor` kendi SfM'i ile eğitildi; ortak bir çerçevede değiller. Bu çerçeveler yerçekimine hizalı olmadığından görüntüleyicide eğik durur; yalnız görüntüleme için `scripts/hafta08/zemine_oturt.py` ile zemine oturtulabilir (ölçümler ham dosyalardan alınır).
 
 GitHub'daki karşılıkları:
 - Betikler: `scripts/hafta08/`

@@ -9,6 +9,68 @@ simülasyon sistemi.
 
 ---
 
+## Hafta 11 Raporu — Bütün katın 3B modeli, VR hızlandırması ve erişilebilir rota
+
+**PDF:** [`docs/raporlar/Hafta11_Raporu.pdf`](docs/raporlar/Hafta11_Raporu.pdf)
+
+Katın üç dersliği, dört koridoru ve orta halkası tek bir 3DGS modelinde toplandı, VR için hızlandırıldı ve üzerine erişilebilir rota sistemi kuruldu.
+
+![Bütün katın 3B modeli, üstten](docs/figures/hafta-11/kat_ustten.jpg)
+
+| Konu | Sonuç |
+| :--- | :--- |
+| Çekim | Ana çekim 8 klip (33,6 dk), ek çekim 2 klip (7,8 dk); iPhone 11, 0,5× lens, sabit pozlama |
+| Hizalama | Ortak 3B noktalardan benzerlik dönüşümü (Umeyama + RANSAC); komşu bölgeye ortanca hata 1,8–4,3 cm |
+| Ortak eğitim | Halka ve koridorlar tek modelde; 4633 kare, 7 M nokta, PSNR 23,33 dB (renk düzeltmeli 25,33) |
+| Son model | 10.372.317 Gaussian; VR sürümü 9.306.847 |
+| VR hızı | RTX 2060, iki göz, gözlüksüz ölçüm: 16–17 FPS → kat turunda ortalama 88 FPS (ölçek 0,85) |
+| Ölçü doğrulama | Şerit metreyle 19 ölçüde ortalama hata 1,9 cm, en büyük 4,2 cm |
+| Rota | Tekerlekli sandalye ve yürüyen kullanıcı için ayrı hesap; ortalama 28 ms, sesli yol tarifi |
+| Açık | Gözlük takılıyken deneme ve FPS ölçümü |
+
+**Kod (GitHub)**
+
+| İçerik | Yer |
+| :--- | :--- |
+| Video döküm, kare seçimi, insanlı karelerin ayıklanması | [`scripts/hafta11/cekim/`](scripts/hafta11/cekim/) |
+| Bölge eğitimleri ve ortak eğitim (Colab) | [`scripts/hafta11/egitim/`](scripts/hafta11/egitim/) |
+| Hizalama, ortak SfM, ek çekimin eklenmesi, kayan kareler, duvar ve kapı onarımı | [`scripts/hafta11/birlestirme/`](scripts/hafta11/birlestirme/) |
+| Unity için hızlandırma, FPS ölçümü, kurulum | [`scripts/hafta11/vr/`](scripts/hafta11/vr/) · [`KURULUM.md`](scripts/hafta11/vr/KURULUM.md) |
+
+---
+
+## Hafta 10 — LoopMap ile tek seferde birleştirme denemesi
+
+Derslik 3, Derslik 4 ve koridorların kamera konumları COLMAP yerine LoopMap ile birlikte bulunmaya çalışıldı. LoopMap birbirine benzeyen iki dersliği karıştırdı ve üst üste koydu (yaklaşık 20 m, 74° hata). Koridorlar 5–7 cm içinde tutarlıydı. Parçalı deneme de sonucu değiştirmedi. Bu yüzden Hafta 11'de LoMa + COLMAP ile devam edildi.
+
+| İçerik | Yer |
+| :--- | :--- |
+| LoopMap hattı ve Colab defteri | [`scripts/hafta10/`](scripts/hafta10/) |
+| Örnek görüntüler | [`experiments/hafta-10_loopmap/`](experiments/hafta-10_loopmap/) |
+| Büyük dosyalar (Drive) | [Hafta 10 Çalışmaları](https://drive.google.com/drive/folders/1yKbQ-nSoDRAM5wZsYvKjRCzAO3rQBXop) |
+
+---
+
+## Hafta 9 Raporu — Telefon ve eğitim yöntemi karşılaştırması
+
+**PDF:** [`docs/raporlar/Hafta9_Rapor.pdf`](docs/raporlar/Hafta9_Rapor.pdf)
+
+Aynı koridor iPhone 11 ve iPhone 18 Pro ile çekildi, telefon başına 1000 kareyle üç eğitim yöntemi karşılaştırıldı.
+
+| Yöntem | iPhone 11 LPIPS | iPhone 18 LPIPS | Eğitim (L4) | Sonuç |
+| :--- | ---: | ---: | :--- | :--- |
+| Spirula 100k | 0,220 | 0,160 | 79–83 dk | En keskin; ana yöntem olarak seçildi |
+| LichtFeld 30k | 0,247 | 0,188 | 24–25 dk | Yer yer dağılıyor |
+| Faster-GS 30k | 0,285 | 0,236 | 13–14 dk | En hızlı, en bulanık |
+
+| İçerik | Yer |
+| :--- | :--- |
+| Eğitim, ölçüm ve rapor betikleri, Colab defteri | [`scripts/hafta09/`](scripts/hafta09/) |
+| Ölçüm sonuçları | [`experiments/hafta-09_kamera/`](experiments/hafta-09_kamera/) |
+| Büyük dosyalar (Drive) — ayrıntı: [`docs/hafta09_drive_linkleri.md`](docs/hafta09_drive_linkleri.md) | [Hafta 9 Çalışmaları](https://drive.google.com/drive/folders/1OgCkzcsv2hcupON46_s2lnP05urN3idM) |
+
+---
+
 ## Hafta 8 Raporu — Fiziksel ölçümler, otomatik kapı/geçit ölçümü ve erişilebilir rota
 
 **PDF:** [`docs/raporlar/Hafta8_Raporu.pdf`](docs/raporlar/Hafta8_Raporu.pdf)
@@ -606,7 +668,19 @@ rekonstrüksiyon.** LoMa'nın sözlük ağacı gerektiren 3 stratejisi koşulama
 ### Teslim edilen raporlar
 
 | Rapor | Dosya |
-| :
+| :--- | :--- |
+| Literatür araştırması | [`01_literatur_arastirmasi.docx`](docs/raporlar/01_literatur_arastirmasi.docx) |
+| Benzer çalışmaların karşılaştırılması | [`02_benzer_calismalarin_karsilastirilmasi.docx`](docs/raporlar/02_benzer_calismalarin_karsilastirilmasi.docx) |
+| Yazılım altyapısı ve araç seçimi | [`03_yazilim_altyapisi_ve_arac_secimi.docx`](docs/raporlar/03_yazilim_altyapisi_ve_arac_secimi.docx) |
+| Sistem tasarımı ve uygulama planı | [`04_sistem_tasarimi_ve_uygulama_plani.docx`](docs/raporlar/04_sistem_tasarimi_ve_uygulama_plani.docx) |
+| Hafta 3 | [`hafta-03_raporu.docx`](docs/raporlar/hafta-03_raporu.docx) |
+| Hafta 4 | [`hafta-04_raporu.pdf`](docs/raporlar/hafta-04_raporu.pdf) |
+| Hafta 5 | [`hafta-05_raporu.pdf`](docs/raporlar/hafta-05_raporu.pdf) |
+| Hafta 6 | [`hafta-06_raporu.pdf`](docs/raporlar/hafta-06_raporu.pdf) |
+| Hafta 7 | [`Hafta7_Rapor.pdf`](docs/raporlar/Hafta7_Rapor.pdf) |
+| Hafta 8 | [`Hafta8_Raporu.pdf`](docs/raporlar/Hafta8_Raporu.pdf) |
+| Hafta 9 | [`Hafta9_Rapor.pdf`](docs/raporlar/Hafta9_Rapor.pdf) |
+| Hafta 11 | [`Hafta11_Raporu.pdf`](docs/raporlar/Hafta11_Raporu.pdf) |
 
 ---
 

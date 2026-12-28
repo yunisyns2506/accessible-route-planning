@@ -1,0 +1,13 @@
+{
+ "beklenen_video": 4,
+ "videolar": {},
+ "kare_sn": 3.0,
+ "kare_max": 1000,
+ "egitim_kisa": 1080,
+ "sfm_kisa": 1080,
+ "cap": 3000000,
+ "adim": 100000,
+ "kayit_adim": 10000,
+ "egri": true,
+ "kapat": true
+}
