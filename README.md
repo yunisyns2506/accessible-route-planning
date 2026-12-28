@@ -37,6 +37,13 @@ Katın üç dersliği, dört koridoru ve orta halkası tek bir 3DGS modelinde to
 | Hizalama, ortak SfM, ek çekimin eklenmesi, kayan kareler, duvar ve kapı onarımı | [`scripts/hafta11/birlestirme/`](scripts/hafta11/birlestirme/) |
 | Unity için hızlandırma, FPS ölçümü, kurulum | [`scripts/hafta11/vr/`](scripts/hafta11/vr/) · [`KURULUM.md`](scripts/hafta11/vr/KURULUM.md) |
 
+**Büyük dosyalar (Drive)** — ayrıntı: [`docs/hafta11_drive_linkleri.md`](docs/hafta11_drive_linkleri.md)
+
+| Klasör | İçerik |
+| :--- | :--- |
+| [Hafta 11 Çalışmaları](https://drive.google.com/drive/folders/1Rrq4Wby6wNNlcBBDS5cHxgVNnA9KOkV7) | Bölge eğitimleri, birleşik modeller, betikler, Colab defterleri |
+| [`vr_paketi/`](https://drive.google.com/drive/folders/1i-L4Qwa0ydc6hlJ1bjznAC3FhtzPr5zz) | Unity'ye hazır son kat modeli, yürünebilir alan haritası, uyarlanmış eklenti ve kurulum notu |
+
 ---
 
 ## Hafta 10 — LoopMap ile tek seferde birleştirme denemesi
