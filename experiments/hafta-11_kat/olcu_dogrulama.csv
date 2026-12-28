@@ -1,0 +1,25 @@
+yer,nesne,serit_metre_cm,model_cm,fark_cm,rapordaki_19_olcude,not
+Derslik 4,Geniş pencere (3 adet),217.5,216.3,-1.2,evet,
+Derslik 4,Dar pencere (3 adet),115.7,115.8,+0.1,evet,
+Derslik 4,"Çift kanatlı kapı, kasa içi",152.5,149.8,-2.7,evet,
+Derslik 4,Öğretmen masası,130,127.3,-2.7,evet,
+Derslik 4,Radyatör,100,103.0,+3.0,evet,
+Derslik 4,"Askı, genişlik (2 adet)",200,202.7,+2.7,evet,
+Derslik 4,"Askı, yükseklik",34,34.2,+0.2,evet,
+Derslik 3,Geniş pencere (3 adet),217,212.8,-4.2,evet,
+Derslik 3,Dar pencere (3 adet),116,113.3,-2.7,evet,
+Derslik 3,Radyatör (2 adet),80,79.3,-0.7,evet,
+Derslik 3,Tek kanatlı kapı,92,90.2,-1.8,evet,
+Derslik 3,Öğrenci sırası (11 adet),156,153.8,-2.2,evet,
+Koridor,"Asansör 1, net açıklık",90,90.4,+0.4,evet,
+Koridor,"Asansör 2, net açıklık",90,89.9,-0.1,evet,
+Koridor,"Kız tuvaleti kapısı, net açıklık",100,100.3,+0.3,evet,
+Koridor,"Derslik 3 kapısı, sabit kanat",77.5,80.6,+3.1,evet,
+Koridor,Yangın dolabı,70,73.7,+3.7,evet,
+Koridor,Ana yol: kolon – korkuluk kolonu,213,211.3,-1.7,evet,
+Koridor,Dar geçit: yuvarlak – kare kolon,77,74.6,-2.4,evet,
+Derslik 4,"Kürsü üst levha, ön kenar",69,70.4,+1.4,hayır,Kürsü odaya göre 12 derece çapraz; rapordan sonra kendi doğrultusunda ölçüldü
+Derslik 4,Sınıfın kısa kenarı,1480,1455,-25,hayır,"Kapı duvarının sınıf yüzü onarımda bilerek içeri çekildi, modelin doğruluğunu göstermez"
+Derslik 3,Kürsü yüksekliği,45,43-45,,hayır,"Zemin yüzeyi yumuşak, kesin değer verilmedi"
+Derslik 3,"Çift kanatlı kapılar K04 ve K05, kasa içi",151.5 (aynı tip),145.0 ve 144.7,-6.5 ve -6.8,hayır,"Metreyle ayrıca ölçülmedi, ana kapıyla aynı tip sayıldı"
+Derslik 3,"2. askı, genişlik",200 (aynı tip),191.3,-8.7,hayır,"Metreyle ölçülmedi, Derslik 4 askısıyla aynı tip sayıldı"

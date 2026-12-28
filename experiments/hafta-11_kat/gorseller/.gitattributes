@@ -1,0 +1,2 @@
+# Bu klasordeki kucuk gorseller Git LFS yerine dogrudan depoda durur
+*.jpg -filter -diff -merge -text

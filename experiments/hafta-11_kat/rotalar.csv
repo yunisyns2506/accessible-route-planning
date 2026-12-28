@@ -1,0 +1,129 @@
+baslangic,hedef,yontem,bulundu,uzunluk_m,en_dar_cm,gecilen_kapi,neden_ihlal
+ASANSOR,D1,en kısa yol (karşılaştırma),evet,68.93,55,K_D1,dar geçit ~85 cm; dar geçit ~75 cm; dar geçit ~80 cm; Derslik 1 kapısı 74 cm
+ASANSOR,D1,yürüyen,evet,69.97,70,K_D1,
+ASANSOR,D1,tekerlekli sandalye (70 cm),evet,72.69,140,K_D1,
+ASANSOR,D1,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 1 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+ASANSOR,D2,en kısa yol (karşılaştırma),evet,38.08,195,,
+ASANSOR,D2,yürüyen,evet,38.38,195,,
+ASANSOR,D2,tekerlekli sandalye (70 cm),evet,38.90,195,,
+ASANSOR,D2,"tekerlekli sandalye (90 cm, TS 9111)",evet,38.87,195,,
+ASANSOR,D3,en kısa yol (karşılaştırma),evet,29.64,75,K_D3,dar geçit ~75 cm; Derslik 3 kapısı 74 cm
+ASANSOR,D3,yürüyen,evet,29.90,75,K_D3,
+ASANSOR,D3,tekerlekli sandalye (70 cm),evet,31.80,125,K_D3,
+ASANSOR,D3,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 3 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+ASANSOR,D4,en kısa yol (karşılaştırma),evet,31.80,150,K_D4,Derslik 4 kapısı 74.5 cm
+ASANSOR,D4,yürüyen,evet,32.12,145,K_D4,
+ASANSOR,D4,tekerlekli sandalye (70 cm),evet,32.86,140,K_D4,
+ASANSOR,D4,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 4 kapısı 74.5 cm, gereken 90 cm. İkinci kanat açılırsa 152.5 cm"
+ASANSOR,WC,en kısa yol (karşılaştırma),evet,6.03,235,,
+ASANSOR,WC,yürüyen,evet,6.12,240,,
+ASANSOR,WC,tekerlekli sandalye (70 cm),evet,31.86,195,,
+ASANSOR,WC,"tekerlekli sandalye (90 cm, TS 9111)",evet,31.86,195,,
+ASANSOR,UST_KAT,en kısa yol (karşılaştırma),evet,0.00,0,,
+ASANSOR,UST_KAT,yürüyen,evet,0.00,0,,
+ASANSOR,UST_KAT,tekerlekli sandalye (70 cm),evet,0.00,0,,
+ASANSOR,UST_KAT,"tekerlekli sandalye (90 cm, TS 9111)",evet,0.00,0,,
+ASANSOR,KURSU3,en kısa yol (karşılaştırma),evet,33.27,75,K_D3,dar geçit ~75 cm; Derslik 3 kapısı 74 cm; basamak/platform
+ASANSOR,KURSU3,yürüyen,evet,33.21,75,K_D3,
+ASANSOR,KURSU3,tekerlekli sandalye (70 cm),hayır,,,K_D3,"Kürsü platformu 45 cm yüksek, 3 basamak var, rampa yok"
+ASANSOR,KURSU3,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 3 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+ASANSOR,KURSU4,en kısa yol (karşılaştırma),evet,35.22,210,K_D4,Derslik 4 kapısı 74.5 cm; basamak/platform
+ASANSOR,KURSU4,yürüyen,evet,35.81,190,K_D4,
+ASANSOR,KURSU4,tekerlekli sandalye (70 cm),hayır,,,K_D4,"Kürsü platformu 45 cm yüksek, 3 basamak var, rampa yok"
+ASANSOR,KURSU4,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 4 kapısı 74.5 cm, gereken 90 cm. İkinci kanat açılırsa 152.5 cm"
+D1,D2,en kısa yol (karşılaştırma),evet,53.71,65,K_D1,Derslik 1 kapısı 74 cm; dar geçit ~85 cm; dar geçit ~85 cm
+D1,D2,yürüyen,evet,54.16,75,K_D1,
+D1,D2,tekerlekli sandalye (70 cm),evet,56.59,135,K_D1,
+D1,D2,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 1 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D1,D3,en kısa yol (karşılaştırma),evet,98.14,65,K_D1 K_D3,Derslik 1 kapısı 74 cm; dar geçit ~85 cm; Derslik 3 kapısı 74 cm
+D1,D3,yürüyen,evet,98.94,75,K_D1 K_D3,
+D1,D3,tekerlekli sandalye (70 cm),evet,104.27,125,K_D1 K_D3,
+D1,D3,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 1 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D1,D4,en kısa yol (karşılaştırma),evet,74.38,140,K_D1 K_D4,Derslik 1 kapısı 74 cm; Derslik 4 kapısı 74.5 cm
+D1,D4,yürüyen,evet,74.94,145,K_D1 K_D4,
+D1,D4,tekerlekli sandalye (70 cm),evet,76.66,135,K_D1 K_D4,
+D1,D4,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 1 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D1,ASANSOR,en kısa yol (karşılaştırma),evet,68.90,65,K_D1,Derslik 1 kapısı 74 cm; dar geçit ~85 cm
+D1,ASANSOR,yürüyen,evet,69.64,75,K_D1,
+D1,ASANSOR,tekerlekli sandalye (70 cm),evet,72.60,135,K_D1,
+D1,ASANSOR,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 1 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D1,WC,en kısa yol (karşılaştırma),evet,13.81,165,K_D1,Derslik 1 kapısı 74 cm
+D1,WC,yürüyen,evet,14.05,180,K_D1,
+D1,WC,tekerlekli sandalye (70 cm),evet,31.79,135,K_D1,
+D1,WC,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 1 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D1,UST_KAT,en kısa yol (karşılaştırma),evet,42.01,65,K_D1,Derslik 1 kapısı 74 cm; dar geçit ~85 cm; dar geçit ~85 cm; dar geçit ~85 cm
+D1,UST_KAT,yürüyen,evet,42.14,75,K_D1,
+D1,UST_KAT,tekerlekli sandalye (70 cm),evet,72.60,135,K_D1,
+D1,UST_KAT,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 1 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D1,KURSU3,en kısa yol (karşılaştırma),evet,101.89,65,K_D1 K_D3,Derslik 1 kapısı 74 cm; dar geçit ~85 cm; Derslik 3 kapısı 74 cm; basamak/platform
+D1,KURSU3,yürüyen,evet,102.63,75,K_D1 K_D3,
+D1,KURSU3,tekerlekli sandalye (70 cm),hayır,,,K_D1 K_D3,"Kürsü platformu 45 cm yüksek, 3 basamak var, rampa yok"
+D1,KURSU3,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 1 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D1,KURSU4,en kısa yol (karşılaştırma),evet,77.82,165,K_D1 K_D4,Derslik 1 kapısı 74 cm; Derslik 4 kapısı 74.5 cm; basamak/platform
+D1,KURSU4,yürüyen,evet,78.63,180,K_D1 K_D4,
+D1,KURSU4,tekerlekli sandalye (70 cm),hayır,,,K_D1 K_D4,"Kürsü platformu 45 cm yüksek, 3 basamak var, rampa yok"
+D1,KURSU4,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 1 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D3,D1,en kısa yol (karşılaştırma),evet,98.64,75,K_D3 K_D1,Derslik 3 kapısı 74 cm; dar geçit ~80 cm; dar geçit ~75 cm; Derslik 1 kapısı 74 cm
+D3,D1,yürüyen,evet,99.26,70,K_D3 K_D1,
+D3,D1,tekerlekli sandalye (70 cm),evet,104.10,130,K_D3 K_D1,
+D3,D1,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 3 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D3,D2,en kısa yol (karşılaştırma),evet,67.33,75,K_D3,Derslik 3 kapısı 74 cm; dar geçit ~80 cm
+D3,D2,yürüyen,evet,67.60,75,K_D3,
+D3,D2,tekerlekli sandalye (70 cm),evet,70.41,130,K_D3,
+D3,D2,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 3 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D3,D4,en kısa yol (karşılaştırma),evet,60.63,55,K_D3 K_D4,Derslik 3 kapısı 74 cm; dar geçit ~75 cm; dar geçit ~85 cm; dar geçit ~55 cm; Derslik 4 kapısı 74.5 cm
+D3,D4,yürüyen,evet,61.40,75,K_D3 K_D4,
+D3,D4,tekerlekli sandalye (70 cm),evet,64.49,130,K_D3 K_D4,
+D3,D4,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 3 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D3,ASANSOR,en kısa yol (karşılaştırma),evet,27.20,75,K_D3,Derslik 3 kapısı 74 cm; dar geçit ~75 cm
+D3,ASANSOR,yürüyen,evet,27.25,75,K_D3,
+D3,ASANSOR,tekerlekli sandalye (70 cm),evet,29.58,130,K_D3,
+D3,ASANSOR,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 3 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D3,WC,en kısa yol (karşılaştırma),evet,14.09,160,K_D3,Derslik 3 kapısı 74 cm
+D3,WC,yürüyen,evet,14.08,145,K_D3,
+D3,WC,tekerlekli sandalye (70 cm),evet,63.34,130,K_D3,
+D3,WC,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 3 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D3,UST_KAT,en kısa yol (karşılaştırma),evet,27.20,75,K_D3,Derslik 3 kapısı 74 cm; dar geçit ~75 cm
+D3,UST_KAT,yürüyen,evet,27.25,75,K_D3,
+D3,UST_KAT,tekerlekli sandalye (70 cm),evet,29.58,130,K_D3,
+D3,UST_KAT,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 3 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D3,KURSU3,en kısa yol (karşılaştırma),evet,9.91,240,,basamak/platform
+D3,KURSU3,yürüyen,evet,10.12,240,,
+D3,KURSU3,tekerlekli sandalye (70 cm),hayır,,,,"Kürsü platformu 45 cm yüksek, 3 basamak var, rampa yok"
+D3,KURSU3,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Kürsü platformu 45 cm yüksek, 3 basamak var, rampa yok"
+D3,KURSU4,en kısa yol (karşılaştırma),evet,64.10,55,K_D3 K_D4,Derslik 3 kapısı 74 cm; dar geçit ~75 cm; dar geçit ~85 cm; dar geçit ~55 cm; Derslik 4 kapısı 74.5 cm; basamak/platform
+D3,KURSU4,yürüyen,evet,64.95,75,K_D3 K_D4,
+D3,KURSU4,tekerlekli sandalye (70 cm),hayır,,,K_D3 K_D4,"Kürsü platformu 45 cm yüksek, 3 basamak var, rampa yok"
+D3,KURSU4,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 3 kapısı 74 cm, gereken 90 cm. İkinci kanat açılırsa 151.5 cm"
+D4,D1,en kısa yol (karşılaştırma),evet,74.20,155,K_D4 K_D1,Derslik 4 kapısı 74.5 cm; Derslik 1 kapısı 74 cm
+D4,D1,yürüyen,evet,74.64,165,K_D4 K_D1,
+D4,D1,tekerlekli sandalye (70 cm),evet,76.29,140,K_D4 K_D1,
+D4,D1,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 4 kapısı 74.5 cm, gereken 90 cm. İkinci kanat açılırsa 152.5 cm"
+D4,D2,en kısa yol (karşılaştırma),evet,48.89,155,K_D4,Derslik 4 kapısı 74.5 cm
+D4,D2,yürüyen,evet,49.16,195,K_D4,
+D4,D2,tekerlekli sandalye (70 cm),evet,50.03,145,K_D4,
+D4,D2,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 4 kapısı 74.5 cm, gereken 90 cm. İkinci kanat açılırsa 152.5 cm"
+D4,D3,en kısa yol (karşılaştırma),evet,60.76,55,K_D4 K_D3,Derslik 4 kapısı 74.5 cm; dar geçit ~75 cm; dar geçit ~55 cm; dar geçit ~85 cm; dar geçit ~85 cm; Derslik 3 kapısı 74 cm
+D4,D3,yürüyen,evet,61.60,85,K_D4 K_D3,
+D4,D3,tekerlekli sandalye (70 cm),evet,64.29,125,K_D4 K_D3,
+D4,D3,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 4 kapısı 74.5 cm, gereken 90 cm. İkinci kanat açılırsa 152.5 cm"
+D4,ASANSOR,en kısa yol (karşılaştırma),evet,31.72,155,K_D4,Derslik 4 kapısı 74.5 cm
+D4,ASANSOR,yürüyen,evet,32.03,215,K_D4,
+D4,ASANSOR,tekerlekli sandalye (70 cm),evet,32.81,145,K_D4,
+D4,ASANSOR,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 4 kapısı 74.5 cm, gereken 90 cm. İkinci kanat açılırsa 152.5 cm"
+D4,WC,en kısa yol (karşılaştırma),evet,14.45,155,K_D4,Derslik 4 kapısı 74.5 cm
+D4,WC,yürüyen,evet,14.60,245,K_D4,
+D4,WC,tekerlekli sandalye (70 cm),evet,42.58,145,K_D4,
+D4,WC,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 4 kapısı 74.5 cm, gereken 90 cm. İkinci kanat açılırsa 152.5 cm"
+D4,UST_KAT,en kısa yol (karşılaştırma),evet,31.72,155,K_D4,Derslik 4 kapısı 74.5 cm
+D4,UST_KAT,yürüyen,evet,32.03,215,K_D4,
+D4,UST_KAT,tekerlekli sandalye (70 cm),evet,32.81,145,K_D4,
+D4,UST_KAT,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 4 kapısı 74.5 cm, gereken 90 cm. İkinci kanat açılırsa 152.5 cm"
+D4,KURSU3,en kısa yol (karşılaştırma),evet,64.46,55,K_D4 K_D3,Derslik 4 kapısı 74.5 cm; dar geçit ~80 cm; dar geçit ~55 cm; dar geçit ~85 cm; dar geçit ~75 cm; Derslik 3 kapısı 74 cm; basamak/platform
+D4,KURSU3,yürüyen,evet,65.25,80,K_D4 K_D3,
+D4,KURSU3,tekerlekli sandalye (70 cm),hayır,,,K_D4 K_D3,"Kürsü platformu 45 cm yüksek, 3 basamak var, rampa yok"
+D4,KURSU3,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Derslik 4 kapısı 74.5 cm, gereken 90 cm. İkinci kanat açılırsa 152.5 cm"
+D4,KURSU4,en kısa yol (karşılaştırma),evet,10.88,230,,basamak/platform
+D4,KURSU4,yürüyen,evet,11.18,240,,
+D4,KURSU4,tekerlekli sandalye (70 cm),hayır,,,,"Kürsü platformu 45 cm yüksek, 3 basamak var, rampa yok"
+D4,KURSU4,"tekerlekli sandalye (90 cm, TS 9111)",hayır,,,,"Kürsü platformu 45 cm yüksek, 3 basamak var, rampa yok"

@@ -36,6 +36,8 @@ Katın üç dersliği, dört koridoru ve orta halkası tek bir 3DGS modelinde to
 | Bölge eğitimleri ve ortak eğitim (Colab) | [`scripts/hafta11/egitim/`](scripts/hafta11/egitim/) |
 | Hizalama, ortak SfM, ek çekimin eklenmesi, kayan kareler, duvar ve kapı onarımı | [`scripts/hafta11/birlestirme/`](scripts/hafta11/birlestirme/) |
 | Unity için hızlandırma, FPS ölçümü, kurulum | [`scripts/hafta11/vr/`](scripts/hafta11/vr/) · [`KURULUM.md`](scripts/hafta11/vr/KURULUM.md) |
+| Erişilebilirlik haritası, sesli yol tarifi, rota denetimi, ölçü doğrulama | [`scripts/hafta11/rota/`](scripts/hafta11/rota/) · sonuçlar: [`experiments/hafta-11_kat/`](experiments/hafta-11_kat/) |
+| Unity projesi: rota hesabı, gözlük menüsü, sesli tarif, sahne ve ayarlar | [`scripts/hafta11/unity/`](scripts/hafta11/unity/) · [`KURULUM.md`](scripts/hafta11/unity/KURULUM.md) |
 
 **Büyük dosyalar (Drive)** — ayrıntı: [`docs/hafta11_drive_linkleri.md`](docs/hafta11_drive_linkleri.md)
 

@@ -1,0 +1,22 @@
+# Kökteki .gitignore yalnız kök dizindeki Unity klasörlerini yakalıyor; bu proje alt klasörde
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+*.log
+
+# Drive'dan ve scripts/hafta11/vr/ altından kopyalanan dosyalar
+Assets/StreamingAssets/
+Assets/StreamingAssets.meta
+Assets/VRKat.cs
+
+# Çalışırken oluşan çıktılar
+Goruntuler/
+Olcum/
+KatRota_rapor.txt
+KatRota_vr.txt

@@ -1,0 +1,450 @@
+{
+ "surum": "2026-12-28",
+ "birim": "metre, Unity x-z",
+ "hedefler": [
+  {
+   "id": "ASANSOR",
+   "ad": "Asansör",
+   "tur": "asansor",
+   "noktalar": [
+    -18.7,
+    -6.2,
+    -18.7,
+    -8.35
+   ],
+   "yedek": [
+    -17.2,
+    -7.2
+   ],
+   "kapilar": [
+    -19.45,
+    -6.2,
+    -19.45,
+    -8.4
+   ],
+   "not": "Kapısı 90 cm, kabini 130x150 cm."
+  },
+  {
+   "id": "D1",
+   "ad": "Derslik 1",
+   "tur": "derslik",
+   "noktalar": [
+    -45.6,
+    40.5
+   ],
+   "not": ""
+  },
+  {
+   "id": "D2",
+   "ad": "Derslik 2 (kapı önü)",
+   "tur": "derslik",
+   "noktalar": [
+    -47.0,
+    5.3
+   ],
+   "kapilar": [
+    -47.0,
+    6.6
+   ],
+   "not": "İçi çekilmedi, rota kapının önünde biter."
+  },
+  {
+   "id": "D3",
+   "ad": "Derslik 3",
+   "tur": "derslik",
+   "noktalar": [
+    -8.2,
+    -26.5
+   ],
+   "not": ""
+  },
+  {
+   "id": "D4",
+   "ad": "Derslik 4",
+   "tur": "derslik",
+   "noktalar": [
+    -8.2,
+    1.5
+   ],
+   "not": ""
+  },
+  {
+   "id": "WC",
+   "ad": "En yakın tuvalet",
+   "tur": "tuvalet",
+   "noktalar": [
+    -13.13,
+    -20.3,
+    -13.28,
+    -8.45,
+    -13.46,
+    8.3,
+    -39.6,
+    5.85,
+    -39.63,
+    34.9,
+    -39.77,
+    22.45,
+    -39.3,
+    -6.25,
+    -13.62,
+    20.55
+   ],
+   "engelli": [
+    -39.6,
+    5.85,
+    -39.77,
+    22.45
+   ],
+   "kapilar": [
+    -13.13,
+    -21.04,
+    -13.28,
+    -7.7,
+    -13.46,
+    7.54,
+    -39.59,
+    6.62,
+    -39.63,
+    35.64,
+    -39.77,
+    21.69,
+    -39.29,
+    -7.0,
+    -13.62,
+    21.3
+   ],
+   "etiket": [
+    "kadın",
+    "erkek",
+    "kadın",
+    "erkek ve engelli",
+    "erkek",
+    "kadın ve engelli",
+    "kadın",
+    "erkek"
+   ],
+   "not": "Otomatik cam kapı, açıkken 100 cm (şerit metre). Tekerlekli sandalye işareti yalnız Derslik 2 bloğundaki iki kapıda var"
+  },
+  {
+   "id": "MERDIVEN",
+   "ad": "Merdiven (üst kat)",
+   "tur": "merdiven",
+   "noktalar": [
+    -34.75,
+    7.2
+   ],
+   "kapilar": [
+    -31.0,
+    7.2
+   ],
+   "not": "Tekerlekli sandalye için uygun değil, üst kata asansörle çıkılır."
+  },
+  {
+   "id": "UST_KAT",
+   "ad": "Üst kata çıkış",
+   "tur": "ustkat",
+   "noktalar": [
+    -34.75,
+    7.2,
+    -18.7,
+    -6.2,
+    -18.7,
+    -8.35
+   ],
+   "kapilar": [
+    -31.0,
+    7.2,
+    -19.45,
+    -6.2,
+    -19.45,
+    -8.4
+   ],
+   "not": "Yürüyen merdiveni de kullanır, tekerlekli sandalye asansöre gider."
+  },
+  {
+   "id": "KURSU4",
+   "ad": "Derslik 4 kürsüsü",
+   "tur": "kursu",
+   "noktalar": [
+    -10.6,
+    2.5
+   ],
+   "yedek": [
+    -9.0,
+    2.5
+   ],
+   "not": "45 cm yüksek platform, 3 basamak, rampa yok."
+  },
+  {
+   "id": "KURSU3",
+   "ad": "Derslik 3 kürsüsü",
+   "tur": "kursu",
+   "noktalar": [
+    -10.5,
+    -26.6
+   ],
+   "yedek": [
+    -8.9,
+    -26.6
+   ],
+   "not": "45 cm yüksek platform, 3 basamak (17+15+13 cm), rampa yok."
+  },
+  {
+   "id": "DINLENME",
+   "ad": "Dinlenme alanı",
+   "tur": "dinlenme",
+   "noktalar": [
+    -15.6,
+    -13.3,
+    -15.6,
+    14.6,
+    -37.6,
+    27.5,
+    -37.6,
+    -0.6
+   ],
+   "not": ""
+  }
+ ],
+ "kapilar": [
+  {
+   "id": "K_D4",
+   "modeldeKapali": true,
+   "ad": "Derslik 4 kapısı",
+   "x": -5.95,
+   "z": 7.6,
+   "ix": 0,
+   "iz": -1,
+   "genislik_cm": 74.5,
+   "cift_cm": 152.5,
+   "kaynak": "şerit metre (Hafta 6)"
+  },
+  {
+   "id": "K_D3",
+   "ad": "Derslik 3 kapısı",
+   "x": -5.62,
+   "z": -21.25,
+   "ix": 0,
+   "iz": -1,
+   "genislik_cm": 74.0,
+   "cift_cm": 151.5,
+   "kaynak": "şerit metre (Hafta 8)"
+  },
+  {
+   "id": "K_D1",
+   "ad": "Derslik 1 kapısı",
+   "x": -47.27,
+   "z": 35.5,
+   "ix": 0,
+   "iz": 1,
+   "genislik_cm": 74.0,
+   "cift_cm": 151.5,
+   "kaynak": "aynı tip kapı; metreyle ölçülmedi, modelde ~70 cm"
+  }
+ ],
+ "bolgeler": [
+  {
+   "ad": "Derslik 4",
+   "x0": -12.1,
+   "x1": 9.0,
+   "z0": -6.7,
+   "z1": 7.2
+  },
+  {
+   "ad": "Derslik 3",
+   "x0": -11.5,
+   "x1": 9.0,
+   "z0": -35.4,
+   "z1": -21.6
+  },
+  {
+   "ad": "Derslik 1",
+   "x0": -62.0,
+   "x1": -41.8,
+   "z0": 36.0,
+   "z1": 49.6
+  },
+  {
+   "ad": "Derslik 4 koridoru",
+   "x0": -16.6,
+   "x1": 16,
+   "z0": 7.6,
+   "z1": 11
+  },
+  {
+   "ad": "Derslik 3 koridoru",
+   "x0": -16.6,
+   "x1": 17,
+   "z0": -21.5,
+   "z1": -17.9
+  },
+  {
+   "ad": "Derslik 1 koridoru",
+   "x0": -69,
+   "x1": -37,
+   "z0": 32.4,
+   "z1": 36
+  },
+  {
+   "ad": "Derslik 2 koridoru",
+   "x0": -69,
+   "x1": -37,
+   "z0": 3.4,
+   "z1": 6.6
+  },
+  {
+   "ad": "kuzey köprüsü",
+   "x0": -34.2,
+   "x1": -19,
+   "z0": 32.5,
+   "z1": 36.3
+  },
+  {
+   "ad": "orta köprü (kuzey)",
+   "x0": -34.2,
+   "x1": -19,
+   "z0": 8.6,
+   "z1": 10.6
+  },
+  {
+   "ad": "orta köprü (güney)",
+   "x0": -34.2,
+   "x1": -19,
+   "z0": 3.6,
+   "z1": 5.8
+  },
+  {
+   "ad": "halkanın doğu kolu",
+   "x0": -19.2,
+   "x1": -12,
+   "z0": -21,
+   "z1": 36.3
+  },
+  {
+   "ad": "halkanın batı kolu",
+   "x0": -41.2,
+   "x1": -34,
+   "z0": -7,
+   "z1": 36.3
+  }
+ ],
+ "sari": [
+  -17.8,
+  -20.9,
+  -17.8,
+  33.7,
+  -35.1,
+  -6.6,
+  -35.1,
+  33.6,
+  -34.9,
+  4.7,
+  -17.8,
+  4.7,
+  -35.1,
+  33.6,
+  -17.8,
+  33.7,
+  -17.8,
+  9.7,
+  14.0,
+  9.7,
+  -17.8,
+  -19.17,
+  14.7,
+  -19.17,
+  -67.3,
+  4.5,
+  -35.1,
+  4.6,
+  -67.3,
+  33.5,
+  -35.1,
+  33.6,
+  14.0,
+  9.7,
+  14.0,
+  8.2,
+  14.7,
+  -19.17,
+  14.7,
+  -20.4,
+  -67.3,
+  4.5,
+  -67.3,
+  5.9,
+  -67.3,
+  33.5,
+  -67.3,
+  34.8,
+  -17.8,
+  19.1,
+  -14.0,
+  19.1,
+  -17.8,
+  -9.6,
+  -14.3,
+  -9.6,
+  -17.8,
+  -15.4,
+  -15.5,
+  -15.4,
+  -38.5,
+  29.9,
+  -35.1,
+  29.9,
+  -39.0,
+  23.7,
+  -35.1,
+  23.7,
+  -38.5,
+  0.9,
+  -35.1,
+  0.9,
+  -38.2,
+  -5.2,
+  -35.1,
+  -5.2,
+  -18.9,
+  -8.3,
+  -17.8,
+  -8.3,
+  -18.9,
+  -6.2,
+  -17.8,
+  -6.2,
+  -13.2,
+  9.7,
+  -13.2,
+  8.4,
+  -13.1,
+  -19.17,
+  -13.1,
+  -20.6,
+  -40.1,
+  4.6,
+  -40.1,
+  5.9,
+  -40.2,
+  33.6,
+  -40.2,
+  34.9,
+  -6.0,
+  9.7,
+  -6.0,
+  8.7,
+  -5.9,
+  -19.17,
+  -5.9,
+  -20.1,
+  -47.0,
+  33.6,
+  -47.0,
+  34.6,
+  -47.0,
+  4.6,
+  -47.0,
+  5.7
+ ]
+}

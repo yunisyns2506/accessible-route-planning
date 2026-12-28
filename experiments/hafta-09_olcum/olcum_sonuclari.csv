@@ -1,0 +1,21 @@
+model;no;nesne;ölçü;gerçek_cm;model_birim;ölçek_LOO_cm_birim;tahmin_cm;hata_cm;yöntem;not
+Model B (iPhone 11);1;Petek (lobi);genişlik;60;0.1709;343.4;58.7;-1.3;çok kare;
+Model B (iPhone 11);2;İlan panosu (lobi);genişlik;102;0.2959;343.4;101.6;-0.4;çok kare;çerçeve dahil
+Model B (iPhone 11);2;İlan panosu (lobi);yükseklik;85;0.2475;344.1;85.2;0.2;çok kare;çerçeve dahil
+Model B (iPhone 11);8;Kadın yüzü tablosu;genişlik;120;0.348;343.4;119.5;-0.5;çok kare;
+Model B (iPhone 11);8;Kadın yüzü tablosu;yükseklik;120;0.3494;344.1;120.2;0.2;çok kare;
+Model B (iPhone 11);9;Deniz tablosu;genişlik;100;0.2879;343.4;98.9;-1.1;çok kare;
+Model B (iPhone 11);9;Deniz tablosu;yükseklik;80;0.2403;344.1;82.7;2.7;çok kare;
+Model B (iPhone 11);10;Eski tarz portre;genişlik;145;0.4238;344.1;145.8;0.8;tek kare;sadece yandan görünüyor
+Model B (iPhone 11);10;Eski tarz portre;yükseklik;70;0.2049;344.1;70.5;0.5;tek kare;sadece yandan görünüyor
+Model B (iPhone 11);11;Şehir tablosu;genişlik;130;0.3684;343.4;126.5;-3.5;çok kare;
+Model B (iPhone 11);11;Şehir tablosu;yükseklik;84;0.253;344.1;87.1;3.1;çok kare;
+Model B (iPhone 11);17;Elektrik panosu;genişlik;56;0.161;343.4;55.3;-0.7;çok kare;
+Model B (iPhone 11);17;Elektrik panosu;yükseklik;66;0.2049;344.1;70.5;4.5;çok kare;
+Model B (iPhone 11);13;Oda kapısı (kasa dış);genişlik;84;0.2707;344.1;93.1;9.1;kenar;tek kapı, az kare
+Model B (iPhone 11);13;Oda kapısı (kasa iç);genişlik;78;0.2405;344.1;82.8;4.8;kenar;tek kapı, az kare
+Model B (iPhone 11);15;Koridor genişliği;genişlik;193;0.55;343.4;188.9;-4.1;duvar noktaları;
+Model B (iPhone 11);14;Niş ağzı (zemin);genişlik;247;0.67;343.4;230.1;-16.9;duvar noktaları;kaba (±10 cm)
+Model A (hızlı eğitim, lobi);1;Petek (lobi);genişlik;60;0.3216;183.4;59.0;-1.0;çok kare;
+Model A (hızlı eğitim, lobi);2;İlan panosu (lobi);genişlik;102;0.5557;184.9;102.7;0.7;çok kare;çerçeve dahil
+Model A (hızlı eğitim, lobi);2;İlan panosu (lobi);yükseklik;85;0.4639;185.1;85.8;0.8;çok kare;çerçeve dahil
