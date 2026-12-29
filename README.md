@@ -23,10 +23,10 @@ Katın üç dersliği, dört koridoru ve orta halkası tek bir 3DGS modelinde to
 | Hizalama | Ortak 3B noktalardan benzerlik dönüşümü (Umeyama + RANSAC); komşu bölgeye ortanca hata 1,8–4,3 cm |
 | Ortak eğitim | Halka ve koridorlar tek modelde; 4633 kare, 7 M nokta, PSNR 23,33 dB (renk düzeltmeli 25,33) |
 | Son model | 10.372.317 Gaussian; VR sürümü 9.306.847 |
-| VR hızı | RTX 2060, iki göz, gözlüksüz ölçüm: 16–17 FPS → kat turunda ortalama 88 FPS (ölçek 0,85) |
+| VR hızı | RTX 2060, iki göz, gözlüksüz ölçüm: 16–17 FPS → kat turunda ortalama 88 FPS (ölçek 0,85). Gözlükte (Quest 2, Link) ortanca 32–36 FPS |
 | Ölçü doğrulama | Şerit metreyle 19 ölçüde ortalama hata 1,9 cm, en büyük 4,2 cm |
 | Rota | Tekerlekli sandalye ve yürüyen kullanıcı için ayrı hesap; ortalama 28 ms, sesli yol tarifi |
-| Açık | Gözlük takılıyken deneme ve FPS ölçümü |
+| Açık | Gözlükte 72 FPS hedefine ulaşılamadı |
 
 **Kod (GitHub)**
 
